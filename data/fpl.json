@@ -190,7 +190,7 @@
       "João Pires": 23,
       "João Leitão": 6,
       "António Moreira": 11,
-      "Rui Bimba": 28,
+      "Rui Bimba": 29,
       "Tiago Monteiro": 17
     }
   },
@@ -2895,13 +2895,13 @@
     {
       "gw": 12,
       "total": 10,
-      "played": 3,
-      "live": 1
+      "played": 4,
+      "live": 0
     }
   ],
   "next_deadline": {
     "gw": 13,
     "time": "2026-12-01T18:30:00Z"
   },
-  "updated_at": "2026-11-28T19:17:18+00:00"
+  "updated_at": "2026-11-28T19:32:24+00:00"
 }
