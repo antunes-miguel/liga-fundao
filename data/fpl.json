@@ -184,13 +184,13 @@
     },
     "GW12": {
       "Bernardo Saraiva": 62,
-      "Miguel Antunes": 52,
+      "Miguel Antunes": 54,
       "Diogo Lopes": 59,
       "Diogo Amarelo": 55,
-      "João Leitão": 51,
-      "João Pires": 40,
-      "Rui Bimba": 50,
-      "António Moreira": 23,
+      "João Leitão": 53,
+      "João Pires": 39,
+      "Rui Bimba": 52,
+      "António Moreira": 22,
       "Tiago Monteiro": 57
     }
   },
@@ -454,7 +454,7 @@
       "Bernardo Saraiva": 2,
       "Miguel Antunes": 13,
       "Diogo Lopes": 18,
-      "Diogo Amarelo": 14,
+      "Diogo Amarelo": 13,
       "João Leitão": 1,
       "João Pires": 3,
       "Rui Bimba": 3,
@@ -2895,13 +2895,13 @@
     {
       "gw": 12,
       "total": 10,
-      "played": 5,
-      "live": 4
+      "played": 6,
+      "live": 3
     }
   ],
   "next_deadline": {
     "gw": 13,
     "time": "2026-12-01T18:30:00Z"
   },
-  "updated_at": "2026-11-29T15:47:19+00:00"
+  "updated_at": "2026-11-29T16:02:22+00:00"
 }
