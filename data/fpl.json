@@ -188,10 +188,10 @@
       "Diogo Lopes": 59,
       "Diogo Amarelo": 63,
       "João Leitão": 53,
-      "António Moreira": 39,
-      "João Pires": 41,
+      "António Moreira": 38,
+      "João Pires": 40,
       "Rui Bimba": 52,
-      "Tiago Monteiro": 67
+      "Tiago Monteiro": 66
     }
   },
   "transfers": {
@@ -451,13 +451,13 @@
       "Tiago Monteiro": 4
     },
     "GW12": {
-      "Bernardo Saraiva": 11,
+      "Bernardo Saraiva": 10,
       "Miguel Antunes": 21,
       "Diogo Lopes": 18,
-      "Diogo Amarelo": 15,
-      "João Leitão": 2,
+      "Diogo Amarelo": 13,
+      "João Leitão": 1,
       "António Moreira": 25,
-      "João Pires": 16,
+      "João Pires": 15,
       "Rui Bimba": 3,
       "Tiago Monteiro": 0
     }
@@ -2903,5 +2903,5 @@
     "gw": 13,
     "time": "2026-12-01T18:30:00Z"
   },
-  "updated_at": "2026-11-29T17:17:18+00:00"
+  "updated_at": "2026-11-29T17:42:41+00:00"
 }
