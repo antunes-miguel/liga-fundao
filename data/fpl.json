@@ -184,14 +184,14 @@
     },
     "GW12": {
       "Bernardo Saraiva": 62,
-      "Miguel Antunes": 54,
+      "Miguel Antunes": 55,
       "Diogo Lopes": 59,
-      "Diogo Amarelo": 55,
+      "Diogo Amarelo": 56,
       "João Leitão": 53,
-      "João Pires": 39,
+      "João Pires": 41,
       "Rui Bimba": 52,
-      "António Moreira": 22,
-      "Tiago Monteiro": 57
+      "António Moreira": 25,
+      "Tiago Monteiro": 60
     }
   },
   "transfers": {
@@ -451,12 +451,12 @@
       "Tiago Monteiro": 4
     },
     "GW12": {
-      "Bernardo Saraiva": 2,
-      "Miguel Antunes": 13,
+      "Bernardo Saraiva": 4,
+      "Miguel Antunes": 14,
       "Diogo Lopes": 18,
-      "Diogo Amarelo": 13,
-      "João Leitão": 1,
-      "João Pires": 3,
+      "Diogo Amarelo": 15,
+      "João Leitão": 2,
+      "João Pires": 5,
       "Rui Bimba": 3,
       "António Moreira": 25,
       "Tiago Monteiro": 0
@@ -1230,7 +1230,7 @@
       },
       "António Moreira": {
         "c": "Haaland",
-        "pts": 0,
+        "pts": 1,
         "mult": 2,
         "best": "Wirtz",
         "best_pts": 7
@@ -2903,5 +2903,5 @@
     "gw": 13,
     "time": "2026-12-01T18:30:00Z"
   },
-  "updated_at": "2026-11-29T16:32:22+00:00"
+  "updated_at": "2026-11-29T16:47:19+00:00"
 }
