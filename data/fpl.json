@@ -183,12 +183,12 @@
       "Tiago Monteiro": 47
     },
     "GW12": {
-      "Bernardo Saraiva": 62,
+      "Bernardo Saraiva": 64,
       "Miguel Antunes": 55,
       "Diogo Lopes": 59,
       "Diogo Amarelo": 63,
       "João Leitão": 53,
-      "António Moreira": 38,
+      "António Moreira": 39,
       "João Pires": 40,
       "Rui Bimba": 52,
       "Tiago Monteiro": 66
@@ -454,7 +454,7 @@
       "Bernardo Saraiva": 10,
       "Miguel Antunes": 21,
       "Diogo Lopes": 18,
-      "Diogo Amarelo": 13,
+      "Diogo Amarelo": 14,
       "João Leitão": 1,
       "António Moreira": 25,
       "João Pires": 15,
@@ -2903,5 +2903,5 @@
     "gw": 13,
     "time": "2026-12-01T18:30:00Z"
   },
-  "updated_at": "2026-11-29T17:42:41+00:00"
+  "updated_at": "2026-11-29T17:47:19+00:00"
 }
