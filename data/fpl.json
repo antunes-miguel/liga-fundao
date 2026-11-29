@@ -183,15 +183,15 @@
       "Tiago Monteiro": 47
     },
     "GW12": {
-      "Bernardo Saraiva": 54,
-      "Miguel Antunes": 39,
-      "Diogo Lopes": 52,
-      "Diogo Amarelo": 44,
-      "João Leitão": 41,
-      "João Pires": 34,
-      "Rui Bimba": 46,
-      "António Moreira": 21,
-      "Tiago Monteiro": 48
+      "Bernardo Saraiva": 62,
+      "Miguel Antunes": 52,
+      "Diogo Lopes": 59,
+      "Diogo Amarelo": 53,
+      "João Leitão": 51,
+      "João Pires": 39,
+      "Rui Bimba": 50,
+      "António Moreira": 22,
+      "Tiago Monteiro": 57
     }
   },
   "transfers": {
@@ -451,14 +451,14 @@
       "Tiago Monteiro": 4
     },
     "GW12": {
-      "Bernardo Saraiva": 1,
+      "Bernardo Saraiva": 2,
       "Miguel Antunes": 13,
-      "Diogo Lopes": 9,
-      "Diogo Amarelo": 5,
+      "Diogo Lopes": 16,
+      "Diogo Amarelo": 6,
       "João Leitão": 1,
       "João Pires": 3,
-      "Rui Bimba": 2,
-      "António Moreira": 11,
+      "Rui Bimba": 3,
+      "António Moreira": 23,
       "Tiago Monteiro": 0
     }
   },
@@ -1184,7 +1184,7 @@
         "pts": 7,
         "mult": 3,
         "best": "Tavernier",
-        "best_pts": 9
+        "best_pts": 10
       },
       "Miguel Antunes": {
         "c": "Calvert-Lewin",
@@ -1205,14 +1205,14 @@
         "pts": 4,
         "mult": 2,
         "best": "Tavernier",
-        "best_pts": 9
+        "best_pts": 10
       },
       "João Leitão": {
         "c": "Isak",
         "pts": 2,
         "mult": 2,
         "best": "Tavernier",
-        "best_pts": 9
+        "best_pts": 10
       },
       "João Pires": {
         "c": "B.Fernandes",
@@ -1226,7 +1226,7 @@
         "pts": 6,
         "mult": 2,
         "best": "Tavernier",
-        "best_pts": 9
+        "best_pts": 10
       },
       "António Moreira": {
         "c": "Haaland",
@@ -2903,5 +2903,5 @@
     "gw": 13,
     "time": "2026-12-01T18:30:00Z"
   },
-  "updated_at": "2026-11-29T15:17:20+00:00"
+  "updated_at": "2026-11-29T15:32:24+00:00"
 }
