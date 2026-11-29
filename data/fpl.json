@@ -191,7 +191,7 @@
       "António Moreira": 42,
       "João Pires": 41,
       "Rui Bimba": 52,
-      "Tiago Monteiro": 69
+      "Tiago Monteiro": 68
     }
   },
   "transfers": {
@@ -457,7 +457,7 @@
       "Diogo Amarelo": 16,
       "João Leitão": 2,
       "António Moreira": 25,
-      "João Pires": 17,
+      "João Pires": 16,
       "Rui Bimba": 3,
       "Tiago Monteiro": 0
     }
@@ -2903,5 +2903,5 @@
     "gw": 13,
     "time": "2026-12-01T18:30:00Z"
   },
-  "updated_at": "2026-11-29T18:02:23+00:00"
+  "updated_at": "2026-11-29T18:17:22+00:00"
 }
