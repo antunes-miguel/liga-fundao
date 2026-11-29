@@ -183,15 +183,15 @@
       "Tiago Monteiro": 47
     },
     "GW12": {
-      "Bernardo Saraiva": 41,
-      "Miguel Antunes": 33,
-      "Diogo Lopes": 48,
-      "Diogo Amarelo": 30,
-      "João Leitão": 21,
-      "João Pires": 25,
-      "António Moreira": 20,
-      "Rui Bimba": 29,
-      "Tiago Monteiro": 29
+      "Bernardo Saraiva": 45,
+      "Miguel Antunes": 38,
+      "Diogo Lopes": 51,
+      "Diogo Amarelo": 35,
+      "João Leitão": 27,
+      "João Pires": 29,
+      "António Moreira": 21,
+      "Rui Bimba": 33,
+      "Tiago Monteiro": 35
     }
   },
   "transfers": {
@@ -451,14 +451,14 @@
       "Tiago Monteiro": 4
     },
     "GW12": {
-      "Bernardo Saraiva": 0,
+      "Bernardo Saraiva": 1,
       "Miguel Antunes": 13,
-      "Diogo Lopes": 0,
-      "Diogo Amarelo": 0,
+      "Diogo Lopes": 4,
+      "Diogo Amarelo": 1,
       "João Leitão": 1,
       "João Pires": 3,
-      "António Moreira": 0,
-      "Rui Bimba": 1,
+      "António Moreira": 8,
+      "Rui Bimba": 2,
       "Tiago Monteiro": 0
     }
   },
@@ -2896,12 +2896,12 @@
       "gw": 12,
       "total": 10,
       "played": 5,
-      "live": 0
+      "live": 4
     }
   ],
   "next_deadline": {
     "gw": 13,
     "time": "2026-12-01T18:30:00Z"
   },
-  "updated_at": "2026-11-29T14:02:25+00:00"
+  "updated_at": "2026-11-29T14:17:18+00:00"
 }
