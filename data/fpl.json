@@ -3,7 +3,7 @@
     "id": 144341,
     "name": "Liga Fundão"
   },
-  "last_gw": 11,
+  "last_gw": 12,
   "players": [
     {
       "entry": 2700318,
@@ -2891,17 +2891,10 @@
       ]
     }
   },
-  "provisional": [
-    {
-      "gw": 12,
-      "total": 10,
-      "played": 10,
-      "live": 0
-    }
-  ],
+  "provisional": [],
   "next_deadline": {
     "gw": 13,
     "time": "2026-12-01T18:30:00Z"
   },
-  "updated_at": "2026-11-30T10:47:22+00:00"
+  "updated_at": "2026-11-30T15:02:33+00:00"
 }
