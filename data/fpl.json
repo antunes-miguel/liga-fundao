@@ -192,6 +192,17 @@
       "João Pires": 41,
       "Rui Bimba": 52,
       "Tiago Monteiro": 68
+    },
+    "GW13": {
+      "Bernardo Saraiva": 0,
+      "Miguel Antunes": 0,
+      "Diogo Lopes": 0,
+      "Diogo Amarelo": 0,
+      "João Leitão": 0,
+      "António Moreira": 0,
+      "João Pires": 0,
+      "Rui Bimba": 0,
+      "Tiago Monteiro": 1
     }
   },
   "transfers": {
@@ -326,6 +337,17 @@
       "João Pires": 0,
       "Rui Bimba": 0,
       "Tiago Monteiro": 4
+    },
+    "GW13": {
+      "Bernardo Saraiva": 0,
+      "Miguel Antunes": 0,
+      "Diogo Lopes": 0,
+      "Diogo Amarelo": 4,
+      "João Leitão": 0,
+      "António Moreira": 4,
+      "João Pires": 0,
+      "Rui Bimba": 0,
+      "Tiago Monteiro": 0
     }
   },
   "bench": {
@@ -459,6 +481,17 @@
       "António Moreira": 6,
       "João Pires": 16,
       "Rui Bimba": 3,
+      "Tiago Monteiro": 0
+    },
+    "GW13": {
+      "Bernardo Saraiva": 0,
+      "Miguel Antunes": 1,
+      "Diogo Lopes": 0,
+      "Diogo Amarelo": 0,
+      "João Leitão": 1,
+      "António Moreira": 0,
+      "João Pires": 0,
+      "Rui Bimba": 0,
       "Tiago Monteiro": 0
     }
   },
@@ -1241,6 +1274,71 @@
         "mult": 2,
         "best": "Szoboszlai",
         "best_pts": 10
+      }
+    },
+    "GW13": {
+      "Bernardo Saraiva": {
+        "c": "Isak",
+        "pts": 0,
+        "mult": 2,
+        "best": "Verbruggen",
+        "best_pts": 0
+      },
+      "Miguel Antunes": {
+        "c": "Haaland",
+        "pts": 0,
+        "mult": 2,
+        "best": "A.Becker",
+        "best_pts": 0
+      },
+      "Diogo Lopes": {
+        "c": "Rogers",
+        "pts": 0,
+        "mult": 2,
+        "best": "Raya",
+        "best_pts": 0
+      },
+      "Diogo Amarelo": {
+        "c": "Virgil",
+        "pts": 0,
+        "mult": 2,
+        "best": "Raya",
+        "best_pts": 0
+      },
+      "João Leitão": {
+        "c": "Haaland",
+        "pts": 0,
+        "mult": 2,
+        "best": "Verbruggen",
+        "best_pts": 0
+      },
+      "António Moreira": {
+        "c": "B.Fernandes",
+        "pts": 0,
+        "mult": 2,
+        "best": "Raya",
+        "best_pts": 0
+      },
+      "João Pires": {
+        "c": "Haaland",
+        "pts": 0,
+        "mult": 2,
+        "best": "Petrović",
+        "best_pts": 0
+      },
+      "Rui Bimba": {
+        "c": "Haaland",
+        "pts": 0,
+        "mult": 2,
+        "best": "Raya",
+        "best_pts": 0
+      },
+      "Tiago Monteiro": {
+        "c": "Isak",
+        "pts": 0,
+        "mult": 2,
+        "best": "van Ewijk",
+        "best_pts": 1
       }
     }
   },
@@ -2930,6 +3028,9 @@
       ],
       "Wildcard": [
         "GW4"
+      ],
+      "Free Hit": [
+        "GW13"
       ]
     },
     "Diogo Lopes": {
@@ -3016,10 +3117,17 @@
       ]
     }
   },
-  "provisional": [],
+  "provisional": [
+    {
+      "gw": 13,
+      "total": 10,
+      "played": 0,
+      "live": 1
+    }
+  ],
   "next_deadline": {
     "gw": 14,
     "time": "2026-12-05T11:00:00Z"
   },
-  "updated_at": "2026-12-01T19:17:21+00:00"
+  "updated_at": "2026-12-01T20:17:21+00:00"
 }
