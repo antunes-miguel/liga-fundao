@@ -194,15 +194,15 @@
       "Tiago Monteiro": 68
     },
     "GW13": {
-      "Bernardo Saraiva": 0,
-      "Miguel Antunes": 0,
-      "Diogo Lopes": 0,
-      "Diogo Amarelo": 0,
-      "João Leitão": 0,
-      "António Moreira": 0,
-      "João Pires": 0,
-      "Rui Bimba": 0,
-      "Tiago Monteiro": 8
+      "Bernardo Saraiva": 12,
+      "Miguel Antunes": 15,
+      "Diogo Lopes": 4,
+      "Diogo Amarelo": 5,
+      "João Leitão": 10,
+      "António Moreira": 8,
+      "João Pires": 5,
+      "Rui Bimba": 4,
+      "Tiago Monteiro": 14
     }
   },
   "transfers": {
@@ -484,15 +484,15 @@
       "Tiago Monteiro": 0
     },
     "GW13": {
-      "Bernardo Saraiva": 0,
-      "Miguel Antunes": 8,
-      "Diogo Lopes": 0,
-      "Diogo Amarelo": 0,
+      "Bernardo Saraiva": 1,
+      "Miguel Antunes": 9,
+      "Diogo Lopes": 1,
+      "Diogo Amarelo": 2,
       "João Leitão": 8,
       "António Moreira": 0,
-      "João Pires": 0,
+      "João Pires": 1,
       "Rui Bimba": 0,
-      "Tiago Monteiro": 0
+      "Tiago Monteiro": 2
     }
   },
   "captains": {
@@ -1279,63 +1279,63 @@
     "GW13": {
       "Bernardo Saraiva": {
         "c": "Isak",
-        "pts": 0,
+        "pts": 1,
         "mult": 2,
-        "best": "Verbruggen",
-        "best_pts": 0
+        "best": "Wirtz",
+        "best_pts": 6
       },
       "Miguel Antunes": {
         "c": "Haaland",
-        "pts": 0,
+        "pts": 1,
         "mult": 2,
-        "best": "A.Becker",
-        "best_pts": 0
+        "best": "Wirtz",
+        "best_pts": 6
       },
       "Diogo Lopes": {
         "c": "Rogers",
-        "pts": 0,
+        "pts": 1,
         "mult": 2,
-        "best": "Raya",
-        "best_pts": 0
+        "best": "Gvardiol",
+        "best_pts": 1
       },
       "Diogo Amarelo": {
         "c": "Virgil",
-        "pts": 0,
+        "pts": 1,
         "mult": 2,
-        "best": "Raya",
-        "best_pts": 0
+        "best": "Virgil",
+        "best_pts": 1
       },
       "João Leitão": {
         "c": "Haaland",
-        "pts": 0,
+        "pts": 1,
         "mult": 2,
-        "best": "Verbruggen",
-        "best_pts": 0
+        "best": "Wirtz",
+        "best_pts": 6
       },
       "António Moreira": {
         "c": "B.Fernandes",
         "pts": 0,
         "mult": 2,
-        "best": "Raya",
-        "best_pts": 0
+        "best": "Wirtz",
+        "best_pts": 6
       },
       "João Pires": {
         "c": "Haaland",
-        "pts": 0,
+        "pts": 1,
         "mult": 2,
-        "best": "Petrović",
-        "best_pts": 0
+        "best": "N.Williams",
+        "best_pts": 1
       },
       "Rui Bimba": {
         "c": "Haaland",
-        "pts": 0,
+        "pts": 1,
         "mult": 2,
-        "best": "Raya",
-        "best_pts": 0
+        "best": "Szoboszlai",
+        "best_pts": 1
       },
       "Tiago Monteiro": {
         "c": "Isak",
-        "pts": 0,
+        "pts": 1,
         "mult": 2,
         "best": "van Ewijk",
         "best_pts": 8
@@ -3129,5 +3129,5 @@
     "gw": 14,
     "time": "2026-12-05T11:00:00Z"
   },
-  "updated_at": "2026-12-02T19:32:24+00:00"
+  "updated_at": "2026-12-02T19:47:24+00:00"
 }
