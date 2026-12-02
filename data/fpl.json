@@ -194,12 +194,12 @@
       "Tiago Monteiro": 68
     },
     "GW13": {
-      "Bernardo Saraiva": 12,
-      "Miguel Antunes": 15,
+      "Bernardo Saraiva": 16,
+      "Miguel Antunes": 18,
       "Diogo Lopes": 4,
       "Diogo Amarelo": 5,
-      "João Leitão": 10,
-      "António Moreira": 8,
+      "João Leitão": 13,
+      "António Moreira": 11,
       "João Pires": 5,
       "Rui Bimba": 4,
       "Tiago Monteiro": 14
@@ -1282,14 +1282,14 @@
         "pts": 1,
         "mult": 2,
         "best": "Wirtz",
-        "best_pts": 6
+        "best_pts": 9
       },
       "Miguel Antunes": {
         "c": "Haaland",
         "pts": 1,
         "mult": 2,
         "best": "Wirtz",
-        "best_pts": 6
+        "best_pts": 9
       },
       "Diogo Lopes": {
         "c": "Rogers",
@@ -1310,14 +1310,14 @@
         "pts": 1,
         "mult": 2,
         "best": "Wirtz",
-        "best_pts": 6
+        "best_pts": 9
       },
       "António Moreira": {
         "c": "B.Fernandes",
         "pts": 0,
         "mult": 2,
         "best": "Wirtz",
-        "best_pts": 6
+        "best_pts": 9
       },
       "João Pires": {
         "c": "Haaland",
@@ -3129,5 +3129,5 @@
     "gw": 14,
     "time": "2026-12-05T11:00:00Z"
   },
-  "updated_at": "2026-12-02T19:47:24+00:00"
+  "updated_at": "2026-12-02T20:02:23+00:00"
 }
