@@ -194,15 +194,15 @@
       "Tiago Monteiro": 68
     },
     "GW13": {
-      "Bernardo Saraiva": 43,
-      "Miguel Antunes": 57,
-      "Diogo Lopes": 26,
-      "João Leitão": 51,
-      "Diogo Amarelo": 32,
-      "António Moreira": 36,
-      "João Pires": 44,
-      "Rui Bimba": 28,
-      "Tiago Monteiro": 37
+      "Bernardo Saraiva": 48,
+      "Miguel Antunes": 59,
+      "Diogo Lopes": 33,
+      "João Leitão": 55,
+      "Diogo Amarelo": 39,
+      "António Moreira": 58,
+      "João Pires": 45,
+      "Rui Bimba": 34,
+      "Tiago Monteiro": 38
     }
   },
   "transfers": {
@@ -484,14 +484,14 @@
       "Tiago Monteiro": 0
     },
     "GW13": {
-      "Bernardo Saraiva": 6,
-      "Miguel Antunes": 14,
-      "Diogo Lopes": 8,
+      "Bernardo Saraiva": 7,
+      "Miguel Antunes": 15,
+      "Diogo Lopes": 9,
       "João Leitão": 8,
-      "Diogo Amarelo": 11,
-      "António Moreira": 1,
-      "João Pires": 5,
-      "Rui Bimba": 18,
+      "Diogo Amarelo": 15,
+      "António Moreira": 2,
+      "João Pires": 8,
+      "Rui Bimba": 28,
       "Tiago Monteiro": 8
     }
   },
@@ -1281,15 +1281,15 @@
         "c": "Isak",
         "pts": 2,
         "mult": 2,
-        "best": "Wirtz",
+        "best": "Verbruggen",
         "best_pts": 10
       },
       "Miguel Antunes": {
         "c": "Haaland",
         "pts": 8,
         "mult": 2,
-        "best": "Wirtz",
-        "best_pts": 10
+        "best": "Barnes",
+        "best_pts": 11
       },
       "Diogo Lopes": {
         "c": "Rogers",
@@ -1302,7 +1302,7 @@
         "c": "Haaland",
         "pts": 8,
         "mult": 2,
-        "best": "Silva",
+        "best": "Verbruggen",
         "best_pts": 10
       },
       "Diogo Amarelo": {
@@ -1316,15 +1316,15 @@
         "c": "B.Fernandes",
         "pts": 1,
         "mult": 2,
-        "best": "Wirtz",
-        "best_pts": 10
+        "best": "Barnes",
+        "best_pts": 11
       },
       "João Pires": {
         "c": "Haaland",
         "pts": 8,
         "mult": 2,
         "best": "Petrović",
-        "best_pts": 9
+        "best_pts": 8
       },
       "Rui Bimba": {
         "c": "Haaland",
@@ -3121,13 +3121,13 @@
     {
       "gw": 13,
       "total": 10,
-      "played": 4,
-      "live": 5
+      "played": 5,
+      "live": 4
     }
   ],
   "next_deadline": {
     "gw": 14,
     "time": "2026-12-05T11:00:00Z"
   },
-  "updated_at": "2026-12-02T21:32:25+00:00"
+  "updated_at": "2026-12-02T21:47:21+00:00"
 }
