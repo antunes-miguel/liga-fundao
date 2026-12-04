@@ -216,6 +216,8 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .md-title span{display:block}
 .md-winner{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:24px;row-gap:6px;align-items:center}
 .md-face{width:76px;height:76px;border-radius:999px;object-fit:cover;box-shadow:0 0 0 3px #fff,0 8px 24px rgba(0,0,0,.35)}
+#md-faces{display:inline-flex}
+#md-faces .md-face+.md-face{margin-left:-22px}   /* tie at the top: faces overlap, one sticker on the last */
 .md-who{min-width:0;display:grid;gap:4px}
 .md-name{margin:0;font:600 22px/1.15 var(--body)}
 .md-score{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
@@ -656,7 +658,7 @@ body.on-profile .app{padding-bottom:calc(32px + env(safe-area-inset-bottom,0px))
         <p class="md-state" id="md-state" hidden><span class="pill">Provisória</span></p>
         <h1 class="md-title" id="md-title"><span>Jornada</span><span class="num" id="md-num">10</span></h1>
         <div class="md-winner">
-          <span class="face-wrap"><img class="md-face" id="md-face" alt=""><span class="stk stk-win" id="md-stk-win"></span></span>
+          <span class="face-wrap" id="md-faces"></span>
           <div class="md-who">
             <p class="md-name"><span class="sr">Melhor da jornada: </span><span id="md-name"></span></p>
             <div class="md-score"><span class="md-pts num" id="md-pts"></span></div>
@@ -1028,17 +1030,18 @@ const owes = (id, upTo = NGW) => +coverage(id).left.slice(0, upTo).reduce((t, v)
 const paidSoFar = (id, upTo = NGW) => +(owedThrough(id, upTo) - owes(id, upTo)).toFixed(2);
 
 /* ═════════ Jornada ═════════ */
+const names = l => l.length > 1 ? l.slice(0, -1).join(', ') + ' e\u00A0' + l[l.length - 1] : l[0];
 let gw = 1;
 function renderJornada(){
   const rows = week(gw), top = rows[0], worst = rows[rows.length-1];
+  const winners = rows.filter(r => r.net === top.net);   /* a tie at the top: all of them win */
   const pot = rows.reduce((s,r) => s + r.debt, 0);
   $('#md-num').textContent = gw; $('#md-state').hidden = !PROV.has(gw);
   $('#prev').disabled = gw === 1; $('#next').disabled = gw === NGW;
-  $('#md-name').textContent = P[top.id].name;
-  $('#md-stk-win').innerHTML = sticker('win');
+  $('#md-name').textContent = winners.length > 1 ? names(winners.map(r => P[r.id].short)) : P[top.id].name;
+  $('#md-faces').innerHTML = winners.map(r => `<img class="md-face" src="${AVATARS[r.id]}" alt="">`).join('') + `<span class="stk stk-win">${sticker('win')}</span>`;
   $('#md-stk-last').innerHTML = sticker('last');
   document.querySelectorAll('.last-part').forEach(el => el.hidden = !worst.debt);   /* everyone tied: nobody pays */
-  $('#md-face').src = AVATARS[top.id];
   $('#md-max-face').src = AVATARS[worst.id];
   $('#md-pts').innerHTML = `${top.net}<small>pts</small>`;
   $('#md-pot').textContent = eur(pot);
@@ -1056,7 +1059,7 @@ function renderJornada(){
       : `<span class="debt num zero">Não paga</span>`;
     return `<li>
       <button type="button" class="row" data-player="${r.id}">
-        ${avRank(r.id, i+1, i === 0 ? 'p1' : '')}
+        ${avRank(r.id, i+1, r.net === top.net ? 'p1' : '')}
         <div class="who"><div class="n"><span class="t"><span class="nm-l">${P[r.id].name}</span><span class="nm-s">${P[r.id].short}</span></span></div>${sub.length?`<div class="sub">${sub.join('')}</div>`:''}</div>
         <span class="pts num">${r.net}</span>
         ${debt}
@@ -1132,11 +1135,14 @@ async function jornadaImage(g){
 
   /* winner (left: big face, small sticker) and last place (right, mirrored: big sticker, small face) */
   const eyebrow = (t, x, y) => { ctx.font = `700 22px ${BODY}`; ctx.fillStyle = 'rgba(255,255,255,.62)'; ctx.fillText(t.split('').join(String.fromCharCode(8202)), x, y); };
-  drawFace(ctx, faces[top.id], 134, 456, 70, 6);
-  drawSticker(ctx, 'win', 196, 514, 108, -12);
-  ctx.textAlign = 'left'; ctx.fillStyle = '#fff'; ctx.font = `600 38px ${BODY}`; ctx.fillText(fit(ctx, P[top.id].short, 250), 240, 440);
-  ctx.font = `700 64px ${DISPLAY}`; ctx.fillText(String(top.net), 240, 508);
-  const w = ctx.measureText(String(top.net)).width; ctx.font = `600 28px ${BODY}`; ctx.fillStyle = 'rgba(255,255,255,.7)'; ctx.fillText('pts', 250 + w, 508);
+  const winners = rows.filter(r => r.net === top.net), step = 100, lastX = 134 + (winners.length - 1) * step, wx = lastX + 124;
+  winners.forEach((r, k) => drawFace(ctx, faces[r.id], 134 + k * step, 456, 70, 6));   /* a tie at the top: overlapping faces, one sticker */
+  drawSticker(ctx, 'win', lastX + 62, 514, 108, -12);
+  ctx.textAlign = 'left'; ctx.fillStyle = '#fff';
+  if (winners.length === 2) { ctx.font = `600 32px ${BODY}`; winners.forEach((r, k) => ctx.fillText(fit(ctx, P[r.id].short, 250), wx, 392 + k * 36)); }
+  else { ctx.font = `600 ${winners.length > 2 ? 30 : 38}px ${BODY}`; ctx.fillText(fit(ctx, names(winners.map(r => P[r.id].short)), 330), wx, 440); }
+  ctx.font = `700 64px ${DISPLAY}`; ctx.fillText(String(top.net), wx, 508);
+  const w = ctx.measureText(String(top.net)).width; ctx.font = `600 28px ${BODY}`; ctx.fillStyle = 'rgba(255,255,255,.7)'; ctx.fillText('pts', wx + 10 + w, 508);
   if (worst.debt) {
     const sx = W - 64 - 78, sy = 456;
     drawSticker(ctx, 'last', sx, sy, 156, -8);
@@ -1516,7 +1522,7 @@ const VIEWS = {
   forma(){
     const ids = order(NGW);
     const gws = [...Array(NGW)].map((_,i) => i+1);
-    const wins = id => gws.filter(g => week(g)[0].id === id).length;
+    const wins = id => gws.filter(g => { const w = week(g); return w.find(r => r.id === id).net === w[0].net; }).length;
     return `<div class="scroll"><table class="heat"><thead><tr><th></th>${gws.map(g => `<th scope="col">J${g}${PROV.has(g) ? '*' : ''}</th>`).join('')}<th scope="col" title="Jornadas ganhas">Vit.</th></tr></thead><tbody>` +
     ids.map(id => `<tr><th scope="row"><span class="who-cell">${avSm(id)}${P[id].short}</span></th>${gws.map(g => {
       const best = week(g)[0].net === NET[id][g-1];
