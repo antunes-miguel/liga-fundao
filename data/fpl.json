@@ -194,15 +194,15 @@
       "Tiago Monteiro": 68
     },
     "GW13": {
-      "Bernardo Saraiva": 51,
+      "Bernardo Saraiva": 56,
       "Miguel Antunes": 63,
-      "Diogo Lopes": 32,
-      "João Leitão": 55,
+      "Diogo Lopes": 39,
+      "João Leitão": 63,
       "Diogo Amarelo": 36,
       "António Moreira": 47,
-      "João Pires": 43,
-      "Rui Bimba": 31,
-      "Tiago Monteiro": 42
+      "João Pires": 46,
+      "Rui Bimba": 43,
+      "Tiago Monteiro": 47
     }
   },
   "transfers": {
@@ -484,15 +484,15 @@
       "Tiago Monteiro": 0
     },
     "GW13": {
-      "Bernardo Saraiva": 7,
+      "Bernardo Saraiva": 2,
       "Miguel Antunes": 18,
-      "Diogo Lopes": 9,
-      "João Leitão": 8,
+      "Diogo Lopes": 2,
+      "João Leitão": 0,
       "Diogo Amarelo": 15,
       "António Moreira": 5,
-      "João Pires": 6,
-      "Rui Bimba": 24,
-      "Tiago Monteiro": 8
+      "João Pires": 3,
+      "Rui Bimba": 12,
+      "Tiago Monteiro": 3
     }
   },
   "captains": {
@@ -1330,8 +1330,8 @@
         "c": "Haaland",
         "pts": 8,
         "mult": 2,
-        "best": "Haaland",
-        "best_pts": 8
+        "best": "Silva",
+        "best_pts": 9
       },
       "Tiago Monteiro": {
         "c": "Isak",
@@ -3129,5 +3129,5 @@
     "gw": 14,
     "time": "2026-12-05T11:00:00Z"
   },
-  "updated_at": "2026-12-03T22:02:28+00:00"
+  "updated_at": "2026-12-04T10:32:26+00:00"
 }
