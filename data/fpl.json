@@ -205,11 +205,11 @@
       "Tiago Monteiro": 47
     },
     "GW14": {
-      "Bernardo Saraiva": 6,
+      "Bernardo Saraiva": 5,
       "Miguel Antunes": 2,
       "Diogo Lopes": 0,
-      "João Leitão": 7,
-      "Diogo Amarelo": 4,
+      "João Leitão": 6,
+      "Diogo Amarelo": 3,
       "António Moreira": 4,
       "João Pires": 3,
       "Rui Bimba": 2,
@@ -1379,7 +1379,7 @@
         "c": "Tavernier",
         "pts": 0,
         "mult": 2,
-        "best": "Jacquet",
+        "best": "Wirtz",
         "best_pts": 2
       },
       "Miguel Antunes": {
@@ -1407,7 +1407,7 @@
         "c": "Calvert-Lewin",
         "pts": 0,
         "mult": 2,
-        "best": "Virgil",
+        "best": "Szoboszlai",
         "best_pts": 2
       },
       "António Moreira": {
@@ -3347,5 +3347,5 @@
     "gw": 15,
     "time": "2026-12-12T13:30:00Z"
   },
-  "updated_at": "2026-12-05T14:02:26+00:00"
+  "updated_at": "2026-12-05T14:17:18+00:00"
 }
