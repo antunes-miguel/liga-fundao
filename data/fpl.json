@@ -205,15 +205,15 @@
       "Tiago Monteiro": 47
     },
     "GW14": {
-      "Bernardo Saraiva": 5,
-      "Miguel Antunes": 2,
-      "Diogo Lopes": 0,
-      "João Leitão": 6,
-      "Diogo Amarelo": 3,
-      "António Moreira": 4,
-      "João Pires": 3,
-      "Rui Bimba": 2,
-      "Tiago Monteiro": 7
+      "Bernardo Saraiva": 7,
+      "Miguel Antunes": 3,
+      "Diogo Lopes": 1,
+      "João Leitão": 9,
+      "Diogo Amarelo": 5,
+      "António Moreira": 5,
+      "João Pires": 5,
+      "Rui Bimba": 4,
+      "Tiago Monteiro": 10
     }
   },
   "transfers": {
@@ -521,10 +521,10 @@
       "Miguel Antunes": 3,
       "Diogo Lopes": 3,
       "João Leitão": 0,
-      "Diogo Amarelo": 0,
+      "Diogo Amarelo": 1,
       "António Moreira": 0,
       "João Pires": 0,
-      "Rui Bimba": 0,
+      "Rui Bimba": 1,
       "Tiago Monteiro": 0
     }
   },
@@ -1377,7 +1377,7 @@
     "GW14": {
       "Bernardo Saraiva": {
         "c": "Tavernier",
-        "pts": 0,
+        "pts": 1,
         "mult": 2,
         "best": "Wirtz",
         "best_pts": 2
@@ -1393,8 +1393,8 @@
         "c": "De Cuyper",
         "pts": 0,
         "mult": 2,
-        "best": "Raya",
-        "best_pts": 0
+        "best": "Tavernier",
+        "best_pts": 1
       },
       "João Leitão": {
         "c": "Haaland",
@@ -1433,7 +1433,7 @@
       },
       "Tiago Monteiro": {
         "c": "Evanilson",
-        "pts": 0,
+        "pts": 1,
         "mult": 2,
         "best": "Rogers",
         "best_pts": 3
@@ -3340,12 +3340,12 @@
       "gw": 14,
       "total": 10,
       "played": 1,
-      "live": 0
+      "live": 4
     }
   ],
   "next_deadline": {
     "gw": 15,
     "time": "2026-12-12T13:30:00Z"
   },
-  "updated_at": "2026-12-05T14:32:26+00:00"
+  "updated_at": "2026-12-05T15:02:22+00:00"
 }
