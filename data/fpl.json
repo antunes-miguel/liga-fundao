@@ -206,9 +206,9 @@
     },
     "GW14": {
       "Bernardo Saraiva": 10,
-      "Miguel Antunes": 21,
+      "Miguel Antunes": 22,
       "Diogo Lopes": 10,
-      "Diogo Amarelo": 24,
+      "Diogo Amarelo": 25,
       "João Leitão": 9,
       "António Moreira": 7,
       "João Pires": 5,
@@ -3340,12 +3340,12 @@
       "gw": 14,
       "total": 10,
       "played": 1,
-      "live": 4
+      "live": 3
     }
   ],
   "next_deadline": {
     "gw": 15,
     "time": "2026-12-12T13:30:00Z"
   },
-  "updated_at": "2026-12-05T16:02:23+00:00"
+  "updated_at": "2026-12-05T16:17:23+00:00"
 }
