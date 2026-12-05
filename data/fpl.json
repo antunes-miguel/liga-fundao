@@ -205,15 +205,15 @@
       "Tiago Monteiro": 47
     },
     "GW14": {
-      "Bernardo Saraiva": 14,
-      "Miguel Antunes": 22,
-      "Diogo Lopes": 12,
-      "Diogo Amarelo": 27,
-      "João Leitão": 11,
+      "Bernardo Saraiva": 10,
+      "Miguel Antunes": 21,
+      "Diogo Lopes": 10,
+      "Diogo Amarelo": 24,
+      "João Leitão": 9,
       "António Moreira": 7,
       "João Pires": 5,
       "Rui Bimba": 5,
-      "Tiago Monteiro": 14
+      "Tiago Monteiro": 12
     }
   },
   "transfers": {
@@ -1377,10 +1377,10 @@
     "GW14": {
       "Bernardo Saraiva": {
         "c": "Tavernier",
-        "pts": 3,
+        "pts": 1,
         "mult": 2,
-        "best": "Tavernier",
-        "best_pts": 3
+        "best": "Wirtz",
+        "best_pts": 2
       },
       "Miguel Antunes": {
         "c": "Calvert-Lewin",
@@ -1407,7 +1407,7 @@
         "c": "Haaland",
         "pts": 0,
         "mult": 2,
-        "best": "Tavernier",
+        "best": "Rogers",
         "best_pts": 3
       },
       "António Moreira": {
@@ -3347,5 +3347,5 @@
     "gw": 15,
     "time": "2026-12-12T13:30:00Z"
   },
-  "updated_at": "2026-12-05T15:32:20+00:00"
+  "updated_at": "2026-12-05T15:47:18+00:00"
 }
