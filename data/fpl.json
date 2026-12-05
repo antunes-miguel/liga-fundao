@@ -206,7 +206,7 @@
     },
     "GW14": {
       "Miguel Antunes": 39,
-      "Bernardo Saraiva": 22,
+      "Bernardo Saraiva": 23,
       "Diogo Lopes": 23,
       "Diogo Amarelo": 40,
       "António Moreira": 44,
@@ -517,7 +517,7 @@
       "Tiago Monteiro": 3
     },
     "GW14": {
-      "Miguel Antunes": 6,
+      "Miguel Antunes": 7,
       "Bernardo Saraiva": 4,
       "Diogo Lopes": 3,
       "Diogo Amarelo": 4,
@@ -3347,5 +3347,5 @@
     "gw": 15,
     "time": "2026-12-12T13:30:00Z"
   },
-  "updated_at": "2026-12-05T18:17:17+00:00"
+  "updated_at": "2026-12-05T18:32:25+00:00"
 }
