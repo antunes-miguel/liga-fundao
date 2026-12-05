@@ -205,15 +205,15 @@
       "Tiago Monteiro": 47
     },
     "GW14": {
-      "Bernardo Saraiva": 10,
-      "Miguel Antunes": 22,
-      "Diogo Lopes": 10,
-      "Diogo Amarelo": 25,
-      "João Leitão": 9,
-      "António Moreira": 7,
-      "João Pires": 5,
-      "Rui Bimba": 4,
-      "Tiago Monteiro": 12
+      "Bernardo Saraiva": 14,
+      "Miguel Antunes": 24,
+      "Diogo Lopes": 11,
+      "Diogo Amarelo": 28,
+      "João Leitão": 11,
+      "António Moreira": 8,
+      "João Pires": 6,
+      "Rui Bimba": 6,
+      "Tiago Monteiro": 17
     }
   },
   "transfers": {
@@ -520,12 +520,12 @@
       "Bernardo Saraiva": 3,
       "Miguel Antunes": 3,
       "Diogo Lopes": 3,
-      "Diogo Amarelo": 2,
+      "Diogo Amarelo": 4,
       "João Leitão": 0,
       "António Moreira": 0,
-      "João Pires": 0,
-      "Rui Bimba": 1,
-      "Tiago Monteiro": 0
+      "João Pires": 7,
+      "Rui Bimba": 3,
+      "Tiago Monteiro": 7
     }
   },
   "captains": {
@@ -1377,9 +1377,9 @@
     "GW14": {
       "Bernardo Saraiva": {
         "c": "Tavernier",
-        "pts": 1,
+        "pts": 2,
         "mult": 2,
-        "best": "Wirtz",
+        "best": "Trafford",
         "best_pts": 2
       },
       "Miguel Antunes": {
@@ -1414,7 +1414,7 @@
         "c": "B.Fernandes",
         "pts": 0,
         "mult": 2,
-        "best": "Wirtz",
+        "best": "Bogle",
         "best_pts": 2
       },
       "João Pires": {
@@ -1433,7 +1433,7 @@
       },
       "Tiago Monteiro": {
         "c": "Evanilson",
-        "pts": 1,
+        "pts": 2,
         "mult": 2,
         "best": "Rogers",
         "best_pts": 3
@@ -3347,5 +3347,5 @@
     "gw": 15,
     "time": "2026-12-12T13:30:00Z"
   },
-  "updated_at": "2026-12-05T16:17:23+00:00"
+  "updated_at": "2026-12-05T16:32:20+00:00"
 }
