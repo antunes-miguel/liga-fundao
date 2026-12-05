@@ -205,15 +205,15 @@
       "Tiago Monteiro": 47
     },
     "GW14": {
-      "Bernardo Saraiva": 7,
-      "Miguel Antunes": 3,
-      "Diogo Lopes": 1,
+      "Bernardo Saraiva": 10,
+      "Miguel Antunes": 15,
+      "Diogo Lopes": 7,
       "João Leitão": 9,
-      "Diogo Amarelo": 5,
-      "António Moreira": 5,
+      "Diogo Amarelo": 18,
+      "António Moreira": 7,
       "João Pires": 5,
-      "Rui Bimba": 4,
-      "Tiago Monteiro": 10
+      "Rui Bimba": 5,
+      "Tiago Monteiro": 12
     }
   },
   "transfers": {
@@ -521,7 +521,7 @@
       "Miguel Antunes": 3,
       "Diogo Lopes": 3,
       "João Leitão": 0,
-      "Diogo Amarelo": 1,
+      "Diogo Amarelo": 2,
       "António Moreira": 0,
       "João Pires": 0,
       "Rui Bimba": 1,
@@ -1384,17 +1384,17 @@
       },
       "Miguel Antunes": {
         "c": "Calvert-Lewin",
-        "pts": 0,
+        "pts": 5,
         "mult": 2,
-        "best": "Wirtz",
-        "best_pts": 2
+        "best": "Calvert-Lewin",
+        "best_pts": 5
       },
       "Diogo Lopes": {
         "c": "De Cuyper",
         "pts": 0,
         "mult": 2,
-        "best": "Tavernier",
-        "best_pts": 1
+        "best": "Calvert-Lewin",
+        "best_pts": 5
       },
       "João Leitão": {
         "c": "Haaland",
@@ -1405,10 +1405,10 @@
       },
       "Diogo Amarelo": {
         "c": "Calvert-Lewin",
-        "pts": 0,
+        "pts": 5,
         "mult": 2,
-        "best": "Szoboszlai",
-        "best_pts": 2
+        "best": "Calvert-Lewin",
+        "best_pts": 5
       },
       "António Moreira": {
         "c": "B.Fernandes",
@@ -3347,5 +3347,5 @@
     "gw": 15,
     "time": "2026-12-12T13:30:00Z"
   },
-  "updated_at": "2026-12-05T15:02:22+00:00"
+  "updated_at": "2026-12-05T15:17:18+00:00"
 }
