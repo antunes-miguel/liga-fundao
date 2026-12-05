@@ -205,15 +205,15 @@
       "Tiago Monteiro": 47
     },
     "GW14": {
-      "Miguel Antunes": 44,
-      "Bernardo Saraiva": 27,
-      "Diogo Lopes": 43,
-      "Diogo Amarelo": 54,
-      "João Leitão": 25,
+      "Miguel Antunes": 51,
+      "Bernardo Saraiva": 34,
+      "Diogo Lopes": 50,
+      "Diogo Amarelo": 61,
+      "João Leitão": 39,
       "António Moreira": 43,
-      "João Pires": 48,
-      "Rui Bimba": 36,
-      "Tiago Monteiro": 31
+      "João Pires": 55,
+      "Rui Bimba": 50,
+      "Tiago Monteiro": 38
     }
   },
   "transfers": {
@@ -523,7 +523,7 @@
       "Diogo Amarelo": 4,
       "João Leitão": 1,
       "António Moreira": 0,
-      "João Pires": 14,
+      "João Pires": 12,
       "Rui Bimba": 4,
       "Tiago Monteiro": 8
     }
@@ -1386,8 +1386,8 @@
         "c": "Tavernier",
         "pts": 2,
         "mult": 2,
-        "best": "De Cuyper",
-        "best_pts": 6
+        "best": "Haaland",
+        "best_pts": 8
       },
       "Diogo Lopes": {
         "c": "De Cuyper",
@@ -1405,7 +1405,7 @@
       },
       "João Leitão": {
         "c": "Haaland",
-        "pts": 1,
+        "pts": 8,
         "mult": 2,
         "best": "Verbruggen",
         "best_pts": 9
@@ -1426,7 +1426,7 @@
       },
       "Rui Bimba": {
         "c": "Haaland",
-        "pts": 1,
+        "pts": 8,
         "mult": 2,
         "best": "B.Fernandes",
         "best_pts": 16
@@ -3347,5 +3347,5 @@
     "gw": 15,
     "time": "2026-12-12T13:30:00Z"
   },
-  "updated_at": "2026-12-05T20:47:19+00:00"
+  "updated_at": "2026-12-05T20:52:49+00:00"
 }
