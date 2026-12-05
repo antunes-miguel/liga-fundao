@@ -205,15 +205,15 @@
       "Tiago Monteiro": 47
     },
     "GW14": {
-      "Bernardo Saraiva": 4,
-      "Miguel Antunes": 1,
+      "Bernardo Saraiva": 6,
+      "Miguel Antunes": 2,
       "Diogo Lopes": 0,
-      "João Leitão": 3,
-      "Diogo Amarelo": 2,
-      "António Moreira": 3,
-      "João Pires": 1,
-      "Rui Bimba": 1,
-      "Tiago Monteiro": 4
+      "João Leitão": 7,
+      "Diogo Amarelo": 4,
+      "António Moreira": 4,
+      "João Pires": 3,
+      "Rui Bimba": 2,
+      "Tiago Monteiro": 7
     }
   },
   "transfers": {
@@ -517,9 +517,9 @@
       "Tiago Monteiro": 3
     },
     "GW14": {
-      "Bernardo Saraiva": 1,
-      "Miguel Antunes": 1,
-      "Diogo Lopes": 1,
+      "Bernardo Saraiva": 3,
+      "Miguel Antunes": 3,
+      "Diogo Lopes": 3,
       "João Leitão": 0,
       "Diogo Amarelo": 0,
       "António Moreira": 0,
@@ -1379,7 +1379,7 @@
         "c": "Tavernier",
         "pts": 0,
         "mult": 2,
-        "best": "Isak",
+        "best": "Jacquet",
         "best_pts": 2
       },
       "Miguel Antunes": {
@@ -1387,7 +1387,7 @@
         "pts": 0,
         "mult": 2,
         "best": "Wirtz",
-        "best_pts": 1
+        "best_pts": 2
       },
       "Diogo Lopes": {
         "c": "De Cuyper",
@@ -1400,21 +1400,21 @@
         "c": "Haaland",
         "pts": 0,
         "mult": 2,
-        "best": "Virgil",
-        "best_pts": 1
+        "best": "Rogers",
+        "best_pts": 3
       },
       "Diogo Amarelo": {
         "c": "Calvert-Lewin",
         "pts": 0,
         "mult": 2,
         "best": "Virgil",
-        "best_pts": 1
+        "best_pts": 2
       },
       "António Moreira": {
         "c": "B.Fernandes",
         "pts": 0,
         "mult": 2,
-        "best": "Isak",
+        "best": "Wirtz",
         "best_pts": 2
       },
       "João Pires": {
@@ -1422,21 +1422,21 @@
         "pts": 0,
         "mult": 2,
         "best": "Rogers",
-        "best_pts": 1
+        "best_pts": 3
       },
       "Rui Bimba": {
         "c": "Haaland",
         "pts": 0,
         "mult": 2,
         "best": "Szoboszlai",
-        "best_pts": 1
+        "best_pts": 2
       },
       "Tiago Monteiro": {
         "c": "Evanilson",
         "pts": 0,
         "mult": 2,
-        "best": "Isak",
-        "best_pts": 2
+        "best": "Rogers",
+        "best_pts": 3
       }
     }
   },
@@ -3347,5 +3347,5 @@
     "gw": 15,
     "time": "2026-12-12T13:30:00Z"
   },
-  "updated_at": "2026-12-05T13:02:20+00:00"
+  "updated_at": "2026-12-05T14:02:26+00:00"
 }
