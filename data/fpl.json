@@ -205,14 +205,14 @@
       "Tiago Monteiro": 47
     },
     "GW14": {
-      "Miguel Antunes": 53,
+      "Miguel Antunes": 59,
       "Bernardo Saraiva": 32,
-      "Diogo Lopes": 51,
+      "Diogo Lopes": 54,
       "Diogo Amarelo": 59,
-      "João Leitão": 36,
-      "António Moreira": 49,
-      "João Pires": 58,
-      "Rui Bimba": 49,
+      "João Leitão": 43,
+      "António Moreira": 52,
+      "João Pires": 59,
+      "Rui Bimba": 51,
       "Tiago Monteiro": 37
     }
   },
@@ -517,15 +517,15 @@
       "Tiago Monteiro": 3
     },
     "GW14": {
-      "Miguel Antunes": 7,
-      "Bernardo Saraiva": 13,
-      "Diogo Lopes": 4,
-      "Diogo Amarelo": 6,
-      "João Leitão": 1,
-      "António Moreira": 2,
-      "João Pires": 13,
-      "Rui Bimba": 6,
-      "Tiago Monteiro": 9
+      "Miguel Antunes": 12,
+      "Bernardo Saraiva": 19,
+      "Diogo Lopes": 5,
+      "Diogo Amarelo": 13,
+      "João Leitão": 2,
+      "António Moreira": 7,
+      "João Pires": 14,
+      "Rui Bimba": 8,
+      "Tiago Monteiro": 15
     }
   },
   "captains": {
@@ -3347,5 +3347,5 @@
     "gw": 15,
     "time": "2026-12-12T13:30:00Z"
   },
-  "updated_at": "2026-12-06T17:17:19+00:00"
+  "updated_at": "2026-12-06T18:02:22+00:00"
 }
