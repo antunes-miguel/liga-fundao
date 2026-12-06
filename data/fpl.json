@@ -205,14 +205,14 @@
       "Tiago Monteiro": 47
     },
     "GW14": {
-      "Miguel Antunes": 49,
+      "Miguel Antunes": 50,
       "Bernardo Saraiva": 32,
       "Diogo Lopes": 49,
       "Diogo Amarelo": 59,
       "João Leitão": 35,
-      "António Moreira": 43,
-      "João Pires": 54,
-      "Rui Bimba": 46,
+      "António Moreira": 45,
+      "João Pires": 56,
+      "Rui Bimba": 47,
       "Tiago Monteiro": 37
     }
   },
@@ -3347,5 +3347,5 @@
     "gw": 15,
     "time": "2026-12-12T13:30:00Z"
   },
-  "updated_at": "2026-12-06T14:02:22+00:00"
+  "updated_at": "2026-12-06T14:17:18+00:00"
 }
