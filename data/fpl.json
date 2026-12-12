@@ -216,15 +216,15 @@
       "Tiago Monteiro": 37
     },
     "GW15": {
-      "Miguel Antunes": 8,
-      "Bernardo Saraiva": 13,
-      "Diogo Lopes": 0,
+      "Miguel Antunes": 10,
+      "Bernardo Saraiva": 14,
+      "Diogo Lopes": 2,
       "António Moreira": 17,
-      "Diogo Amarelo": 5,
-      "João Leitão": 5,
-      "João Pires": 3,
-      "Rui Bimba": 12,
-      "Tiago Monteiro": 8
+      "Diogo Amarelo": 6,
+      "João Leitão": 8,
+      "João Pires": 5,
+      "Rui Bimba": 14,
+      "Tiago Monteiro": 11
     }
   },
   "transfers": {
@@ -550,13 +550,13 @@
       "Tiago Monteiro": 14
     },
     "GW15": {
-      "Miguel Antunes": 8,
+      "Miguel Antunes": 9,
       "Bernardo Saraiva": 17,
-      "Diogo Lopes": 2,
+      "Diogo Lopes": 3,
       "António Moreira": 6,
       "Diogo Amarelo": 8,
       "João Leitão": 0,
-      "João Pires": 1,
+      "João Pires": 2,
       "Rui Bimba": 0,
       "Tiago Monteiro": 17
     }
@@ -1475,7 +1475,7 @@
     "GW15": {
       "Miguel Antunes": {
         "c": "Haaland",
-        "pts": 0,
+        "pts": 1,
         "mult": 2,
         "best": "Wirtz",
         "best_pts": 3
@@ -1491,8 +1491,8 @@
         "c": "De Cuyper",
         "pts": 0,
         "mult": 2,
-        "best": "Raya",
-        "best_pts": 0
+        "best": "Gvardiol",
+        "best_pts": 1
       },
       "António Moreira": {
         "c": "B.Fernandes",
@@ -1510,7 +1510,7 @@
       },
       "João Leitão": {
         "c": "Haaland",
-        "pts": 0,
+        "pts": 1,
         "mult": 2,
         "best": "Wirtz",
         "best_pts": 3
@@ -1524,14 +1524,14 @@
       },
       "Rui Bimba": {
         "c": "Haaland",
-        "pts": 0,
+        "pts": 1,
         "mult": 2,
         "best": "Hall",
         "best_pts": 9
       },
       "Tiago Monteiro": {
         "c": "Haaland",
-        "pts": 0,
+        "pts": 1,
         "mult": 2,
         "best": "Szoboszlai",
         "best_pts": 3
@@ -3565,5 +3565,5 @@
     "gw": 16,
     "time": "2026-12-19T11:00:00Z"
   },
-  "updated_at": "2026-12-12T17:32:24+00:00"
+  "updated_at": "2026-12-12T17:47:19+00:00"
 }
