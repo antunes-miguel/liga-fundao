@@ -218,13 +218,13 @@
     "GW15": {
       "Miguel Antunes": 22,
       "Bernardo Saraiva": 20,
-      "Diogo Lopes": 7,
-      "João Leitão": 28,
+      "Diogo Lopes": 10,
+      "João Leitão": 29,
       "António Moreira": 17,
       "Diogo Amarelo": 12,
-      "João Pires": 19,
+      "João Pires": 20,
       "Rui Bimba": 26,
-      "Tiago Monteiro": 31
+      "Tiago Monteiro": 32
     }
   },
   "transfers": {
@@ -550,13 +550,13 @@
       "Tiago Monteiro": 14
     },
     "GW15": {
-      "Miguel Antunes": 17,
+      "Miguel Antunes": 18,
       "Bernardo Saraiva": 17,
-      "Diogo Lopes": 11,
+      "Diogo Lopes": 12,
       "João Leitão": 0,
       "António Moreira": 6,
       "Diogo Amarelo": 8,
-      "João Pires": 1,
+      "João Pires": 4,
       "Rui Bimba": 0,
       "Tiago Monteiro": 17
     }
@@ -1499,7 +1499,7 @@
         "pts": 7,
         "mult": 2,
         "best": "Rogers",
-        "best_pts": 9
+        "best_pts": 10
       },
       "António Moreira": {
         "c": "B.Fernandes",
@@ -1520,7 +1520,7 @@
         "pts": 0,
         "mult": 2,
         "best": "Rogers",
-        "best_pts": 9
+        "best_pts": 10
       },
       "Rui Bimba": {
         "c": "Haaland",
@@ -1534,7 +1534,7 @@
         "pts": 7,
         "mult": 2,
         "best": "Rogers",
-        "best_pts": 9
+        "best_pts": 10
       }
     }
   },
@@ -3565,5 +3565,5 @@
     "gw": 16,
     "time": "2026-12-19T11:00:00Z"
   },
-  "updated_at": "2026-12-12T19:17:19+00:00"
+  "updated_at": "2026-12-12T19:32:31+00:00"
 }
