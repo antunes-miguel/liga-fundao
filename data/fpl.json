@@ -551,14 +551,14 @@
     },
     "GW15": {
       "Miguel Antunes": 8,
-      "Bernardo Saraiva": 16,
+      "Bernardo Saraiva": 17,
       "Diogo Lopes": 2,
       "António Moreira": 6,
       "Diogo Amarelo": 8,
       "João Leitão": 0,
       "João Pires": 1,
       "Rui Bimba": 0,
-      "Tiago Monteiro": 16
+      "Tiago Monteiro": 17
     }
   },
   "captains": {
@@ -3557,13 +3557,13 @@
     {
       "gw": 15,
       "total": 10,
-      "played": 0,
-      "live": 3
+      "played": 3,
+      "live": 0
     }
   ],
   "next_deadline": {
     "gw": 16,
     "time": "2026-12-19T11:00:00Z"
   },
-  "updated_at": "2026-12-12T16:47:25+00:00"
+  "updated_at": "2026-12-12T17:02:26+00:00"
 }
