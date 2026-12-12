@@ -217,13 +217,13 @@
     },
     "GW15": {
       "Miguel Antunes": 8,
-      "Bernardo Saraiva": 11,
-      "Diogo Lopes": 1,
-      "António Moreira": 16,
+      "Bernardo Saraiva": 13,
+      "Diogo Lopes": 0,
+      "António Moreira": 17,
       "Diogo Amarelo": 5,
       "João Leitão": 5,
       "João Pires": 3,
-      "Rui Bimba": 11,
+      "Rui Bimba": 12,
       "Tiago Monteiro": 8
     }
   },
@@ -550,13 +550,13 @@
       "Tiago Monteiro": 14
     },
     "GW15": {
-      "Miguel Antunes": 6,
+      "Miguel Antunes": 8,
       "Bernardo Saraiva": 16,
       "Diogo Lopes": 2,
       "António Moreira": 6,
-      "Diogo Amarelo": 6,
+      "Diogo Amarelo": 8,
       "João Leitão": 0,
-      "João Pires": 0,
+      "João Pires": 1,
       "Rui Bimba": 0,
       "Tiago Monteiro": 16
     }
@@ -1485,21 +1485,21 @@
         "pts": 0,
         "mult": 2,
         "best": "Jacquet",
-        "best_pts": 6
+        "best_pts": 8
       },
       "Diogo Lopes": {
         "c": "De Cuyper",
         "pts": 0,
         "mult": 2,
-        "best": "Schade",
-        "best_pts": 1
+        "best": "Raya",
+        "best_pts": 0
       },
       "António Moreira": {
         "c": "B.Fernandes",
         "pts": 0,
         "mult": 2,
         "best": "Hall",
-        "best_pts": 7
+        "best_pts": 9
       },
       "Diogo Amarelo": {
         "c": "De Cuyper",
@@ -1527,7 +1527,7 @@
         "pts": 0,
         "mult": 2,
         "best": "Hall",
-        "best_pts": 7
+        "best_pts": 9
       },
       "Tiago Monteiro": {
         "c": "Haaland",
@@ -3565,5 +3565,5 @@
     "gw": 16,
     "time": "2026-12-19T11:00:00Z"
   },
-  "updated_at": "2026-12-12T16:32:21+00:00"
+  "updated_at": "2026-12-12T16:47:25+00:00"
 }
