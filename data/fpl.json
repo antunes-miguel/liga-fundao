@@ -216,15 +216,15 @@
       "Tiago Monteiro": 37
     },
     "GW15": {
-      "Miguel Antunes": 22,
-      "Bernardo Saraiva": 20,
-      "Diogo Lopes": 10,
-      "João Leitão": 29,
+      "Miguel Antunes": 20,
+      "Bernardo Saraiva": 19,
+      "Diogo Lopes": 9,
+      "João Leitão": 27,
       "António Moreira": 17,
-      "Diogo Amarelo": 12,
-      "João Pires": 20,
-      "Rui Bimba": 26,
-      "Tiago Monteiro": 32
+      "Diogo Amarelo": 11,
+      "João Pires": 19,
+      "Rui Bimba": 24,
+      "Tiago Monteiro": 30
     }
   },
   "transfers": {
@@ -1475,10 +1475,10 @@
     "GW15": {
       "Miguel Antunes": {
         "c": "Haaland",
-        "pts": 7,
+        "pts": 6,
         "mult": 2,
         "best": "Haaland",
-        "best_pts": 7
+        "best_pts": 6
       },
       "Bernardo Saraiva": {
         "c": "B.Fernandes",
@@ -1492,11 +1492,11 @@
         "pts": 0,
         "mult": 2,
         "best": "Haaland",
-        "best_pts": 7
+        "best_pts": 6
       },
       "João Leitão": {
         "c": "Haaland",
-        "pts": 7,
+        "pts": 6,
         "mult": 2,
         "best": "Rogers",
         "best_pts": 10
@@ -1513,7 +1513,7 @@
         "pts": 0,
         "mult": 2,
         "best": "Haaland",
-        "best_pts": 7
+        "best_pts": 6
       },
       "João Pires": {
         "c": "B.Fernandes",
@@ -1524,14 +1524,14 @@
       },
       "Rui Bimba": {
         "c": "Haaland",
-        "pts": 7,
+        "pts": 6,
         "mult": 2,
         "best": "Hall",
         "best_pts": 9
       },
       "Tiago Monteiro": {
         "c": "Haaland",
-        "pts": 7,
+        "pts": 6,
         "mult": 2,
         "best": "Rogers",
         "best_pts": 10
@@ -3557,13 +3557,13 @@
     {
       "gw": 15,
       "total": 10,
-      "played": 3,
-      "live": 1
+      "played": 4,
+      "live": 0
     }
   ],
   "next_deadline": {
     "gw": 16,
     "time": "2026-12-19T11:00:00Z"
   },
-  "updated_at": "2026-12-12T19:32:31+00:00"
+  "updated_at": "2026-12-12T19:47:19+00:00"
 }
