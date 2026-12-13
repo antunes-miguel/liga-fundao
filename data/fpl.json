@@ -216,15 +216,15 @@
       "Tiago Monteiro": 37
     },
     "GW15": {
-      "Miguel Antunes": 51,
+      "Miguel Antunes": 52,
       "Bernardo Saraiva": 35,
-      "Diogo Lopes": 43,
-      "Diogo Amarelo": 47,
-      "António Moreira": 45,
+      "Diogo Lopes": 44,
+      "Diogo Amarelo": 48,
+      "António Moreira": 46,
       "João Leitão": 43,
       "João Pires": 32,
       "Rui Bimba": 49,
-      "Tiago Monteiro": 56
+      "Tiago Monteiro": 57
     }
   },
   "transfers": {
@@ -555,10 +555,10 @@
       "Diogo Lopes": 14,
       "Diogo Amarelo": 20,
       "António Moreira": 6,
-      "João Leitão": 0,
+      "João Leitão": 3,
       "João Pires": 6,
       "Rui Bimba": 6,
-      "Tiago Monteiro": 16
+      "Tiago Monteiro": 17
     }
   },
   "captains": {
@@ -1478,7 +1478,7 @@
         "pts": 6,
         "mult": 2,
         "best": "N.Jackson",
-        "best_pts": 12
+        "best_pts": 13
       },
       "Bernardo Saraiva": {
         "c": "B.Fernandes",
@@ -1491,22 +1491,22 @@
         "c": "De Cuyper",
         "pts": 2,
         "mult": 2,
-        "best": "Gomez",
-        "best_pts": 12
+        "best": "N.Jackson",
+        "best_pts": 13
       },
       "Diogo Amarelo": {
         "c": "De Cuyper",
         "pts": 2,
         "mult": 2,
-        "best": "Manzambi",
-        "best_pts": 12
+        "best": "N.Jackson",
+        "best_pts": 13
       },
       "António Moreira": {
         "c": "B.Fernandes",
         "pts": 0,
         "mult": 2,
         "best": "N.Jackson",
-        "best_pts": 12
+        "best_pts": 13
       },
       "João Leitão": {
         "c": "Haaland",
@@ -1534,7 +1534,7 @@
         "pts": 6,
         "mult": 2,
         "best": "N.Jackson",
-        "best_pts": 12
+        "best_pts": 13
       }
     }
   },
@@ -3565,5 +3565,5 @@
     "gw": 16,
     "time": "2026-12-19T11:00:00Z"
   },
-  "updated_at": "2026-12-13T17:47:26+00:00"
+  "updated_at": "2026-12-13T18:02:21+00:00"
 }
