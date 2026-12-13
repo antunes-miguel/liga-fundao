@@ -216,15 +216,15 @@
       "Tiago Monteiro": 37
     },
     "GW15": {
-      "Miguel Antunes": 20,
-      "Bernardo Saraiva": 19,
-      "Diogo Lopes": 9,
-      "João Leitão": 27,
-      "António Moreira": 17,
-      "Diogo Amarelo": 11,
-      "João Pires": 19,
-      "Rui Bimba": 24,
-      "Tiago Monteiro": 30
+      "Miguel Antunes": 24,
+      "Bernardo Saraiva": 23,
+      "Diogo Lopes": 14,
+      "João Leitão": 31,
+      "António Moreira": 21,
+      "Diogo Amarelo": 16,
+      "João Pires": 22,
+      "Rui Bimba": 28,
+      "Tiago Monteiro": 32
     }
   },
   "transfers": {
@@ -550,14 +550,14 @@
       "Tiago Monteiro": 14
     },
     "GW15": {
-      "Miguel Antunes": 18,
-      "Bernardo Saraiva": 17,
-      "Diogo Lopes": 12,
+      "Miguel Antunes": 19,
+      "Bernardo Saraiva": 18,
+      "Diogo Lopes": 13,
       "João Leitão": 0,
       "António Moreira": 6,
-      "Diogo Amarelo": 8,
-      "João Pires": 4,
-      "Rui Bimba": 0,
+      "Diogo Amarelo": 11,
+      "João Pires": 6,
+      "Rui Bimba": 3,
       "Tiago Monteiro": 17
     }
   },
@@ -1489,7 +1489,7 @@
       },
       "Diogo Lopes": {
         "c": "De Cuyper",
-        "pts": 0,
+        "pts": 1,
         "mult": 2,
         "best": "Haaland",
         "best_pts": 6
@@ -1510,7 +1510,7 @@
       },
       "Diogo Amarelo": {
         "c": "De Cuyper",
-        "pts": 0,
+        "pts": 1,
         "mult": 2,
         "best": "Haaland",
         "best_pts": 6
@@ -3565,5 +3565,5 @@
     "gw": 16,
     "time": "2026-12-19T11:00:00Z"
   },
-  "updated_at": "2026-12-13T14:02:21+00:00"
+  "updated_at": "2026-12-13T14:17:18+00:00"
 }
