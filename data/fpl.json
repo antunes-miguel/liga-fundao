@@ -218,7 +218,7 @@
     "GW15": {
       "Miguel Antunes": 39,
       "Bernardo Saraiva": 35,
-      "Diogo Lopes": 30,
+      "Diogo Lopes": 31,
       "João Leitão": 43,
       "António Moreira": 33,
       "Diogo Amarelo": 23,
@@ -555,8 +555,8 @@
       "Diogo Lopes": 14,
       "João Leitão": 0,
       "António Moreira": 6,
-      "Diogo Amarelo": 18,
-      "João Pires": 5,
+      "Diogo Amarelo": 20,
+      "João Pires": 6,
       "Rui Bimba": 6,
       "Tiago Monteiro": 17
     }
@@ -1492,7 +1492,7 @@
         "pts": 2,
         "mult": 2,
         "best": "Gomez",
-        "best_pts": 11
+        "best_pts": 12
       },
       "João Leitão": {
         "c": "Haaland",
@@ -3557,13 +3557,13 @@
     {
       "gw": 15,
       "total": 10,
-      "played": 4,
-      "live": 3
+      "played": 7,
+      "live": 0
     }
   ],
   "next_deadline": {
     "gw": 16,
     "time": "2026-12-19T11:00:00Z"
   },
-  "updated_at": "2026-12-13T15:47:18+00:00"
+  "updated_at": "2026-12-13T16:02:24+00:00"
 }
