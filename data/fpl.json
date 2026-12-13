@@ -216,14 +216,14 @@
       "Tiago Monteiro": 37
     },
     "GW15": {
-      "Miguel Antunes": 33,
-      "Bernardo Saraiva": 32,
-      "Diogo Lopes": 21,
-      "João Leitão": 39,
-      "António Moreira": 30,
-      "Diogo Amarelo": 18,
+      "Miguel Antunes": 35,
+      "Bernardo Saraiva": 31,
+      "Diogo Lopes": 19,
+      "João Leitão": 38,
+      "António Moreira": 29,
+      "Diogo Amarelo": 16,
       "João Pires": 30,
-      "Rui Bimba": 36,
+      "Rui Bimba": 39,
       "Tiago Monteiro": 40
     }
   },
@@ -550,14 +550,14 @@
       "Tiago Monteiro": 14
     },
     "GW15": {
-      "Miguel Antunes": 19,
+      "Miguel Antunes": 18,
       "Bernardo Saraiva": 18,
       "Diogo Lopes": 13,
       "João Leitão": 0,
       "António Moreira": 6,
-      "Diogo Amarelo": 18,
-      "João Pires": 6,
-      "Rui Bimba": 3,
+      "Diogo Amarelo": 16,
+      "João Pires": 5,
+      "Rui Bimba": 2,
       "Tiago Monteiro": 17
     }
   },
@@ -1489,7 +1489,7 @@
       },
       "Diogo Lopes": {
         "c": "De Cuyper",
-        "pts": 2,
+        "pts": 1,
         "mult": 2,
         "best": "Gomez",
         "best_pts": 6
@@ -1510,7 +1510,7 @@
       },
       "Diogo Amarelo": {
         "c": "De Cuyper",
-        "pts": 2,
+        "pts": 1,
         "mult": 2,
         "best": "Haaland",
         "best_pts": 6
@@ -3565,5 +3565,5 @@
     "gw": 16,
     "time": "2026-12-19T11:00:00Z"
   },
-  "updated_at": "2026-12-13T15:02:21+00:00"
+  "updated_at": "2026-12-13T15:17:25+00:00"
 }
