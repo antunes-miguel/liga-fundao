@@ -161,6 +161,8 @@ def main():
                  if e.get("deadline_time") and parse_utc(e["deadline_time"]) <= now and e["id"] not in done}
     player_names = {e["id"]: e["web_name"] for e in boot["elements"]}
     player_pos = {e["id"]: e["element_type"] for e in boot["elements"]}  # 1 GK, 2 DEF, 3 MID, 4 FWD
+    club_short = {t["id"]: t["short_name"] for t in boot["teams"]}
+    player_club = {e["id"]: club_short.get(e["team"]) for e in boot["elements"]}  # current club, e.g. "ARS"
 
     # Finished GWs never change, so reuse the captain and XI data we already have. The exception:
     # what was stored while a GW was still provisional is recomputed once, when the GW becomes final.
@@ -317,6 +319,7 @@ def main():
         "xi_names": {str(i): player_names.get(i, str(i)) for i in sorted(
             {i for gw in xi.values() for ids in gw.values() for i in ids} | squad_ids)},
         "xi_pos": {str(i): player_pos[i] for i in sorted(squad_ids) if i in player_pos},
+        "xi_team": {str(i): player_club[i] for i in sorted(squad_ids) if player_club.get(i)},
         "chips_used": chips_used,
         "provisional": provisional,
         "next_deadline": next_deadline(events, now),

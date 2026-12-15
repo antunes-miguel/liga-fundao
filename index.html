@@ -603,14 +603,14 @@ body.on-profile .app{padding-bottom:calc(32px + env(safe-area-inset-bottom,0px))
 .pl .pt{min-width:34px;padding:3px 7px;border-radius:8px;background:rgba(0,0,0,.34);font:700 14px/1 var(--body);font-variant-numeric:tabular-nums}
 .pl .pt.hi{background:#fff;color:var(--forest)}
 .pl .pt.none{opacity:.45}
-.pl .dot{width:34px;height:34px;border-radius:999px;background:var(--wine);box-shadow:inset 0 0 0 2px rgba(255,255,255,.7);display:grid;place-items:center;font:700 11px var(--display);letter-spacing:.02em}
+.pl .dot{width:34px;height:34px;border-radius:999px;background:var(--k,var(--wine));color:var(--kt,#fff);box-shadow:inset 0 0 0 2px rgba(255,255,255,.7),0 0 0 1px rgba(0,0,0,.28);display:grid;place-items:center;font:700 11px var(--display);letter-spacing:.02em}
 .pl .bds{position:absolute;top:-4px;right:8px;display:flex;gap:2px}
 .bench{margin-top:10px;border-radius:14px;padding:10px 6px;background:color-mix(in srgb,var(--text) 6%,var(--surface))}
 .bench h3{margin:0 0 4px 8px;font-size:12px;font-weight:700;color:var(--text-3);letter-spacing:.06em;text-transform:uppercase}
 .bench .line{padding:2px 0}
 .bench .pl .nm{color:var(--text-2)}
 .bench .pl .pt{background:var(--surface-2);color:var(--text-2)}
-.bench .pl .dot{background:var(--surface-2);color:var(--text-2);box-shadow:none}
+.bench .pl .dot{opacity:.7}
 .bench .pl.out{opacity:.6}
 @media (min-width:640px){.pitch,.bench{max-width:520px;margin-inline:auto}}
 </style>
@@ -875,7 +875,7 @@ let PAGAMENTOS = {};         /* id → [{data|null, valor}] */
 let UNKNOWN_PAY = [];        /* nomes de MANUAL_PAYMENTS que não são jogadores */
 let PROV = new Map();        /* jornada → {gw, total, played, live} das que ainda não são finais */
 let UPDATED = null;
-let SQ = {}, PTS = {}, POSN = {}, TEAM_GWS = [], TEAM_GW = null, LASTFINAL = 0;  /* equipas: jornada → id → registo; jornada → {id FPL: pontos}; id FPL → posição */
+let SQ = {}, PTS = {}, POSN = {}, CLUBOF = {}, TEAM_GWS = [], TEAM_GW = null, LASTFINAL = 0;  /* equipas: jornada → id → registo; jornada → {id FPL: pontos}; id FPL → posição */
 
 const shared = (a, b) => XI[a].filter(p => XI[b].includes(p));
 const nm = ids => ids.map(i => XIN[i] || XIN[String(i)] || '?');
@@ -959,7 +959,7 @@ function buildData(d){
     }
   }
 
-  SQ = {}; PTS = {}; POSN = d.xi_pos || {}; LASTFINAL = d.last_gw || 0;
+  SQ = {}; PTS = {}; POSN = d.xi_pos || {}; CLUBOF = d.xi_team || {}; LASTFINAL = d.last_gw || 0;
   Object.entries(d.squads || {}).forEach(([key, byName]) => {
     const rows = {};
     PLAYERS.forEach(p => { if (byName[p.name]) rows[p.id] = byName[p.name]; });
@@ -1549,6 +1549,15 @@ function renderPerfil(id){
 
 /* ═════════ Equipa de um jogador numa jornada ═════════ */
 const POS2 = ['', 'GR', 'DE', 'ME', 'AV'];
+/* Club shirt colours: [circle, text]. Keyed by FPL's short name; a club missing here (promoted next season) gets the brand wine.
+   Update the list when the Premier League clubs change. */
+const CLUB = {
+  ARS:['#DB0007','#fff'], AVL:['#670E36','#fff'], BHA:['#0057B8','#fff'], BOU:['#DA291C','#fff'], BRE:['#E30613','#fff'],
+  CHE:['#034694','#fff'], COV:['#5CBFEB','#10243A'], CRY:['#1B458F','#fff'], EVE:['#003399','#fff'], FUL:['#FFFFFF','#1B1B1B'],
+  HUL:['#F5A12D','#1B1B1B'], IPS:['#3A64A3','#fff'], LEE:['#FFFFFF','#1D428A'], LIV:['#C8102E','#fff'], MCI:['#6CABDD','#10243A'],
+  MUN:['#DA291C','#fff'], NEW:['#241F20','#fff'], NFO:['#DD0000','#fff'], SUN:['#EB172B','#fff'], TOT:['#132257','#fff'],
+};
+const clubCol = pid => CLUB[CLUBOF[pid]] || ['#5C1A2A', '#fff'];
 const FPL_CHIP = {wildcard: 'Wildcard', bboost: 'Bench Boost', '3xc': 'Triple Captain', freehit: 'Free Hit'};
 const escH = t => String(t).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 /* The squad as it counts: the FPL multipliers plus the automatic substitutions. While a gameweek is under way
@@ -1563,7 +1572,7 @@ function teamFor(id, g){
     m[io] = 0; came.add(i);
   });
   const bb = r.chip === 'bboost';
-  const items = ids.map((pid, k) => ({id: pid, name: XIN[pid] || XIN[String(pid)] || '?', t: POSN[pid] || 3, pos: k + 1, m: m[k],
+  const items = ids.map((pid, k) => ({id: pid, name: XIN[pid] || XIN[String(pid)] || '?', t: POSN[pid] || 3, pos: k + 1, m: m[k], club: clubCol(pid),
     pts: pts ? (pts[pid] ?? 0) : null, came: came.has(pid) && m[k] > 0, out: m[k] === 0 && [...came].length > 0 && (r.s || '').split(',').some(x => +x.split('>')[0] === pid)}));
   const start = bb ? items.filter(x => x.pos <= 11) : items.filter(x => x.m > 0);
   const bench = bb ? items.filter(x => x.pos > 11) : items.filter(x => x.m === 0);
@@ -1576,7 +1585,7 @@ function teamFor(id, g){
 const playerHTML = (x, t, bench) => {
   const v = t.val(x), cap = x.m > 1;
   const label = `${x.name}${cap ? ', capitão' : ''}${x.came ? ', entrou por substituição' : ''}${v === null ? '' : ', ' + v + ' pontos'}`;
-  return `<div class="pl${bench && x.out ? ' out' : ''}" role="img" aria-label="${escH(label)}"><span class="dot" aria-hidden="true">${POS2[x.t]}</span>`
+  return `<div class="pl${bench && x.out ? ' out' : ''}" role="img" aria-label="${escH(label)}"><span class="dot" aria-hidden="true" style="--k:${x.club[0]};--kt:${x.club[1]}">${POS2[x.t]}</span>`
     + `<span class="bds" aria-hidden="true">${cap ? '<i class="bd c">C</i>' : ''}${x.came ? '<i class="bd s">↑</i>' : ''}</span>`
     + `<span class="nm" aria-hidden="true">${escH(x.name)}</span><span class="pt${cap && !bench ? ' hi' : ''}${v === null ? ' none' : ''}" aria-hidden="true">${v === null ? '–' : v}</span></div>`;
 };
@@ -1613,9 +1622,10 @@ function equipaImage(id, g){
     ctx.restore();
     const player = (x, cx, top, r, dim) => {
       const v = t.val(x), cap = x.m > 1;
-      ctx.beginPath(); ctx.arc(cx, top + r, r, 0, Math.PI * 2); ctx.fillStyle = dim ? '#3A2A33' : '#5C1A2A'; ctx.fill();
-      ctx.lineWidth = 4; ctx.strokeStyle = dim ? 'rgba(255,255,255,.35)' : 'rgba(255,255,255,.8)'; ctx.stroke();
-      ctx.textAlign = 'center'; ctx.fillStyle = dim ? IMG.mute : '#fff'; ctx.font = `700 ${r * .62}px ${DISPLAY}`; ctx.fillText(POS2[x.t], cx, top + r + r * .22);
+      ctx.save(); if (dim) ctx.globalAlpha = .7;
+      ctx.beginPath(); ctx.arc(cx, top + r, r, 0, Math.PI * 2); ctx.fillStyle = x.club[0]; ctx.fill();
+      ctx.lineWidth = 4; ctx.strokeStyle = 'rgba(255,255,255,.85)'; ctx.stroke(); ctx.lineWidth = 1.5; ctx.strokeStyle = 'rgba(0,0,0,.3)'; ctx.beginPath(); ctx.arc(cx, top + r, r + 2.5, 0, Math.PI * 2); ctx.stroke();
+      ctx.textAlign = 'center'; ctx.fillStyle = x.club[1]; ctx.font = `700 ${r * .62}px ${DISPLAY}`; ctx.fillText(POS2[x.t], cx, top + r + r * .22); ctx.restore(); ctx.textAlign = 'center';
       const badge = (bx, label, fill, color) => { ctx.beginPath(); ctx.arc(bx, top + 6, 17, 0, Math.PI * 2); ctx.fillStyle = fill; ctx.fill();
         ctx.fillStyle = color; ctx.font = `700 22px ${BODY}`; ctx.fillText(label, bx, top + 14); };
       if (cap) badge(cx + r, 'C', '#fff', '#3D0F1E');
