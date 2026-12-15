@@ -598,10 +598,11 @@ button.pl[aria-expanded="true"] .dot{box-shadow:inset 0 0 0 2px #fff,0 0 0 3px v
 .pp-head small{font-size:12px;color:var(--text-2)}
 .pp-dot{flex:none;width:30px;height:30px;border-radius:999px;background:var(--k,var(--wine));color:var(--kt,#fff);display:grid;place-items:center;font:700 10px var(--display);box-shadow:inset 0 0 0 2px rgba(255,255,255,.7),0 0 0 1px rgba(0,0,0,.28)}
 .pp-x{flex:none;width:28px;height:28px;border-radius:999px;font-size:20px;line-height:1;color:var(--text-2);display:grid;place-items:center}
-.pp-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px 12px;margin:0}
-.pp-grid div{background:color-mix(in srgb,var(--text) 5%,var(--surface));border-radius:10px;padding:7px 10px}
-.pp-grid dt{font-size:11px;font-weight:600;color:var(--text-3);letter-spacing:.02em}
-.pp-grid dd{margin:2px 0 0;font-size:19px;font-weight:700}
+.pp-tab{width:100%;border-collapse:collapse;margin:0}
+.pp-tab th,.pp-tab td{padding:6px 2px;border-top:1px solid var(--line);font-size:14px}
+.pp-tab tr:first-child th,.pp-tab tr:first-child td{border-top:0}
+.pp-tab th{text-align:left;font-weight:500;color:var(--text-2)}
+.pp-tab td{text-align:right;font-weight:700;font-size:15px}
 .pp-note{margin:9px 0 0;font-size:11.5px;color:var(--text-3)}
 .stepper.on-panel{background:color-mix(in srgb,var(--text) 7%,var(--surface))}
 .stepper.on-panel button:hover:not(:disabled){background:color-mix(in srgb,var(--text) 10%,transparent)}
@@ -987,7 +988,7 @@ function buildData(d){
     if (d.pts?.[key]) PTS[num(key)] = Object.fromEntries(d.pts[key].split(',').map(x => x.split(':').map(Number)));
   });
   CLUBNAME = d.club_names || {};
-  STATS = Object.fromEntries(Object.entries(d.xi_stats || {}).map(([i, v]) => { const [pts, g, a, ppg] = v.split(','); return [i, {pts: +pts, g: +g, a: +a, ppg}]; }));
+  STATS = Object.fromEntries(Object.entries(d.xi_stats || {}).map(([i, v]) => { const [gp, pts, ppg, g, a] = v.split(','); return [i, {gp: +gp, pts: +pts, ppg, g: +g, a: +a}]; }));
   FIX = {};   /* jornada → clube → [[adversário, 'H'|'A'], …] (vazio = jornada sem jogo) */
   Object.entries(d.fix || {}).forEach(([key, str]) => {
     const m = {};
@@ -1636,8 +1637,10 @@ function showPop(btn){
   btn.setAttribute('aria-expanded', 'true');
   pop.innerHTML = `<div class="pp-head"><span class="pp-dot" style="--k:${x.club[0]};--kt:${x.club[1]}" aria-hidden="true">${POS2[x.t]}</span>`
     + `<div><b>${escH(x.name)}</b><small>${escH(club)}</small></div><button type="button" class="pp-x" aria-label="Fechar">×</button></div>`
-    + `<dl class="pp-grid"><div><dt>Pontos</dt><dd class="num">${st.pts}</dd></div><div><dt>Golos</dt><dd class="num">${st.g}</dd></div>`
-    + `<div><dt>Assistências</dt><dd class="num">${st.a}</dd></div><div><dt>Pontos/jogo</dt><dd class="num">${String(st.ppg).replace('.', ',')}</dd></div></dl>`
+    + `<table class="pp-tab"><tbody>`
+    + [['Jogos jogados', st.gp], ['Pontos', st.pts], ['Pontos por jogo', String(st.ppg).replace('.', ',')], ['Golos', st.g], ['Assistências', st.a]]
+        .map(([k, val]) => `<tr><th scope="row">${k}</th><td class="num">${val}</td></tr>`).join('')
+    + `</tbody></table>`
     + `<p class="pp-note">Época até agora · J${TEAM_CUR.g}: ${v === null ? 'sem pontos ainda' : v + ' pts' + (x.m > 1 ? ` (×${x.m})` : '')}</p>`;
   pop.hidden = false; pop.style.visibility = 'hidden';
   const pr = panel.getBoundingClientRect(), br = btn.getBoundingClientRect(), w = pop.offsetWidth, h = pop.offsetHeight;

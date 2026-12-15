@@ -164,8 +164,15 @@ def main():
     club_short = {t["id"]: t["short_name"] for t in boot["teams"]}
     player_club = {e["id"]: club_short.get(e["team"]) for e in boot["elements"]}  # current club, e.g. "ARS"
     club_names = {t["short_name"]: t["name"] for t in boot["teams"]}
-    # Season so far, as FPL has it now: "total points,goals,assists,points per game"
-    player_stats = {e["id"]: f'{e["total_points"]},{e["goals_scored"]},{e["assists"]},{e["points_per_game"]}'
+    def games_played(e):
+        """Appearances (any minutes, substitute appearances included). FPL has no such field (`starts` only
+        counts starting XIs), but its points_per_game is total points over appearances."""
+        ppg = float(e["points_per_game"] or 0)
+        if ppg > 0:
+            return round(e["total_points"] / ppg)
+        return 0 if e["minutes"] == 0 else max(e["starts"], -(-e["minutes"] // 90))  # 0 points: estimate
+    # Season so far, as FPL has it now: "games played,total points,points per game,goals,assists"
+    player_stats = {e["id"]: f'{games_played(e)},{e["total_points"]},{e["points_per_game"]},{e["goals_scored"]},{e["assists"]}'
                     for e in boot["elements"]}
 
     # Finished GWs never change, so reuse the captain and XI data we already have. The exception:
