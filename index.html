@@ -603,7 +603,6 @@ button.pl[aria-expanded="true"] .dot{box-shadow:inset 0 0 0 2px #fff,0 0 0 3px v
 .pp-tab tr:first-child th,.pp-tab tr:first-child td{border-top:0}
 .pp-tab th{text-align:left;font-weight:500;color:var(--text-2)}
 .pp-tab td{text-align:right;font-weight:700;font-size:15px}
-.pp-note{margin:9px 0 0;font-size:11.5px;color:var(--text-3)}
 .stepper.on-panel{background:color-mix(in srgb,var(--text) 7%,var(--surface))}
 .stepper.on-panel button:hover:not(:disabled){background:color-mix(in srgb,var(--text) 10%,transparent)}
 .stepper.on-panel output{min-width:64px;color:var(--text)}
@@ -1632,7 +1631,7 @@ function hidePop(){
 function showPop(btn){
   const x = TEAM_CUR && [...TEAM_CUR.t.start, ...TEAM_CUR.t.bench].find(p => String(p.id) === btn.dataset.pid), st = x && STATS[x.id];
   if (!st) return;
-  const pop = $('#tm-pop'), panel = $('#pf-team-panel'), v = TEAM_CUR.t.val(x), club = CLUBNAME[CLUBOF[x.id]] || CLUBOF[x.id] || '';
+  const pop = $('#tm-pop'), panel = $('#pf-team-panel'), club = CLUBNAME[CLUBOF[x.id]] || CLUBOF[x.id] || '';
   document.querySelectorAll('#tm-body .pl[aria-expanded="true"]').forEach(b => b.setAttribute('aria-expanded', 'false'));
   btn.setAttribute('aria-expanded', 'true');
   pop.innerHTML = `<div class="pp-head"><span class="pp-dot" style="--k:${x.club[0]};--kt:${x.club[1]}" aria-hidden="true">${POS2[x.t]}</span>`
@@ -1640,8 +1639,7 @@ function showPop(btn){
     + `<table class="pp-tab"><tbody>`
     + [['Jogos jogados', st.gp], ['Pontos', st.pts], ['Pontos por jogo', String(st.ppg).replace('.', ',')], ['Golos', st.g], ['Assistências', st.a]]
         .map(([k, val]) => `<tr><th scope="row">${k}</th><td class="num">${val}</td></tr>`).join('')
-    + `</tbody></table>`
-    + `<p class="pp-note">Época até agora · J${TEAM_CUR.g}: ${v === null ? 'sem pontos ainda' : v + ' pts' + (x.m > 1 ? ` (×${x.m})` : '')}</p>`;
+    + `</tbody></table>`;
   pop.hidden = false; pop.style.visibility = 'hidden';
   const pr = panel.getBoundingClientRect(), br = btn.getBoundingClientRect(), w = pop.offsetWidth, h = pop.offsetHeight;
   let left = br.left - pr.left + br.width / 2 - w / 2; left = Math.max(8, Math.min(left, pr.width - w - 8));
