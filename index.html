@@ -1590,8 +1590,8 @@ function teamFor(id, g){
   const form = [2, 3, 4].map(t => start.filter(x => x.t === t).length).join('-');
   return {start, bench, total, benchPts, form, bb, chip: FPL_CHIP[r.chip] || null, val};
 }
-/* "MCI (C)" at home, "mci (F)" away; two matches joined with "·"; no match "–"; null when the fixtures are unknown */
-const oppText = x => x.opp === null ? '' : x.opp.length ? x.opp.map(([o, ha]) => ha === 'H' ? `${o} (C)` : `${o.toLowerCase()} (F)`).join(' · ') : '–';
+/* "MCI (C)" at home, "MCI (F)" away; two matches joined with "·"; no match "–"; null when the fixtures are unknown */
+const oppText = x => x.opp === null ? '' : x.opp.length ? x.opp.map(([o, ha]) => ha === 'H' ? `${o} (C)` : `${o} (F)`).join(' · ') : '–';
 const playerHTML = (x, t, bench) => {
   const v = t.val(x), cap = x.m > 1;
   const label = `${x.name}${x.opp && x.opp.length ? ', ' + x.opp.map(([o, ha]) => (ha === 'H' ? 'em casa com ' : 'fora com ') + o).join(' e ') : ''}${cap ? ', capitão' : ''}${x.came ? ', entrou por substituição' : ''}${v === null ? '' : ', ' + v + ' pontos'}`;
