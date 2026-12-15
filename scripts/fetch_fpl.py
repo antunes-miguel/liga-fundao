@@ -163,6 +163,17 @@ def main():
     player_pos = {e["id"]: e["element_type"] for e in boot["elements"]}  # 1 GK, 2 DEF, 3 MID, 4 FWD
     club_short = {t["id"]: t["short_name"] for t in boot["teams"]}
     player_club = {e["id"]: club_short.get(e["team"]) for e in boot["elements"]}  # current club, e.g. "ARS"
+    club_names = {t["short_name"]: t["name"] for t in boot["teams"]}
+    def games_played(e):
+        """Appearances (any minutes, substitute appearances included). FPL has no such field (`starts` only
+        counts starting XIs), but its points_per_game is total points over appearances."""
+        ppg = float(e["points_per_game"] or 0)
+        if ppg > 0:
+            return round(e["total_points"] / ppg)
+        return 0 if e["minutes"] == 0 else max(e["starts"], -(-e["minutes"] // 90))  # 0 points: estimate
+    # Season so far, as FPL has it now: "games played,total points,points per game,goals,assists"
+    player_stats = {e["id"]: f'{games_played(e)},{e["total_points"]},{e["points_per_game"]},{e["goals_scored"]},{e["assists"]}'
+                    for e in boot["elements"]}
 
     # Finished GWs never change, so reuse the captain and XI data we already have. The exception:
     # what was stored while a GW was still provisional is recomputed once, when the GW becomes final.
@@ -340,6 +351,8 @@ def main():
             {i for gw in xi.values() for ids in gw.values() for i in ids} | squad_ids)},
         "xi_pos": {str(i): player_pos[i] for i in sorted(squad_ids) if i in player_pos},
         "xi_team": {str(i): player_club[i] for i in sorted(squad_ids) if player_club.get(i)},
+        "xi_stats": {str(i): player_stats[i] for i in sorted(squad_ids) if i in player_stats},
+        "club_names": club_names,
         "chips_used": chips_used,
         "provisional": provisional,
         "next_deadline": next_deadline(events, now),
