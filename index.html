@@ -585,6 +585,34 @@ body.on-profile .app{padding-bottom:calc(32px + env(safe-area-inset-bottom,0px))
 .md-state[hidden]{display:none}
 .md-state .pill{display:inline-block;padding:4px 10px;border-radius:999px;font:700 11px/1 var(--body);letter-spacing:.14em;text-transform:uppercase;background:rgba(232,199,102,.18);color:#E8C766}
 .fail-msg{padding:32px 16px;text-align:center;color:var(--text-2)}
+/* ── Equipa (perfil) ── */
+.stepper.on-panel{background:color-mix(in srgb,var(--text) 7%,var(--surface))}
+.stepper.on-panel button:hover:not(:disabled){background:color-mix(in srgb,var(--text) 10%,transparent)}
+.stepper.on-panel output{min-width:64px;color:var(--text)}
+.team-bar{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:2px 0 12px}
+.team-sum{font-size:13px;color:var(--text-2);margin:0 0 12px}
+.team-sum b{color:var(--text)}
+.team-empty{margin:0;padding:18px 0;color:var(--text-3);font-size:14px}
+.bd{font-style:normal;display:inline-grid;place-items:center;min-width:16px;height:16px;border-radius:999px;font:700 10px/1 var(--body);padding:0 4px}
+.bd.c{background:#fff;color:var(--deep)} .bd.s{background:var(--win);color:var(--surface)}
+.pitch{border-radius:14px;padding:12px 6px 8px;color:#fff;
+  background:repeating-linear-gradient(180deg,color-mix(in srgb,var(--forest) 92%,#000) 0 44px,color-mix(in srgb,var(--forest) 82%,#fff) 44px 88px)}
+.pitch .line,.bench .line{display:flex;justify-content:space-evenly;gap:4px;padding:9px 0}
+.pl{position:relative;display:grid;justify-items:center;gap:3px;flex:1 1 0;max-width:72px;min-width:0;text-align:center}
+.pl .nm{font-size:12px;font-weight:600;max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pl .pt{min-width:34px;padding:3px 7px;border-radius:8px;background:rgba(0,0,0,.34);font:700 14px/1 var(--body);font-variant-numeric:tabular-nums}
+.pl .pt.hi{background:#fff;color:var(--forest)}
+.pl .pt.none{opacity:.45}
+.pl .dot{width:34px;height:34px;border-radius:999px;background:var(--wine);box-shadow:inset 0 0 0 2px rgba(255,255,255,.7);display:grid;place-items:center;font:700 11px var(--display);letter-spacing:.02em}
+.pl .bds{position:absolute;top:-4px;right:8px;display:flex;gap:2px}
+.bench{margin-top:10px;border-radius:14px;padding:10px 6px;background:color-mix(in srgb,var(--text) 6%,var(--surface))}
+.bench h3{margin:0 0 4px 8px;font-size:12px;font-weight:700;color:var(--text-3);letter-spacing:.06em;text-transform:uppercase}
+.bench .line{padding:2px 0}
+.bench .pl .nm{color:var(--text-2)}
+.bench .pl .pt{background:var(--surface-2);color:var(--text-2)}
+.bench .pl .dot{background:var(--surface-2);color:var(--text-2);box-shadow:none}
+.bench .pl.out{opacity:.6}
+@media (min-width:640px){.pitch,.bench{max-width:520px;margin-inline:auto}}
 </style>
 </head>
 <body>
@@ -731,6 +759,21 @@ body.on-profile .app{padding-bottom:calc(32px + env(safe-area-inset-bottom,0px))
         <p class="legend-line"><i></i>Melhor pontuação da jornada</p>
       </section>
 
+      <section class="panel" id="pf-team-panel" aria-labelledby="pf-team-h" hidden>
+        <div class="panel-head"><h2 class="h2" id="pf-team-h">Equipa</h2>
+          <button type="button" class="share-btn" id="share-team" aria-label="Partilhar a equipa desta jornada como imagem"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v13"/><path d="m7 8 5-5 5 5"/><path d="M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg></button></div>
+        <div class="team-bar">
+          <div class="stepper on-panel" role="group" aria-label="Escolher jornada da equipa">
+            <button id="tm-prev" aria-label="Jornada anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg></button>
+            <output id="tm-gw" aria-live="polite"></output>
+            <button id="tm-next" aria-label="Jornada seguinte"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></button>
+          </div>
+          <span id="tm-chip"></span>
+        </div>
+        <p class="team-sum" id="tm-sum"></p>
+        <div id="tm-body"></div>
+      </section>
+
       <section class="panel" aria-labelledby="pf-debt-h">
         <div class="panel-head"><h2 class="h2" id="pf-debt-h">Dívida</h2>
           <button type="button" class="share-btn" id="share-debt" aria-label="Partilhar a dívida deste jogador como imagem"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v13"/><path d="m7 8 5-5 5 5"/><path d="M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg></button></div>
@@ -832,6 +875,7 @@ let PAGAMENTOS = {};         /* id → [{data|null, valor}] */
 let UNKNOWN_PAY = [];        /* nomes de MANUAL_PAYMENTS que não são jogadores */
 let PROV = new Map();        /* jornada → {gw, total, played, live} das que ainda não são finais */
 let UPDATED = null;
+let SQ = {}, PTS = {}, POSN = {}, TEAM_GWS = [], TEAM_GW = null, LASTFINAL = 0;  /* equipas: jornada → id → registo; jornada → {id FPL: pontos}; id FPL → posição */
 
 const shared = (a, b) => XI[a].filter(p => XI[b].includes(p));
 const nm = ids => ids.map(i => XIN[i] || XIN[String(i)] || '?');
@@ -914,6 +958,15 @@ function buildData(d){
       XIGW = g;
     }
   }
+
+  SQ = {}; PTS = {}; POSN = d.xi_pos || {}; LASTFINAL = d.last_gw || 0;
+  Object.entries(d.squads || {}).forEach(([key, byName]) => {
+    const rows = {};
+    PLAYERS.forEach(p => { if (byName[p.name]) rows[p.id] = byName[p.name]; });
+    if (Object.keys(rows).length) SQ[num(key)] = rows;
+    if (d.pts?.[key]) PTS[num(key)] = Object.fromEntries(d.pts[key].split(',').map(x => x.split(':').map(Number)));
+  });
+  TEAM_GWS = Object.keys(SQ).map(Number).sort((a, b) => a - b);
 
   PAGAMENTOS = {}; UNKNOWN_PAY = [];
   for (const [name, v] of Object.entries(MANUAL_PAYMENTS)) {
@@ -1491,6 +1544,96 @@ function renderPerfil(id){
     if (twin) rows.push(['Onze mais parecido', `${P[twin[0]].short}<small>${twin[1]} de 11 na J${XIGW}</small>`]);
   }
   $('#pf-facts').innerHTML = rows.map(([t,v]) => `<div><dt>${t}</dt><dd class="num">${v}</dd></div>`).join('');
+  renderTeam(id);
+}
+
+/* ═════════ Equipa de um jogador numa jornada ═════════ */
+const POS2 = ['', 'GR', 'DE', 'ME', 'AV'];
+const FPL_CHIP = {wildcard: 'Wildcard', bboost: 'Bench Boost', '3xc': 'Triple Captain', freehit: 'Free Hit'};
+const escH = t => String(t).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+/* The squad as it counts: the FPL multipliers plus the automatic substitutions. While a gameweek is under way
+   FPL gives the picks before the substitutions and afterwards after them; this gives the same result for both. */
+function teamFor(id, g){
+  const r = SQ[g]?.[id]; if (!r) return null;
+  const ids = r.p.split(',').map(Number), m = [...r.m].map(Number), pts = PTS[g] || null, came = new Set();
+  (r.s ? r.s.split(',') : []).forEach(x => {
+    const [o, i] = x.split('>').map(Number), io = ids.indexOf(o), ii = ids.indexOf(i);
+    if (io < 0 || ii < 0) return;
+    if (m[ii] === 0) m[ii] = m[io];
+    m[io] = 0; came.add(i);
+  });
+  const bb = r.chip === 'bboost';
+  const items = ids.map((pid, k) => ({id: pid, name: XIN[pid] || XIN[String(pid)] || '?', t: POSN[pid] || 3, pos: k + 1, m: m[k],
+    pts: pts ? (pts[pid] ?? 0) : null, came: came.has(pid) && m[k] > 0, out: m[k] === 0 && [...came].length > 0 && (r.s || '').split(',').some(x => +x.split('>')[0] === pid)}));
+  const start = bb ? items.filter(x => x.pos <= 11) : items.filter(x => x.m > 0);
+  const bench = bb ? items.filter(x => x.pos > 11) : items.filter(x => x.m === 0);
+  const val = x => x.pts === null ? null : x.pts * Math.max(x.m, 1);
+  const total = pts ? items.reduce((t, x) => t + x.pts * x.m, 0) : null;
+  const benchPts = pts ? bench.reduce((t, x) => t + x.pts, 0) : null;
+  const form = [2, 3, 4].map(t => start.filter(x => x.t === t).length).join('-');
+  return {start, bench, total, benchPts, form, bb, chip: FPL_CHIP[r.chip] || null, val};
+}
+const playerHTML = (x, t, bench) => {
+  const v = t.val(x), cap = x.m > 1;
+  const label = `${x.name}${cap ? ', capitão' : ''}${x.came ? ', entrou por substituição' : ''}${v === null ? '' : ', ' + v + ' pontos'}`;
+  return `<div class="pl${bench && x.out ? ' out' : ''}" role="img" aria-label="${escH(label)}"><span class="dot" aria-hidden="true">${POS2[x.t]}</span>`
+    + `<span class="bds" aria-hidden="true">${cap ? '<i class="bd c">C</i>' : ''}${x.came ? '<i class="bd s">↑</i>' : ''}</span>`
+    + `<span class="nm" aria-hidden="true">${escH(x.name)}</span><span class="pt${cap && !bench ? ' hi' : ''}${v === null ? ' none' : ''}" aria-hidden="true">${v === null ? '–' : v}</span></div>`;
+};
+function renderTeam(id){
+  const panel = $('#pf-team-panel');
+  if (!TEAM_GWS.length) { panel.hidden = true; return; }
+  panel.hidden = false;
+  if (!TEAM_GWS.includes(TEAM_GW)) TEAM_GW = TEAM_GWS[TEAM_GWS.length - 1];
+  const g = TEAM_GW, k = TEAM_GWS.indexOf(g), t = teamFor(id, g), open = g > LASTFINAL;
+  $('#tm-gw').textContent = `J${g}${open ? '*' : ''}`;
+  $('#tm-prev').disabled = k === 0; $('#tm-next').disabled = k === TEAM_GWS.length - 1;
+  $('#tm-prev').onclick = () => { TEAM_GW = TEAM_GWS[k - 1]; renderTeam(id); };
+  $('#tm-next').onclick = () => { TEAM_GW = TEAM_GWS[k + 1]; renderTeam(id); };
+  $('#share-team').hidden = !t;
+  $('#share-team').onclick = () => openShare(() => equipaImage(id, g), `fantasy-fundao-equipa-${id.toLowerCase()}-j${g}.png`, `Equipa de ${P[id].short} na J${g}`);
+  if (!t) { $('#tm-chip').innerHTML = ''; $('#tm-sum').textContent = ''; $('#tm-body').innerHTML = '<p class="team-empty">Sem dados da equipa nesta jornada.</p>'; return; }
+  $('#tm-chip').innerHTML = (t.chip ? `<span class="tag chip">${t.chip}</span>` : '') + (open ? ` <span class="tag">${PROV.has(g) ? 'Provisória' : 'Sem jogos ainda'}</span>` : '');
+  const hit = HITS[g]?.[id] || 0;
+  $('#tm-sum').innerHTML = (t.total === null ? 'Equipa fechada, ainda sem pontos' : `<b>${t.total} pts</b>`) + ` · ${t.form}` + (hit ? ` · −${hit} em transferências` : '');
+  const lines = [1, 2, 3, 4].map(tp => `<div class="line">${t.start.filter(x => x.t === tp).map(x => playerHTML(x, t, false)).join('')}</div>`).join('');
+  $('#tm-body').innerHTML = `<div class="pitch">${lines}</div>`
+    + `<div class="bench"><h3>Banco${t.benchPts === null ? '' : ` · ${t.benchPts} pts`}${t.bb ? ' · contam (Bench Boost)' : ''}</h3><div class="line">${t.bench.map(x => playerHTML(x, t, true)).join('')}</div></div>`;
+}
+function equipaImage(id, g){
+  const t = teamFor(id, g);
+  return frameImage(P[id].name.toUpperCase(), `Equipa · J${g}${g > LASTFINAL ? '*' : ''}`, async (ctx, box) => {
+    ctx.textAlign = 'left'; ctx.fillStyle = '#fff'; ctx.font = `700 34px ${BODY}`;
+    const sum = (t.total === null ? 'Sem pontos ainda' : `${t.total} pts`) + ` · ${t.form}`;
+    ctx.fillText(sum, box.x + 32, box.y + 56);
+    if (t.chip) { ctx.textAlign = 'right'; ctx.font = `700 26px ${BODY}`; ctx.fillStyle = IMG.pink; ctx.fillText(t.chip, box.x + box.w - 32, box.y + 54); }
+    const px = box.x + 24, pw = box.w - 48, py = box.y + 84, ph = 704;
+    ctx.save(); ctx.beginPath(); ctx.roundRect(px, py, pw, ph, 22); ctx.clip();
+    for (let i = 0; i < 8; i++) { ctx.fillStyle = i % 2 ? '#2A5A45' : '#1B4332'; ctx.fillRect(px, py + i * ph / 8, pw, ph / 8 + 1); }
+    ctx.restore();
+    const player = (x, cx, top, r, dim) => {
+      const v = t.val(x), cap = x.m > 1;
+      ctx.beginPath(); ctx.arc(cx, top + r, r, 0, Math.PI * 2); ctx.fillStyle = dim ? '#3A2A33' : '#5C1A2A'; ctx.fill();
+      ctx.lineWidth = 4; ctx.strokeStyle = dim ? 'rgba(255,255,255,.35)' : 'rgba(255,255,255,.8)'; ctx.stroke();
+      ctx.textAlign = 'center'; ctx.fillStyle = dim ? IMG.mute : '#fff'; ctx.font = `700 ${r * .62}px ${DISPLAY}`; ctx.fillText(POS2[x.t], cx, top + r + r * .22);
+      const badge = (bx, label, fill, color) => { ctx.beginPath(); ctx.arc(bx, top + 6, 17, 0, Math.PI * 2); ctx.fillStyle = fill; ctx.fill();
+        ctx.fillStyle = color; ctx.font = `700 22px ${BODY}`; ctx.fillText(label, bx, top + 14); };
+      if (cap) badge(cx + r, 'C', '#fff', '#3D0F1E');
+      if (x.came) badge(cx - r, '↑', IMG.green, '#1B4332');
+      ctx.fillStyle = dim ? IMG.mute : '#fff'; ctx.font = `600 ${r > 30 ? 27 : 24}px ${BODY}`; ctx.fillText(fit(ctx, x.name, 160), cx, top + r * 2 + 32);
+      const txt = v === null ? '–' : String(v), w = Math.max(56, ctx.measureText(txt).width + 28), y = top + r * 2 + 46;
+      ctx.beginPath(); ctx.roundRect(cx - w / 2, y, w, 40, 12); ctx.fillStyle = cap && !dim ? '#fff' : 'rgba(0,0,0,.34)'; ctx.fill();
+      ctx.fillStyle = cap && !dim ? '#1B4332' : dim ? IMG.mute : '#fff'; ctx.font = `700 28px ${BODY}`; ctx.fillText(txt, cx, y + 30);
+    };
+    [1, 2, 3, 4].forEach((tp, row) => {
+      const xs = t.start.filter(x => x.t === tp), rowTop = py + row * ph / 4 + 12;
+      xs.forEach((x, i) => player(x, px + pw * (i + .5) / xs.length, rowTop, 36, false));
+    });
+    const by = py + ph + 18;
+    ctx.textAlign = 'left'; ctx.fillStyle = IMG.mute; ctx.font = `700 24px ${BODY}`;
+    ctx.fillText(`BANCO${t.benchPts === null ? '' : ' · ' + t.benchPts + ' PTS'}${t.bb ? ' · CONTAM' : ''}`, px + 8, by + 26);
+    t.bench.forEach((x, i) => player(x, px + pw * (i + .5) / t.bench.length, by + 40, 24, true));
+  });
 }
 $('#pf-back').onclick = () => go(backTo || 'liga');
 

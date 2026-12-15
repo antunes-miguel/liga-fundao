@@ -102,6 +102,21 @@ def starting_xi(picks):
     return [p["element"] for p in sorted(picks, key=lambda p: p["position"]) if p["position"] <= 11]
 
 
+def squad_record(resp):
+    """One manager's whole squad for a gameweek, compact (it is stored many times): the 15 player ids in
+    pick order ("p"), the multipliers as FPL returned them ("m", one digit per pick), the automatic
+    substitutions ("s", "out>in" pairs) and the chip. FPL's picks are before the automatic subs while a
+    gameweek is under way and after them once it is final; the page treats both the same way."""
+    picks = sorted(resp["picks"], key=lambda p: p["position"])
+    rec = {"p": ",".join(str(p["element"]) for p in picks), "m": "".join(str(p["multiplier"]) for p in picks)}
+    subs = resp.get("automatic_subs") or []
+    if subs:
+        rec["s"] = ",".join(f"{s['element_out']}>{s['element_in']}" for s in subs)
+    if resp.get("active_chip"):
+        rec["chip"] = resp["active_chip"]
+    return rec
+
+
 def live_total(picks, subs, live_pts):
     """(points, bench points) of a squad from live player points. FPL's own history gives the same
     numbers once a gameweek is final (checked against all finished gameweeks of the league)."""
@@ -145,13 +160,18 @@ def main():
     under_way = {e["id"] for e in events
                  if e.get("deadline_time") and parse_utc(e["deadline_time"]) <= now and e["id"] not in done}
     player_names = {e["id"]: e["web_name"] for e in boot["elements"]}
+    player_pos = {e["id"]: e["element_type"] for e in boot["elements"]}  # 1 GK, 2 DEF, 3 MID, 4 FWD
 
     # Finished GWs never change, so reuse the captain and XI data we already have. The exception:
     # what was stored while a GW was still provisional is recomputed once, when the GW becomes final.
     old_captains, old_xi, old_provisional = {}, {}, set()
+    old_squads, old_pts, old_last = {}, {}, 0
     if OUT_FILE.exists():
         old = json.loads(OUT_FILE.read_text(encoding="utf-8"))
         old_captains, old_xi = old.get("captains", {}), old.get("xi", {})
+        # Squads are reused only for gameweeks that were already final in the old file; one that has
+        # just become final (or was under way) is fetched again, because the substitutions are known now.
+        old_squads, old_pts, old_last = old.get("squads", {}), old.get("pts", {}), old.get("last_gw", 0)
         old_provisional = {f"GW{p['gw']}" for p in old.get("provisional", [])}
     live_cache = {}
 
@@ -175,6 +195,7 @@ def main():
     league, entries = league_entries()
 
     players, matchweeks, transfers, bench, captains, xi, chips_used = [], {}, {}, {}, {}, {}, {}
+    squads = {}  # gw -> manager -> squad_record
     for e in entries:
         entry_id = e["entry"]
         name = overrides.get(str(entry_id)) or overrides.get(e["player_name"]) or e["player_name"]
@@ -195,14 +216,19 @@ def main():
             bench.setdefault(key, {})[name] = gw["points_on_bench"]
             cached = None if key in old_provisional else old_captains.get(key, {}).get(name)
             cached_xi = old_xi.get(key, {}).get(name)
-            if cached is None or cached_xi is None:  # one picks call gives both
-                picks = get(f"entry/{entry_id}/event/{gw['event']}/picks/")["picks"]
+            cached_sq = old_squads.get(key, {}).get(name) if gw["event"] <= old_last else None
+            if cached is None or cached_xi is None or cached_sq is None:  # one picks call gives all three
+                resp = get(f"entry/{entry_id}/event/{gw['event']}/picks/")
+                picks = resp["picks"]
+                if cached_sq is None:
+                    cached_sq = squad_record(resp)
                 if cached is None:
                     cached = captain_pick(picks, live_points(gw["event"]), player_names)
                 if cached_xi is None:
                     cached_xi = starting_xi(picks)
             captains.setdefault(key, {})[name] = cached
             xi.setdefault(key, {})[name] = cached_xi
+            squads.setdefault(key, {})[name] = cached_sq
 
         # Gameweeks under way (the loop above only covers final ones): the XI, and, once a match has
         # started, the provisional numbers. Squads are fetched every run for those: the multipliers,
@@ -210,8 +236,9 @@ def main():
         for gw in sorted(under_way):
             key = f"GW{gw}"
             cached_xi = old_xi.get(key, {}).get(name)
+            cached_sq = old_squads.get(key, {}).get(name)
             picks_resp = None
-            if cached_xi is None or gw in scored:
+            if cached_xi is None or cached_sq is None or gw in scored:
                 try:
                     picks_resp = get(f"entry/{entry_id}/event/{gw}/picks/")
                 except RuntimeError as exc:  # not available (yet): the next run tries again
@@ -222,6 +249,10 @@ def main():
             if cached_xi is None:
                 cached_xi = starting_xi(picks_resp["picks"])
             xi.setdefault(key, {})[name] = cached_xi
+            if picks_resp is not None:
+                squads.setdefault(key, {})[name] = squad_record(picks_resp)
+            elif cached_sq is not None:
+                squads.setdefault(key, {})[name] = cached_sq
             if gw in scored and picks_resp is not None:
                 lp = live_points(gw)
                 pts, bench_pts = live_total(picks_resp["picks"], picks_resp.get("automatic_subs", []), lp)
@@ -257,7 +288,21 @@ def main():
                     chips_used[name].setdefault(chip, []).append(key)
             provisional.append(progress[gw])
 
+    # Points of every player in a squad, per gameweek ("id:points,..."), for final gameweeks and those
+    # with a match played. Final ones are reused as they were; the others come from FPL's live points.
+    pts = {}
+    for key in squads:
+        gw = int(key[2:])
+        if gw in done and gw <= old_last and key in old_pts and all(
+                key in old_squads and name in old_squads[key] for name in squads[key]):
+            pts[key] = old_pts[key]
+        elif gw in done or gw in scored:
+            lp = live_points(gw)
+            ids = sorted({int(i) for rec in squads[key].values() for i in rec["p"].split(",")})
+            pts[key] = ",".join(f"{i}:{lp.get(i, 0)}" for i in ids)
+
     order = lambda d: dict(sorted(d.items(), key=lambda kv: int(kv[0][2:])))
+    squad_ids = {int(i) for gw in squads.values() for rec in gw.values() for i in rec["p"].split(",")}
     out = {
         "league": {"id": league["id"], "name": league["name"]},
         "last_gw": max(done) if done else 0,
@@ -267,7 +312,11 @@ def main():
         "bench": order(bench),
         "captains": order(captains),
         "xi": order(xi),
-        "xi_names": {str(i): player_names.get(i, str(i)) for i in sorted({i for gw in xi.values() for ids in gw.values() for i in ids})},
+        "squads": order(squads),
+        "pts": order(pts),
+        "xi_names": {str(i): player_names.get(i, str(i)) for i in sorted(
+            {i for gw in xi.values() for ids in gw.values() for i in ids} | squad_ids)},
+        "xi_pos": {str(i): player_pos[i] for i in sorted(squad_ids) if i in player_pos},
         "chips_used": chips_used,
         "provisional": provisional,
         "next_deadline": next_deadline(events, now),
