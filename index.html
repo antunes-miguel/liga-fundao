@@ -421,12 +421,13 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .pc-foot .v{margin-top:6px;font:700 22px/1.1 var(--display)}
 .pc-foot .s{margin-top:2px;font-size:12px;color:rgba(255,255,255,.72);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 
-.weeks{display:grid;grid-template-columns:44px repeat(var(--n,10),minmax(0,1fr));column-gap:4px;row-gap:6px;align-items:end}
+.perfil .panel{min-width:0}
+.weeks{display:grid;grid-template-columns:44px repeat(var(--n,10),minmax(26px,1fr));column-gap:4px;row-gap:6px;align-items:end;padding-inline:2px}
 .wk{position:relative;height:150px;display:flex;align-items:flex-end}
 .wk .b{width:100%;border-radius:6px 6px 2px 2px;display:flex;justify-content:center;font-size:11px;font-weight:700;padding-top:4px}
 .wk .b.won{box-shadow:0 0 0 2px var(--surface),0 0 0 3.5px var(--text)}
 .wk .best{position:absolute;left:-2px;right:-2px;height:2px;border-radius:2px;background:var(--text)}
-.weeks .lbl{font-size:12px;color:var(--text-3);align-self:center}
+.weeks .lbl{font-size:12px;color:var(--text-3);align-self:center;position:sticky;left:0;z-index:1;background:var(--surface)}
 .weeks .c{font-size:11px;text-align:center;color:var(--text-2);font-variant-numeric:tabular-nums;white-space:nowrap}
 .weeks .c.gw{color:var(--text-3);font-weight:600}
 .weeks .c.zero{color:var(--win);font-weight:700}
@@ -1531,6 +1532,8 @@ function renderPerfil(id){
       </div>`).join('') +
     `<span></span>` + weeks.map(w => `<span class="c gw">J${w.g}${PROV.has(w.g) ? '*' : ''}</span>`).join('') +
     `<span class="lbl">Lugar</span>` + weeks.map(w => `<span class="c num">${ord(w.rank)}</span>`).join('');
+  /* from 26px a column the labels never overlap; with more weeks than fit it scrolls, starting at the latest ones */
+  const wkScroll = $('#pf-weeks').parentElement; wkScroll.scrollLeft = wkScroll.scrollWidth;
 
   /* Debt: season total, where that sits in the league, and every week */
   const paidRank = PLAYERS.map(p => p.id).sort((a, b) => owedSeason(a) - owedSeason(b) || byName(a, b)).indexOf(id) + 1;
