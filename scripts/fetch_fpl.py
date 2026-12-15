@@ -167,13 +167,14 @@ def main():
     # Finished GWs never change, so reuse the captain and XI data we already have. The exception:
     # what was stored while a GW was still provisional is recomputed once, when the GW becomes final.
     old_captains, old_xi, old_provisional = {}, {}, set()
-    old_squads, old_pts, old_last = {}, {}, 0
+    old_squads, old_pts, old_fix, old_last = {}, {}, {}, 0
     if OUT_FILE.exists():
         old = json.loads(OUT_FILE.read_text(encoding="utf-8"))
         old_captains, old_xi = old.get("captains", {}), old.get("xi", {})
         # Squads are reused only for gameweeks that were already final in the old file; one that has
         # just become final (or was under way) is fetched again, because the substitutions are known now.
         old_squads, old_pts, old_last = old.get("squads", {}), old.get("pts", {}), old.get("last_gw", 0)
+        old_fix = old.get("fix", {})
         old_provisional = {f"GW{p['gw']}" for p in old.get("provisional", [])}
     live_cache = {}
 
@@ -303,6 +304,24 @@ def main():
             ids = sorted({int(i) for rec in squads[key].values() for i in rec["p"].split(",")})
             pts[key] = ",".join(f"{i}:{lp.get(i, 0)}" for i in ids)
 
+    # Fixtures per gameweek ("CLUB:OPPONENT-H|A,..."; a club with two matches appears twice, none = blank),
+    # for the gameweeks that have a squad. Final gameweeks are reused.
+    fix = {}
+    for key in squads:
+        gw = int(key[2:])
+        if gw in done and gw <= old_last and key in old_fix:
+            fix[key] = old_fix[key]
+            continue
+        try:
+            parts = []
+            for fx in get(f"fixtures/?event={gw}"):
+                h, a = club_short.get(fx["team_h"]), club_short.get(fx["team_a"])
+                if h and a:
+                    parts += [f"{h}:{a}-H", f"{a}:{h}-A"]
+            fix[key] = ",".join(parts)
+        except RuntimeError as exc:
+            print(f"No fixtures for {key}: {exc}")
+
     order = lambda d: dict(sorted(d.items(), key=lambda kv: int(kv[0][2:])))
     squad_ids = {int(i) for gw in squads.values() for rec in gw.values() for i in rec["p"].split(",")}
     out = {
@@ -316,6 +335,7 @@ def main():
         "xi": order(xi),
         "squads": order(squads),
         "pts": order(pts),
+        "fix": order(fix),
         "xi_names": {str(i): player_names.get(i, str(i)) for i in sorted(
             {i for gw in xi.values() for ids in gw.values() for i in ids} | squad_ids)},
         "xi_pos": {str(i): player_pos[i] for i in sorted(squad_ids) if i in player_pos},
