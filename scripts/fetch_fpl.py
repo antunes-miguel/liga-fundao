@@ -164,6 +164,7 @@ def main():
     club_short = {t["id"]: t["short_name"] for t in boot["teams"]}
     player_club = {e["id"]: club_short.get(e["team"]) for e in boot["elements"]}  # current club, e.g. "ARS"
     club_names = {t["short_name"]: t["name"] for t in boot["teams"]}
+    player_code = {e["id"]: e["code"] for e in boot["elements"]}  # FPL's photo id (Premier League player code)
     def games_played(e):
         """Appearances (any minutes, substitute appearances included). FPL has no such field (`starts` only
         counts starting XIs), but its points_per_game is total points over appearances."""
@@ -351,6 +352,7 @@ def main():
             {i for gw in xi.values() for ids in gw.values() for i in ids} | squad_ids)},
         "xi_pos": {str(i): player_pos[i] for i in sorted(squad_ids) if i in player_pos},
         "xi_team": {str(i): player_club[i] for i in sorted(squad_ids) if player_club.get(i)},
+        "xi_code": {str(i): player_code[i] for i in sorted(squad_ids) if i in player_code},
         "xi_stats": {str(i): player_stats[i] for i in sorted(squad_ids) if i in player_stats},
         "club_names": club_names,
         "chips_used": chips_used,
