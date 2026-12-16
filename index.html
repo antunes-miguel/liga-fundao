@@ -597,7 +597,12 @@ button.pl[aria-expanded="true"] .dot{box-shadow:inset 0 0 0 2px #fff,0 0 0 3px v
 .pp-head>div{min-width:0;flex:1;display:grid;line-height:1.2}
 .pp-head b{font-size:15px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .pp-head small{font-size:12px;color:var(--text-2)}
-.pp-dot{flex:none;width:30px;height:30px;border-radius:999px;background:var(--k,var(--wine));color:var(--kt,#fff);display:grid;place-items:center;font:700 10px var(--display);box-shadow:inset 0 0 0 2px rgba(255,255,255,.7),0 0 0 1px rgba(0,0,0,.28)}
+.pp-dot{position:relative;flex:none;width:40px;height:40px;border-radius:999px;background:var(--k,var(--wine));color:var(--kt,#fff);display:grid;place-items:center;font:700 10px var(--display);box-shadow:inset 0 0 0 2px rgba(255,255,255,.7),0 0 0 1px rgba(0,0,0,.28)}
+.dot .face,.pp-dot .face{position:absolute;inset:0;width:100%;height:100%;border-radius:50%;object-fit:cover;object-position:50% 6%}
+.dot .pos,.pp-dot .pos{display:none}
+.dot.ph,.pp-dot.ph{box-shadow:0 0 0 2px rgba(255,255,255,.9),0 0 0 3px rgba(0,0,0,.3)}
+.dot.ph .pi,.pp-dot.ph .pi{display:none}
+.dot.ph .pos,.pp-dot.ph .pos{display:block;position:absolute;left:-7px;bottom:-3px;padding:1px 4px;border-radius:6px;background:var(--k);color:var(--kt);font:700 8.5px/1.3 var(--body);letter-spacing:.02em;box-shadow:0 0 0 1.5px #fff}
 .pp-x{flex:none;width:28px;height:28px;border-radius:999px;font-size:20px;line-height:1;color:var(--text-2);display:grid;place-items:center}
 .pp-tab{width:100%;border-collapse:collapse;margin:0}
 .pp-tab th,.pp-tab td{padding:6px 2px;border-top:1px solid var(--line);font-size:14px}
@@ -623,7 +628,7 @@ button.pl[aria-expanded="true"] .dot{box-shadow:inset 0 0 0 2px #fff,0 0 0 3px v
 .pl .pt{min-width:34px;padding:3px 7px;border-radius:8px;background:rgba(0,0,0,.34);font:700 14px/1 var(--body);font-variant-numeric:tabular-nums}
 .pl .pt.hi{background:#fff;color:var(--forest)}
 .pl .pt.none{opacity:.45}
-.pl .dot{width:34px;height:34px;border-radius:999px;background:var(--k,var(--wine));color:var(--kt,#fff);box-shadow:inset 0 0 0 2px rgba(255,255,255,.7),0 0 0 1px rgba(0,0,0,.28);display:grid;place-items:center;font:700 11px var(--display);letter-spacing:.02em}
+.pl .dot{position:relative;width:42px;height:42px;border-radius:999px;background:var(--k,var(--wine));color:var(--kt,#fff);box-shadow:inset 0 0 0 2px rgba(255,255,255,.7),0 0 0 1px rgba(0,0,0,.28);display:grid;place-items:center;font:700 11px var(--display);letter-spacing:.02em}
 .pl .bds{position:absolute;top:-4px;right:8px;display:flex;gap:2px}
 .bench{margin-top:10px;border-radius:14px;padding:10px 6px;background:color-mix(in srgb,var(--text) 6%,var(--surface))}
 .bench h3{margin:0 0 4px 8px;font-size:12px;font-weight:700;color:var(--text-3);letter-spacing:.06em;text-transform:uppercase}
@@ -896,7 +901,7 @@ let PAGAMENTOS = {};         /* id → [{data|null, valor}] */
 let UNKNOWN_PAY = [];        /* nomes de MANUAL_PAYMENTS que não são jogadores */
 let PROV = new Map();        /* jornada → {gw, total, played, live} das que ainda não são finais */
 let UPDATED = null;
-let SQ = {}, PTS = {}, POSN = {}, CLUBOF = {}, FIX = {}, STATS = {}, CLUBNAME = {}, TEAM_GWS = [], TEAM_GW = null, LASTFINAL = 0;  /* equipas: jornada → id → registo; jornada → {id FPL: pontos}; id FPL → posição */
+let SQ = {}, PTS = {}, POSN = {}, CLUBOF = {}, FIX = {}, STATS = {}, CLUBNAME = {}, CODEOF = {}, TEAM_GWS = [], TEAM_GW = null, LASTFINAL = 0;  /* equipas: jornada → id → registo; jornada → {id FPL: pontos}; id FPL → posição */
 
 const shared = (a, b) => XI[a].filter(p => XI[b].includes(p));
 const nm = ids => ids.map(i => XIN[i] || XIN[String(i)] || '?');
@@ -987,7 +992,7 @@ function buildData(d){
     if (Object.keys(rows).length) SQ[num(key)] = rows;
     if (d.pts?.[key]) PTS[num(key)] = Object.fromEntries(d.pts[key].split(',').map(x => x.split(':').map(Number)));
   });
-  CLUBNAME = d.club_names || {};
+  CLUBNAME = d.club_names || {}; CODEOF = d.xi_code || {};
   STATS = Object.fromEntries(Object.entries(d.xi_stats || {}).map(([i, v]) => { const [gp, pts, ppg, g, a] = v.split(','); return [i, {gp: +gp, pts: +pts, ppg, g: +g, a: +a}]; }));
   FIX = {};   /* jornada → clube → [[adversário, 'H'|'A'], …] (vazio = jornada sem jogo) */
   Object.entries(d.fix || {}).forEach(([key, str]) => {
@@ -1580,6 +1585,10 @@ function renderPerfil(id){
 
 /* ═════════ Equipa de um jogador numa jornada ═════════ */
 const POS2 = ['', 'GR', 'DE', 'ME', 'AV'];
+/* Player photo from FPL's image server, over the club-coloured circle (position initials show until it loads, or if it can't).
+   Not drawn on the share images: that server doesn't allow reading its images into a canvas. */
+const dotHTML = (x, cls = 'dot') => `<span class="${cls}" aria-hidden="true" style="--k:${x.club[0]};--kt:${x.club[1]}"><span class="pi">${POS2[x.t]}</span>`
+  + (CODEOF[x.id] ? `<img class="face" src="https://resources.premierleague.com/premierleague25/photos/players/110x140/${CODEOF[x.id]}.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onload="this.parentNode.classList.add('ph')" onerror="this.remove()"><b class="pos">${POS2[x.t]}</b>` : '') + '</span>';
 /* Club shirt colours: [circle, text]. Keyed by FPL's short name; a club missing here (promoted next season) gets the brand wine.
    Update the list when the Premier League clubs change. */
 const CLUB = {
@@ -1620,7 +1629,7 @@ const playerHTML = (x, t, bench) => {
   const label = `${x.name}${x.opp && x.opp.length ? ', ' + x.opp.map(([o, ha]) => (ha === 'H' ? 'em casa com ' : 'fora com ') + o).join(' e ') : ''}${cap ? ', capitão' : ''}${x.came ? ', entrou por substituição' : ''}${v === null ? '' : ', ' + v + ' pontos'}`;
   const open = info ? `<button type="button" class="pl${bench && x.out ? ' out' : ''}" data-pid="${x.id}" aria-haspopup="dialog" aria-expanded="false" aria-label="${escH(label)}. Ver estatísticas"`
                     : `<div class="pl${bench && x.out ? ' out' : ''}" role="img" aria-label="${escH(label)}"`;
-  return `${open}><span class="dot" aria-hidden="true" style="--k:${x.club[0]};--kt:${x.club[1]}">${POS2[x.t]}</span>`
+  return `${open}>${dotHTML(x)}`
     + `<span class="bds" aria-hidden="true">${cap ? '<i class="bd c">C</i>' : ''}${x.came ? '<i class="bd s">↑</i>' : ''}</span>`
     + `<span class="nm" aria-hidden="true">${escH(x.name)}</span>${x.opp === null ? '' : `<span class="op" aria-hidden="true">${oppText(x)}</span>`}<span class="pt${cap && !bench ? ' hi' : ''}${v === null ? ' none' : ''}" aria-hidden="true">${v === null ? '–' : v}</span>${info ? '</button>' : '</div>'}`;
 };
@@ -1637,7 +1646,7 @@ function showPop(btn){
   const pop = $('#tm-pop'), panel = $('#pf-team-panel'), club = CLUBNAME[CLUBOF[x.id]] || CLUBOF[x.id] || '';
   document.querySelectorAll('#tm-body .pl[aria-expanded="true"]').forEach(b => b.setAttribute('aria-expanded', 'false'));
   btn.setAttribute('aria-expanded', 'true');
-  pop.innerHTML = `<div class="pp-head"><span class="pp-dot" style="--k:${x.club[0]};--kt:${x.club[1]}" aria-hidden="true">${POS2[x.t]}</span>`
+  pop.innerHTML = `<div class="pp-head">${dotHTML(x, 'pp-dot')}`
     + `<div><b>${escH(x.name)}</b><small>${escH(club)}</small></div><button type="button" class="pp-x" aria-label="Fechar">×</button></div>`
     + `<table class="pp-tab"><tbody>`
     + [['Jogos jogados', st.gp], ['Pontos', st.pts], ['Pontos por jogo', String(st.ppg).replace('.', ',')], ['Golos', st.g], ['Assistências', st.a]]
