@@ -2092,5 +2092,60 @@ async function boot(){
 boot();
 
 </script>
+<!-- XMAS START ─ Christmas theme. Everything lives in this one block (CSS + JS): delete from here to "XMAS END" to remove it.
+     Switches itself on from 1 Dec to 6 Jan; add ?natal to the address to preview it outside those dates. -->
+<style id="xmas-css">
+/* every rule is behind html.xmas, which the script below sets */
+/* string of lights under the top bar */
+html.xmas .top::after{content:"";position:absolute;left:0;right:0;bottom:-9px;height:16px;pointer-events:none;
+  background:
+    radial-gradient(circle at 11px 8px,#E63946 0 2.6px,rgba(230,57,70,.28) 2.8px 5.4px,transparent 5.6px) 0 0/88px 16px,
+    radial-gradient(circle at 33px 8px,#2EC27E 0 2.6px,rgba(46,194,126,.28) 2.8px 5.4px,transparent 5.6px) 0 0/88px 16px,
+    radial-gradient(circle at 55px 8px,#FFD166 0 2.6px,rgba(255,209,102,.30) 2.8px 5.4px,transparent 5.6px) 0 0/88px 16px,
+    radial-gradient(circle at 77px 8px,#4DA3FF 0 2.6px,rgba(77,163,255,.28) 2.8px 5.4px,transparent 5.6px) 0 0/88px 16px,
+    linear-gradient(rgba(125,125,125,.55),rgba(125,125,125,.55)) 0 4px/100% 1px no-repeat;
+  animation:xmas-tw 2.6s ease-in-out infinite}
+@keyframes xmas-tw{0%,100%{opacity:1}50%{opacity:.5}}
+/* Santa hat on the crest and on the "1.º lugar" sticker */
+html.xmas .brand{position:relative}
+html.xmas .brand::after,html.xmas .stk-win:not(:empty)::after{content:"";position:absolute;pointer-events:none;aspect-ratio:64/52;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 52'%3E%3Cpath d='M7 41C10 15 30 4 52 8 46 15 44 26 50 41Z' fill='%23D1202F'/%3E%3Crect x='2' y='36' width='56' height='13' rx='6.5' fill='%23fff'/%3E%3Ccircle cx='54' cy='9' r='6' fill='%23fff'/%3E%3C/svg%3E") center/contain no-repeat;
+  filter:drop-shadow(0 1px 1px rgba(0,0,0,.35))}
+html.xmas .brand::after{width:27px;left:-3px;top:-8px;transform:rotate(-16deg)}
+html.xmas .stk-win:not(:empty)::after{width:44%;left:-6%;top:-17%;transform:rotate(-18deg)}
+/* a greeting in the footer */
+html.xmas .home-foot::after{content:"Boas Festas e um excelente 2027!";display:block;margin-top:8px;font-weight:600;color:var(--accent)}
+#xmas-snow{position:fixed;inset:0;width:100%;height:100%;z-index:18;pointer-events:none}
+html.xmas .top.scrolled::after{opacity:0;animation:none}
+@media (prefers-reduced-motion:reduce){html.xmas .top::after{animation:none}#xmas-snow{display:none}}
+</style>
+<script id="xmas-js">
+(function(){
+  var d = new Date(), m = d.getMonth(), day = d.getDate();
+  var inSeason = m === 11 || (m === 0 && day <= 6);
+  if (!inSeason && !/[?&]natal\b/.test(location.search)) return;
+  document.documentElement.classList.add('xmas');
+  if (matchMedia('(prefers-reduced-motion:reduce)').matches) return;
+  /* light snow: a few dozen flakes on a canvas, paused when the page is hidden */
+  var cv = document.createElement('canvas'); cv.id = 'xmas-snow'; cv.setAttribute('aria-hidden', 'true');
+  document.body.appendChild(cv);
+  var ctx = cv.getContext('2d'), W = 0, H = 0, dpr = Math.min(devicePixelRatio || 1, 2), flakes = [], raf = 0;
+  function size(){ W = innerWidth; H = innerHeight; cv.width = W * dpr; cv.height = H * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    var n = Math.round(Math.min(70, Math.max(28, W / 14))); while (flakes.length < n) flakes.push(make(true)); flakes.length = n; }
+  function make(any){ return {x: Math.random() * W, y: any ? Math.random() * H : -8, r: 1 + Math.random() * 2.2, v: .35 + Math.random() * .7, s: Math.random() * 6.28, a: .35 + Math.random() * .45}; }
+  function tick(){
+    ctx.clearRect(0, 0, W, H);
+    for (var i = 0; i < flakes.length; i++) { var f = flakes[i];
+      f.y += f.v; f.s += .012; f.x += Math.sin(f.s) * .35;
+      if (f.y > H + 6) flakes[i] = f = make(false);
+      ctx.globalAlpha = f.a; ctx.fillStyle = '#fff'; ctx.beginPath(); ctx.arc(f.x, f.y, f.r, 0, 6.2832); ctx.fill(); }
+    raf = requestAnimationFrame(tick);
+  }
+  addEventListener('resize', size); size();
+  document.addEventListener('visibilitychange', function(){ cancelAnimationFrame(raf); if (!document.hidden) tick(); });
+  tick();
+})();
+</script>
+<!-- XMAS END -->
 </body>
 </html>
