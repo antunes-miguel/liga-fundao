@@ -24,16 +24,16 @@
       "team": "Mr Smurf"
     },
     {
-      "entry": 3154219,
-      "name": "António Moreira",
-      "fpl_name": "Antonio Moreira",
-      "team": "antoneli"
-    },
-    {
       "entry": 2869875,
       "name": "Diogo Amarelo",
       "fpl_name": "Diogo Amarelo",
       "team": "Yellow FC"
+    },
+    {
+      "entry": 3154219,
+      "name": "António Moreira",
+      "fpl_name": "Antonio Moreira",
+      "team": "antoneli"
     },
     {
       "entry": 2866910,
@@ -65,8 +65,8 @@
       "Miguel Antunes": 49,
       "Bernardo Saraiva": 57,
       "Diogo Lopes": 51,
-      "António Moreira": 51,
       "Diogo Amarelo": 40,
+      "António Moreira": 51,
       "João Leitão": 36,
       "João Pires": 39,
       "Rui Bimba": 38,
@@ -76,8 +76,8 @@
       "Miguel Antunes": 125,
       "Bernardo Saraiva": 70,
       "Diogo Lopes": 99,
-      "António Moreira": 96,
       "Diogo Amarelo": 108,
+      "António Moreira": 96,
       "João Leitão": 99,
       "João Pires": 98,
       "Rui Bimba": 101,
@@ -87,8 +87,8 @@
       "Miguel Antunes": 49,
       "Bernardo Saraiva": 58,
       "Diogo Lopes": 62,
-      "António Moreira": 56,
       "Diogo Amarelo": 46,
+      "António Moreira": 56,
       "João Leitão": 50,
       "João Pires": 53,
       "Rui Bimba": 53,
@@ -98,8 +98,8 @@
       "Miguel Antunes": 79,
       "Bernardo Saraiva": 87,
       "Diogo Lopes": 89,
-      "António Moreira": 82,
       "Diogo Amarelo": 53,
+      "António Moreira": 82,
       "João Leitão": 64,
       "João Pires": 64,
       "Rui Bimba": 73,
@@ -109,8 +109,8 @@
       "Miguel Antunes": 45,
       "Bernardo Saraiva": 62,
       "Diogo Lopes": 39,
-      "António Moreira": 48,
       "Diogo Amarelo": 36,
+      "António Moreira": 48,
       "João Leitão": 49,
       "João Pires": 47,
       "Rui Bimba": 45,
@@ -120,8 +120,8 @@
       "Miguel Antunes": 70,
       "Bernardo Saraiva": 78,
       "Diogo Lopes": 73,
-      "António Moreira": 42,
       "Diogo Amarelo": 53,
+      "António Moreira": 42,
       "João Leitão": 58,
       "João Pires": 51,
       "Rui Bimba": 37,
@@ -131,8 +131,8 @@
       "Miguel Antunes": 65,
       "Bernardo Saraiva": 56,
       "Diogo Lopes": 92,
-      "António Moreira": 89,
       "Diogo Amarelo": 99,
+      "António Moreira": 89,
       "João Leitão": 55,
       "João Pires": 73,
       "Rui Bimba": 59,
@@ -142,8 +142,8 @@
       "Miguel Antunes": 53,
       "Bernardo Saraiva": 67,
       "Diogo Lopes": 64,
-      "António Moreira": 51,
       "Diogo Amarelo": 60,
+      "António Moreira": 51,
       "João Leitão": 62,
       "João Pires": 41,
       "Rui Bimba": 57,
@@ -153,8 +153,8 @@
       "Miguel Antunes": 71,
       "Bernardo Saraiva": 81,
       "Diogo Lopes": 49,
-      "António Moreira": 41,
       "Diogo Amarelo": 77,
+      "António Moreira": 41,
       "João Leitão": 66,
       "João Pires": 84,
       "Rui Bimba": 46,
@@ -164,8 +164,8 @@
       "Miguel Antunes": 71,
       "Bernardo Saraiva": 79,
       "Diogo Lopes": 40,
-      "António Moreira": 63,
       "Diogo Amarelo": 66,
+      "António Moreira": 63,
       "João Leitão": 70,
       "João Pires": 52,
       "Rui Bimba": 74,
@@ -175,8 +175,8 @@
       "Miguel Antunes": 41,
       "Bernardo Saraiva": 48,
       "Diogo Lopes": 28,
-      "António Moreira": 34,
       "Diogo Amarelo": 36,
+      "António Moreira": 34,
       "João Leitão": 42,
       "João Pires": 41,
       "Rui Bimba": 33,
@@ -186,8 +186,8 @@
       "Miguel Antunes": 55,
       "Bernardo Saraiva": 64,
       "Diogo Lopes": 59,
-      "António Moreira": 61,
       "Diogo Amarelo": 64,
+      "António Moreira": 61,
       "João Leitão": 53,
       "João Pires": 41,
       "Rui Bimba": 52,
@@ -197,8 +197,8 @@
       "Miguel Antunes": 63,
       "Bernardo Saraiva": 56,
       "Diogo Lopes": 39,
-      "António Moreira": 47,
       "Diogo Amarelo": 36,
+      "António Moreira": 47,
       "João Leitão": 63,
       "João Pires": 46,
       "Rui Bimba": 43,
@@ -208,8 +208,8 @@
       "Miguel Antunes": 56,
       "Bernardo Saraiva": 32,
       "Diogo Lopes": 54,
-      "António Moreira": 60,
       "Diogo Amarelo": 59,
+      "António Moreira": 60,
       "João Leitão": 39,
       "João Pires": 59,
       "Rui Bimba": 53,
@@ -219,23 +219,23 @@
       "Miguel Antunes": 67,
       "Bernardo Saraiva": 49,
       "Diogo Lopes": 68,
-      "António Moreira": 59,
       "Diogo Amarelo": 65,
+      "António Moreira": 59,
       "João Leitão": 46,
       "João Pires": 44,
       "Rui Bimba": 57,
       "Tiago Monteiro": 68
     },
     "GW16": {
-      "Miguel Antunes": 8,
-      "Bernardo Saraiva": 9,
-      "Diogo Lopes": 8,
+      "Miguel Antunes": 13,
+      "Bernardo Saraiva": 15,
+      "Diogo Lopes": 14,
+      "Diogo Amarelo": 19,
       "António Moreira": 26,
-      "Diogo Amarelo": 8,
-      "João Leitão": 6,
-      "João Pires": 8,
-      "Rui Bimba": 9,
-      "Tiago Monteiro": 4
+      "João Leitão": 11,
+      "João Pires": 19,
+      "Rui Bimba": 14,
+      "Tiago Monteiro": 10
     }
   },
   "transfers": {
@@ -243,8 +243,8 @@
       "Miguel Antunes": 0,
       "Bernardo Saraiva": 0,
       "Diogo Lopes": 0,
-      "António Moreira": 0,
       "Diogo Amarelo": 0,
+      "António Moreira": 0,
       "João Leitão": 0,
       "João Pires": 0,
       "Rui Bimba": 0,
@@ -254,8 +254,8 @@
       "Miguel Antunes": 0,
       "Bernardo Saraiva": 0,
       "Diogo Lopes": 0,
-      "António Moreira": 0,
       "Diogo Amarelo": 4,
+      "António Moreira": 0,
       "João Leitão": 0,
       "João Pires": 0,
       "Rui Bimba": 0,
@@ -265,8 +265,8 @@
       "Miguel Antunes": 0,
       "Bernardo Saraiva": 0,
       "Diogo Lopes": 0,
-      "António Moreira": 0,
       "Diogo Amarelo": 4,
+      "António Moreira": 0,
       "João Leitão": 0,
       "João Pires": 0,
       "Rui Bimba": 0,
@@ -276,8 +276,8 @@
       "Miguel Antunes": 0,
       "Bernardo Saraiva": 4,
       "Diogo Lopes": 0,
-      "António Moreira": 0,
       "Diogo Amarelo": 0,
+      "António Moreira": 0,
       "João Leitão": 0,
       "João Pires": 0,
       "Rui Bimba": 0,
@@ -287,8 +287,8 @@
       "Miguel Antunes": 0,
       "Bernardo Saraiva": 0,
       "Diogo Lopes": 0,
-      "António Moreira": 0,
       "Diogo Amarelo": 0,
+      "António Moreira": 0,
       "João Leitão": 0,
       "João Pires": 0,
       "Rui Bimba": 0,
@@ -298,8 +298,8 @@
       "Miguel Antunes": 0,
       "Bernardo Saraiva": 0,
       "Diogo Lopes": 0,
-      "António Moreira": 0,
       "Diogo Amarelo": 0,
+      "António Moreira": 0,
       "João Leitão": 0,
       "João Pires": 0,
       "Rui Bimba": 0,
@@ -309,8 +309,8 @@
       "Miguel Antunes": 0,
       "Bernardo Saraiva": 0,
       "Diogo Lopes": 0,
-      "António Moreira": 8,
       "Diogo Amarelo": 4,
+      "António Moreira": 8,
       "João Leitão": 0,
       "João Pires": 0,
       "Rui Bimba": 0,
@@ -320,8 +320,8 @@
       "Miguel Antunes": 0,
       "Bernardo Saraiva": 0,
       "Diogo Lopes": 0,
-      "António Moreira": 0,
       "Diogo Amarelo": 0,
+      "António Moreira": 0,
       "João Leitão": 0,
       "João Pires": 0,
       "Rui Bimba": 0,
@@ -331,8 +331,8 @@
       "Miguel Antunes": 0,
       "Bernardo Saraiva": 0,
       "Diogo Lopes": 0,
-      "António Moreira": 0,
       "Diogo Amarelo": 4,
+      "António Moreira": 0,
       "João Leitão": 0,
       "João Pires": 4,
       "Rui Bimba": 0,
@@ -342,8 +342,8 @@
       "Miguel Antunes": 0,
       "Bernardo Saraiva": 4,
       "Diogo Lopes": 0,
-      "António Moreira": 4,
       "Diogo Amarelo": 0,
+      "António Moreira": 4,
       "João Leitão": 0,
       "João Pires": 0,
       "Rui Bimba": 0,
@@ -353,8 +353,8 @@
       "Miguel Antunes": 0,
       "Bernardo Saraiva": 0,
       "Diogo Lopes": 0,
-      "António Moreira": 0,
       "Diogo Amarelo": 0,
+      "António Moreira": 0,
       "João Leitão": 0,
       "João Pires": 0,
       "Rui Bimba": 0,
@@ -364,8 +364,8 @@
       "Miguel Antunes": 0,
       "Bernardo Saraiva": 4,
       "Diogo Lopes": 0,
-      "António Moreira": 0,
       "Diogo Amarelo": 0,
+      "António Moreira": 0,
       "João Leitão": 0,
       "João Pires": 0,
       "Rui Bimba": 0,
@@ -375,8 +375,8 @@
       "Miguel Antunes": 0,
       "Bernardo Saraiva": 0,
       "Diogo Lopes": 0,
-      "António Moreira": 4,
       "Diogo Amarelo": 4,
+      "António Moreira": 4,
       "João Leitão": 0,
       "João Pires": 0,
       "Rui Bimba": 0,
@@ -386,8 +386,8 @@
       "Miguel Antunes": 0,
       "Bernardo Saraiva": 0,
       "Diogo Lopes": 0,
-      "António Moreira": 0,
       "Diogo Amarelo": 0,
+      "António Moreira": 0,
       "João Leitão": 0,
       "João Pires": 0,
       "Rui Bimba": 0,
@@ -397,8 +397,8 @@
       "Miguel Antunes": 0,
       "Bernardo Saraiva": 4,
       "Diogo Lopes": 0,
-      "António Moreira": 0,
       "Diogo Amarelo": 4,
+      "António Moreira": 0,
       "João Leitão": 0,
       "João Pires": 0,
       "Rui Bimba": 0,
@@ -408,8 +408,8 @@
       "Miguel Antunes": 0,
       "Bernardo Saraiva": 0,
       "Diogo Lopes": 0,
-      "António Moreira": 0,
       "Diogo Amarelo": 0,
+      "António Moreira": 0,
       "João Leitão": 0,
       "João Pires": 4,
       "Rui Bimba": 0,
@@ -421,8 +421,8 @@
       "Miguel Antunes": 7,
       "Bernardo Saraiva": 11,
       "Diogo Lopes": 13,
-      "António Moreira": 0,
       "Diogo Amarelo": 14,
+      "António Moreira": 0,
       "João Leitão": 19,
       "João Pires": 1,
       "Rui Bimba": 7,
@@ -432,8 +432,8 @@
       "Miguel Antunes": 25,
       "Bernardo Saraiva": 7,
       "Diogo Lopes": 0,
-      "António Moreira": 16,
       "Diogo Amarelo": 0,
+      "António Moreira": 16,
       "João Leitão": 9,
       "João Pires": 6,
       "Rui Bimba": 0,
@@ -443,8 +443,8 @@
       "Miguel Antunes": 10,
       "Bernardo Saraiva": 14,
       "Diogo Lopes": 6,
-      "António Moreira": 4,
       "Diogo Amarelo": 13,
+      "António Moreira": 4,
       "João Leitão": 12,
       "João Pires": 11,
       "Rui Bimba": 9,
@@ -454,8 +454,8 @@
       "Miguel Antunes": 6,
       "Bernardo Saraiva": 11,
       "Diogo Lopes": 2,
-      "António Moreira": 9,
       "Diogo Amarelo": 12,
+      "António Moreira": 9,
       "João Leitão": 1,
       "João Pires": 3,
       "Rui Bimba": 9,
@@ -465,8 +465,8 @@
       "Miguel Antunes": 8,
       "Bernardo Saraiva": 15,
       "Diogo Lopes": 3,
-      "António Moreira": 19,
       "Diogo Amarelo": 14,
+      "António Moreira": 19,
       "João Leitão": 0,
       "João Pires": 14,
       "Rui Bimba": 11,
@@ -476,8 +476,8 @@
       "Miguel Antunes": 8,
       "Bernardo Saraiva": 7,
       "Diogo Lopes": 3,
-      "António Moreira": 20,
       "Diogo Amarelo": 9,
+      "António Moreira": 20,
       "João Leitão": 0,
       "João Pires": 10,
       "Rui Bimba": 14,
@@ -487,8 +487,8 @@
       "Miguel Antunes": 8,
       "Bernardo Saraiva": 14,
       "Diogo Lopes": 1,
-      "António Moreira": 3,
       "Diogo Amarelo": 9,
+      "António Moreira": 3,
       "João Leitão": 5,
       "João Pires": 11,
       "Rui Bimba": 12,
@@ -498,8 +498,8 @@
       "Miguel Antunes": 5,
       "Bernardo Saraiva": 3,
       "Diogo Lopes": 1,
-      "António Moreira": 11,
       "Diogo Amarelo": 4,
+      "António Moreira": 11,
       "João Leitão": 0,
       "João Pires": 6,
       "Rui Bimba": 6,
@@ -509,8 +509,8 @@
       "Miguel Antunes": 17,
       "Bernardo Saraiva": 12,
       "Diogo Lopes": 15,
-      "António Moreira": 9,
       "Diogo Amarelo": 24,
+      "António Moreira": 9,
       "João Leitão": 4,
       "João Pires": 0,
       "Rui Bimba": 16,
@@ -520,8 +520,8 @@
       "Miguel Antunes": 25,
       "Bernardo Saraiva": 18,
       "Diogo Lopes": 3,
-      "António Moreira": 7,
       "Diogo Amarelo": 12,
+      "António Moreira": 7,
       "João Leitão": 5,
       "João Pires": 5,
       "Rui Bimba": 12,
@@ -531,8 +531,8 @@
       "Miguel Antunes": 5,
       "Bernardo Saraiva": 14,
       "Diogo Lopes": 10,
-      "António Moreira": 15,
       "Diogo Amarelo": 12,
+      "António Moreira": 15,
       "João Leitão": 3,
       "João Pires": 11,
       "Rui Bimba": 9,
@@ -542,8 +542,8 @@
       "Miguel Antunes": 22,
       "Bernardo Saraiva": 12,
       "Diogo Lopes": 18,
-      "António Moreira": 6,
       "Diogo Amarelo": 16,
+      "António Moreira": 6,
       "João Leitão": 2,
       "João Pires": 16,
       "Rui Bimba": 3,
@@ -553,8 +553,8 @@
       "Miguel Antunes": 18,
       "Bernardo Saraiva": 2,
       "Diogo Lopes": 2,
-      "António Moreira": 5,
       "Diogo Amarelo": 15,
+      "António Moreira": 5,
       "João Leitão": 0,
       "João Pires": 3,
       "Rui Bimba": 12,
@@ -564,8 +564,8 @@
       "Miguel Antunes": 8,
       "Bernardo Saraiva": 17,
       "Diogo Lopes": 7,
-      "António Moreira": 4,
       "Diogo Amarelo": 9,
+      "António Moreira": 4,
       "João Leitão": 4,
       "João Pires": 16,
       "Rui Bimba": 8,
@@ -575,8 +575,8 @@
       "Miguel Antunes": 12,
       "Bernardo Saraiva": 11,
       "Diogo Lopes": 2,
-      "António Moreira": 10,
       "Diogo Amarelo": 12,
+      "António Moreira": 10,
       "João Leitão": 0,
       "João Pires": 2,
       "Rui Bimba": 4,
@@ -586,8 +586,8 @@
       "Miguel Antunes": 18,
       "Bernardo Saraiva": 1,
       "Diogo Lopes": 1,
-      "António Moreira": 1,
       "Diogo Amarelo": 1,
+      "António Moreira": 1,
       "João Leitão": 1,
       "João Pires": 1,
       "Rui Bimba": 9,
@@ -617,14 +617,14 @@
         "best": "João Pedro",
         "best_pts": 11
       },
-      "António Moreira": {
+      "Diogo Amarelo": {
         "c": "B.Fernandes",
         "pts": 2,
         "mult": 2,
         "best": "João Pedro",
         "best_pts": 11
       },
-      "Diogo Amarelo": {
+      "António Moreira": {
         "c": "B.Fernandes",
         "pts": 2,
         "mult": 2,
@@ -682,14 +682,14 @@
         "best": "Haaland",
         "best_pts": 13
       },
-      "António Moreira": {
+      "Diogo Amarelo": {
         "c": "B.Fernandes",
         "pts": 23,
         "mult": 2,
         "best": "B.Fernandes",
         "best_pts": 23
       },
-      "Diogo Amarelo": {
+      "António Moreira": {
         "c": "B.Fernandes",
         "pts": 23,
         "mult": 2,
@@ -747,16 +747,16 @@
         "best": "Gakpo",
         "best_pts": 11
       },
-      "António Moreira": {
-        "c": "Haaland",
-        "pts": 9,
+      "Diogo Amarelo": {
+        "c": "Cherki",
+        "pts": 3,
         "mult": 2,
         "best": "Isak",
         "best_pts": 13
       },
-      "Diogo Amarelo": {
-        "c": "Cherki",
-        "pts": 3,
+      "António Moreira": {
+        "c": "Haaland",
+        "pts": 9,
         "mult": 2,
         "best": "Isak",
         "best_pts": 13
@@ -812,16 +812,16 @@
         "best": "Raya",
         "best_pts": 14
       },
-      "António Moreira": {
-        "c": "João Pedro",
-        "pts": 12,
+      "Diogo Amarelo": {
+        "c": "Palmer",
+        "pts": 5,
         "mult": 2,
         "best": "Raya",
         "best_pts": 14
       },
-      "Diogo Amarelo": {
-        "c": "Palmer",
-        "pts": 5,
+      "António Moreira": {
+        "c": "João Pedro",
+        "pts": 12,
         "mult": 2,
         "best": "Raya",
         "best_pts": 14
@@ -877,19 +877,19 @@
         "best": "Barnes",
         "best_pts": 9
       },
-      "António Moreira": {
-        "c": "B.Fernandes",
-        "pts": 2,
-        "mult": 2,
-        "best": "Semenyo",
-        "best_pts": 17
-      },
       "Diogo Amarelo": {
         "c": "Gibbs-White",
         "pts": 2,
         "mult": 2,
         "best": "Cherki",
         "best_pts": 8
+      },
+      "António Moreira": {
+        "c": "B.Fernandes",
+        "pts": 2,
+        "mult": 2,
+        "best": "Semenyo",
+        "best_pts": 17
       },
       "João Leitão": {
         "c": "Haaland",
@@ -942,19 +942,19 @@
         "best": "João Pedro",
         "best_pts": 12
       },
-      "António Moreira": {
-        "c": "B.Fernandes",
-        "pts": 1,
-        "mult": 2,
-        "best": "João Pedro",
-        "best_pts": 12
-      },
       "Diogo Amarelo": {
         "c": "B.Fernandes",
         "pts": 1,
         "mult": 2,
         "best": "De Cuyper",
         "best_pts": 15
+      },
+      "António Moreira": {
+        "c": "B.Fernandes",
+        "pts": 1,
+        "mult": 2,
+        "best": "João Pedro",
+        "best_pts": 12
       },
       "João Leitão": {
         "c": "Haaland",
@@ -1007,14 +1007,14 @@
         "best": "Haaland",
         "best_pts": 13
       },
-      "António Moreira": {
+      "Diogo Amarelo": {
         "c": "Haaland",
         "pts": 13,
         "mult": 3,
         "best": "Haaland",
         "best_pts": 13
       },
-      "Diogo Amarelo": {
+      "António Moreira": {
         "c": "Haaland",
         "pts": 13,
         "mult": 3,
@@ -1072,19 +1072,19 @@
         "best": "Konsa",
         "best_pts": 14
       },
-      "António Moreira": {
-        "c": "Haaland",
-        "pts": 8,
-        "mult": 2,
-        "best": "Barnes",
-        "best_pts": 8
-      },
       "Diogo Amarelo": {
         "c": "Palmer",
         "pts": -1,
         "mult": 2,
         "best": "Konsa",
         "best_pts": 14
+      },
+      "António Moreira": {
+        "c": "Haaland",
+        "pts": 8,
+        "mult": 2,
+        "best": "Barnes",
+        "best_pts": 8
       },
       "João Leitão": {
         "c": "Haaland",
@@ -1137,19 +1137,19 @@
         "best": "Konsa",
         "best_pts": 10
       },
-      "António Moreira": {
-        "c": "Marmoush",
-        "pts": 2,
-        "mult": 2,
-        "best": "Rice",
-        "best_pts": 8
-      },
       "Diogo Amarelo": {
         "c": "N.Jackson",
         "pts": 9,
         "mult": 2,
         "best": "Van Hecke",
         "best_pts": 15
+      },
+      "António Moreira": {
+        "c": "Marmoush",
+        "pts": 2,
+        "mult": 2,
+        "best": "Rice",
+        "best_pts": 8
       },
       "João Leitão": {
         "c": "Haaland",
@@ -1202,19 +1202,19 @@
         "best": "Konsa",
         "best_pts": 8
       },
-      "António Moreira": {
-        "c": "Haaland",
-        "pts": 2,
-        "mult": 2,
-        "best": "Wirtz",
-        "best_pts": 13
-      },
       "Diogo Amarelo": {
         "c": "N.Jackson",
         "pts": 11,
         "mult": 2,
         "best": "N.Jackson",
         "best_pts": 11
+      },
+      "António Moreira": {
+        "c": "Haaland",
+        "pts": 2,
+        "mult": 2,
+        "best": "Wirtz",
+        "best_pts": 13
       },
       "João Leitão": {
         "c": "Haaland",
@@ -1267,18 +1267,18 @@
         "best": "Tavernier",
         "best_pts": 8
       },
-      "António Moreira": {
-        "c": "Haaland",
-        "pts": 2,
-        "mult": 2,
-        "best": "Wirtz",
-        "best_pts": 14
-      },
       "Diogo Amarelo": {
         "c": "Haaland",
         "pts": 2,
         "mult": 2,
         "best": "Hill",
+        "best_pts": 14
+      },
+      "António Moreira": {
+        "c": "Haaland",
+        "pts": 2,
+        "mult": 2,
+        "best": "Wirtz",
         "best_pts": 14
       },
       "João Leitão": {
@@ -1332,18 +1332,18 @@
         "best": "Manzambi",
         "best_pts": 9
       },
-      "António Moreira": {
-        "c": "Haaland",
-        "pts": 9,
-        "mult": 2,
-        "best": "Hall",
-        "best_pts": 10
-      },
       "Diogo Amarelo": {
         "c": "B.Fernandes",
         "pts": 4,
         "mult": 2,
         "best": "Tavernier",
+        "best_pts": 10
+      },
+      "António Moreira": {
+        "c": "Haaland",
+        "pts": 9,
+        "mult": 2,
+        "best": "Hall",
         "best_pts": 10
       },
       "João Leitão": {
@@ -1397,19 +1397,19 @@
         "best": "Gvardiol",
         "best_pts": 8
       },
-      "António Moreira": {
-        "c": "B.Fernandes",
-        "pts": 1,
-        "mult": 2,
-        "best": "Barnes",
-        "best_pts": 15
-      },
       "Diogo Amarelo": {
         "c": "Virgil",
         "pts": 2,
         "mult": 2,
         "best": "Hill",
         "best_pts": 8
+      },
+      "António Moreira": {
+        "c": "B.Fernandes",
+        "pts": 1,
+        "mult": 2,
+        "best": "Barnes",
+        "best_pts": 15
       },
       "João Leitão": {
         "c": "Haaland",
@@ -1462,19 +1462,19 @@
         "best": "Calvert-Lewin",
         "best_pts": 13
       },
-      "António Moreira": {
-        "c": "B.Fernandes",
-        "pts": 16,
-        "mult": 2,
-        "best": "B.Fernandes",
-        "best_pts": 16
-      },
       "Diogo Amarelo": {
         "c": "Calvert-Lewin",
         "pts": 13,
         "mult": 2,
         "best": "Calvert-Lewin",
         "best_pts": 13
+      },
+      "António Moreira": {
+        "c": "B.Fernandes",
+        "pts": 16,
+        "mult": 2,
+        "best": "B.Fernandes",
+        "best_pts": 16
       },
       "João Leitão": {
         "c": "Haaland",
@@ -1527,16 +1527,16 @@
         "best": "N.Jackson",
         "best_pts": 20
       },
-      "António Moreira": {
-        "c": "B.Fernandes",
-        "pts": 3,
+      "Diogo Amarelo": {
+        "c": "De Cuyper",
+        "pts": 2,
         "mult": 2,
         "best": "N.Jackson",
         "best_pts": 20
       },
-      "Diogo Amarelo": {
-        "c": "De Cuyper",
-        "pts": 2,
+      "António Moreira": {
+        "c": "B.Fernandes",
+        "pts": 3,
         "mult": 2,
         "best": "N.Jackson",
         "best_pts": 20
@@ -1573,24 +1573,31 @@
     "GW16": {
       "Miguel Antunes": {
         "c": "Haaland",
-        "pts": 1,
+        "pts": 4,
         "mult": 2,
-        "best": "Silva",
-        "best_pts": 3
+        "best": "Haaland",
+        "best_pts": 4
       },
       "Bernardo Saraiva": {
         "c": "Haaland",
-        "pts": 1,
+        "pts": 4,
         "mult": 2,
         "best": "Thiago",
         "best_pts": 5
       },
       "Diogo Lopes": {
         "c": "Haaland",
+        "pts": 4,
+        "mult": 2,
+        "best": "Haaland",
+        "best_pts": 4
+      },
+      "Diogo Amarelo": {
+        "c": "Calvert-Lewin",
         "pts": 1,
         "mult": 2,
-        "best": "Ajer",
-        "best_pts": 2
+        "best": "Enzo",
+        "best_pts": 9
       },
       "António Moreira": {
         "c": "Groß",
@@ -1599,40 +1606,33 @@
         "best": "Barnes",
         "best_pts": 18
       },
-      "Diogo Amarelo": {
-        "c": "Calvert-Lewin",
-        "pts": 1,
-        "mult": 2,
-        "best": "Trafford",
-        "best_pts": 1
-      },
       "João Leitão": {
         "c": "Haaland",
-        "pts": 1,
+        "pts": 4,
         "mult": 2,
-        "best": "Silva",
-        "best_pts": 3
+        "best": "Haaland",
+        "best_pts": 4
       },
       "João Pires": {
         "c": "Evanilson",
         "pts": 1,
         "mult": 2,
-        "best": "Ajer",
-        "best_pts": 2
+        "best": "Enzo",
+        "best_pts": 9
       },
       "Rui Bimba": {
         "c": "Haaland",
-        "pts": 1,
+        "pts": 4,
         "mult": 2,
-        "best": "Silva",
-        "best_pts": 3
+        "best": "Haaland",
+        "best_pts": 4
       },
       "Tiago Monteiro": {
         "c": "Haaland",
-        "pts": 1,
+        "pts": 4,
         "mult": 2,
-        "best": "Trafford",
-        "best_pts": 1
+        "best": "Haaland",
+        "best_pts": 4
       }
     }
   },
@@ -1677,19 +1677,6 @@
         165,
         552
       ],
-      "António Moreira": [
-        1,
-        8,
-        4,
-        387,
-        415,
-        426,
-        542,
-        397,
-        552,
-        165,
-        346
-      ],
       "Diogo Amarelo": [
         1,
         142,
@@ -1701,6 +1688,19 @@
         557,
         165,
         379,
+        346
+      ],
+      "António Moreira": [
+        1,
+        8,
+        4,
+        387,
+        415,
+        426,
+        542,
+        397,
+        552,
+        165,
         346
       ],
       "João Leitão": [
@@ -1796,19 +1796,6 @@
         165,
         552
       ],
-      "António Moreira": [
-        1,
-        8,
-        4,
-        387,
-        356,
-        426,
-        565,
-        397,
-        514,
-        552,
-        165
-      ],
       "Diogo Amarelo": [
         1,
         142,
@@ -1821,6 +1808,19 @@
         165,
         379,
         295
+      ],
+      "António Moreira": [
+        1,
+        8,
+        4,
+        387,
+        356,
+        426,
+        565,
+        397,
+        514,
+        552,
+        165
       ],
       "João Leitão": [
         496,
@@ -1915,19 +1915,6 @@
         411,
         346
       ],
-      "António Moreira": [
-        384,
-        8,
-        88,
-        356,
-        426,
-        565,
-        399,
-        127,
-        166,
-        379,
-        411
-      ],
       "Diogo Amarelo": [
         496,
         332,
@@ -1940,6 +1927,19 @@
         165,
         379,
         295
+      ],
+      "António Moreira": [
+        384,
+        8,
+        88,
+        356,
+        426,
+        565,
+        399,
+        127,
+        166,
+        379,
+        411
       ],
       "João Leitão": [
         496,
@@ -2034,19 +2034,6 @@
         346,
         165
       ],
-      "António Moreira": [
-        1,
-        8,
-        4,
-        356,
-        387,
-        426,
-        565,
-        397,
-        514,
-        346,
-        165
-      ],
       "Diogo Amarelo": [
         1,
         332,
@@ -2059,6 +2046,19 @@
         337,
         165,
         379
+      ],
+      "António Moreira": [
+        1,
+        8,
+        4,
+        356,
+        387,
+        426,
+        565,
+        397,
+        514,
+        346,
+        165
       ],
       "João Leitão": [
         567,
@@ -2153,19 +2153,6 @@
         411,
         346
       ],
-      "António Moreira": [
-        1,
-        8,
-        4,
-        356,
-        418,
-        330,
-        397,
-        426,
-        480,
-        542,
-        346
-      ],
       "Diogo Amarelo": [
         1,
         330,
@@ -2178,6 +2165,19 @@
         346,
         167,
         411
+      ],
+      "António Moreira": [
+        1,
+        8,
+        4,
+        356,
+        418,
+        330,
+        397,
+        426,
+        480,
+        542,
+        346
       ],
       "João Leitão": [
         567,
@@ -2272,19 +2272,6 @@
         411,
         165
       ],
-      "António Moreira": [
-        1,
-        8,
-        229,
-        356,
-        330,
-        449,
-        426,
-        427,
-        453,
-        346,
-        165
-      ],
       "Diogo Amarelo": [
         109,
         115,
@@ -2297,6 +2284,19 @@
         138,
         167,
         411
+      ],
+      "António Moreira": [
+        1,
+        8,
+        229,
+        356,
+        330,
+        449,
+        426,
+        427,
+        453,
+        346,
+        165
       ],
       "João Leitão": [
         567,
@@ -2391,19 +2391,6 @@
         165,
         346
       ],
-      "António Moreira": [
-        1,
-        8,
-        449,
-        330,
-        94,
-        124,
-        427,
-        453,
-        138,
-        411,
-        165
-      ],
       "Diogo Amarelo": [
         109,
         330,
@@ -2416,6 +2403,19 @@
         138,
         166,
         411
+      ],
+      "António Moreira": [
+        1,
+        8,
+        449,
+        330,
+        94,
+        124,
+        427,
+        453,
+        138,
+        411,
+        165
       ],
       "João Leitão": [
         567,
@@ -2510,19 +2510,6 @@
         411,
         346
       ],
-      "António Moreira": [
-        1,
-        8,
-        449,
-        330,
-        13,
-        124,
-        427,
-        94,
-        453,
-        411,
-        138
-      ],
       "Diogo Amarelo": [
         1,
         115,
@@ -2535,6 +2522,19 @@
         138,
         411,
         166
+      ],
+      "António Moreira": [
+        1,
+        8,
+        449,
+        330,
+        13,
+        124,
+        427,
+        94,
+        453,
+        411,
+        138
       ],
       "João Leitão": [
         567,
@@ -2629,19 +2629,6 @@
         411,
         346
       ],
-      "António Moreira": [
-        496,
-        8,
-        330,
-        449,
-        229,
-        453,
-        124,
-        13,
-        411,
-        401,
-        138
-      ],
       "Diogo Amarelo": [
         1,
         391,
@@ -2654,6 +2641,19 @@
         399,
         411,
         166
+      ],
+      "António Moreira": [
+        496,
+        8,
+        330,
+        449,
+        229,
+        453,
+        124,
+        13,
+        411,
+        401,
+        138
       ],
       "João Leitão": [
         567,
@@ -2748,19 +2748,6 @@
         68,
         411
       ],
-      "António Moreira": [
-        1,
-        8,
-        330,
-        229,
-        453,
-        124,
-        13,
-        366,
-        411,
-        379,
-        138
-      ],
       "Diogo Amarelo": [
         1,
         115,
@@ -2772,6 +2759,19 @@
         399,
         411,
         166,
+        138
+      ],
+      "António Moreira": [
+        1,
+        8,
+        330,
+        229,
+        453,
+        124,
+        13,
+        366,
+        411,
+        379,
         138
       ],
       "João Leitão": [
@@ -2867,19 +2867,6 @@
         94,
         411
       ],
-      "António Moreira": [
-        1,
-        8,
-        330,
-        229,
-        94,
-        124,
-        13,
-        366,
-        411,
-        379,
-        138
-      ],
       "Diogo Amarelo": [
         1,
         115,
@@ -2892,6 +2879,19 @@
         53,
         411,
         166
+      ],
+      "António Moreira": [
+        1,
+        8,
+        330,
+        229,
+        94,
+        124,
+        13,
+        366,
+        411,
+        379,
+        138
       ],
       "João Leitão": [
         567,
@@ -2986,19 +2986,6 @@
         166,
         379
       ],
-      "António Moreira": [
-        1,
-        8,
-        330,
-        229,
-        94,
-        124,
-        13,
-        366,
-        411,
-        379,
-        138
-      ],
       "Diogo Amarelo": [
         109,
         115,
@@ -3011,6 +2998,19 @@
         426,
         411,
         166
+      ],
+      "António Moreira": [
+        1,
+        8,
+        330,
+        229,
+        94,
+        124,
+        13,
+        366,
+        411,
+        379,
+        138
       ],
       "João Leitão": [
         109,
@@ -3105,19 +3105,6 @@
         411,
         166
       ],
-      "António Moreira": [
-        1,
-        8,
-        449,
-        4,
-        453,
-        124,
-        426,
-        366,
-        166,
-        379,
-        295
-      ],
       "Diogo Amarelo": [
         1,
         115,
@@ -3130,6 +3117,19 @@
         368,
         411,
         166
+      ],
+      "António Moreira": [
+        1,
+        8,
+        449,
+        4,
+        453,
+        124,
+        426,
+        366,
+        166,
+        379,
+        295
       ],
       "João Leitão": [
         109,
@@ -3224,19 +3224,6 @@
         166,
         346
       ],
-      "António Moreira": [
-        1,
-        60,
-        449,
-        4,
-        330,
-        453,
-        124,
-        426,
-        366,
-        166,
-        379
-      ],
       "Diogo Amarelo": [
         109,
         115,
@@ -3249,6 +3236,19 @@
         336,
         411,
         346
+      ],
+      "António Moreira": [
+        1,
+        60,
+        449,
+        4,
+        330,
+        453,
+        124,
+        426,
+        366,
+        166,
+        379
       ],
       "João Leitão": [
         109,
@@ -3343,19 +3343,6 @@
         411,
         166
       ],
-      "António Moreira": [
-        1,
-        449,
-        4,
-        115,
-        453,
-        124,
-        426,
-        366,
-        94,
-        166,
-        379
-      ],
       "Diogo Amarelo": [
         109,
         115,
@@ -3368,6 +3355,19 @@
         411,
         346,
         166
+      ],
+      "António Moreira": [
+        1,
+        449,
+        4,
+        115,
+        453,
+        124,
+        426,
+        366,
+        94,
+        166,
+        379
       ],
       "João Leitão": [
         109,
@@ -3462,19 +3462,6 @@
         411,
         346
       ],
-      "António Moreira": [
-        1,
-        449,
-        4,
-        115,
-        330,
-        453,
-        124,
-        366,
-        166,
-        379,
-        165
-      ],
       "Diogo Amarelo": [
         385,
         115,
@@ -3487,6 +3474,19 @@
         411,
         346,
         79
+      ],
+      "António Moreira": [
+        1,
+        449,
+        4,
+        115,
+        330,
+        453,
+        124,
+        366,
+        166,
+        379,
+        165
       ],
       "João Leitão": [
         109,
@@ -3557,14 +3557,14 @@
         "p": "1,423,534,8,397,427,542,557,411,165,552,496,366,391,508",
         "m": "111111121110000"
       },
+      "Diogo Amarelo": {
+        "p": "1,142,4,418,366,426,427,557,165,379,346,496,337,332,32",
+        "m": "111112111110000"
+      },
       "António Moreira": {
         "p": "1,8,4,387,415,426,542,397,552,165,346,496,418,356,514",
         "m": "111112111111111",
         "chip": "bboost"
-      },
-      "Diogo Amarelo": {
-        "p": "1,142,4,418,366,426,427,557,165,379,346,496,337,332,32",
-        "m": "111112111110000"
       },
       "João Leitão": {
         "p": "496,393,112,418,8,173,544,525,426,427,411,352,107,368,165",
@@ -3602,14 +3602,14 @@
         "m": "111111112111111",
         "chip": "bboost"
       },
-      "António Moreira": {
-        "p": "1,8,4,387,356,426,565,397,514,552,165,496,542,418,346",
-        "m": "111112111110000"
-      },
       "Diogo Amarelo": {
         "p": "1,142,4,418,366,426,427,557,165,379,295,496,337,332,534",
         "m": "111112111111111",
         "chip": "bboost"
+      },
+      "António Moreira": {
+        "p": "1,8,4,387,356,426,565,397,514,552,165,496,542,418,346",
+        "m": "111112111110000"
       },
       "João Leitão": {
         "p": "496,393,418,8,368,544,525,426,427,165,411,352,173,112,107",
@@ -3646,14 +3646,14 @@
         "m": "111111111210000",
         "chip": "wildcard"
       },
+      "Diogo Amarelo": {
+        "p": "496,332,418,534,142,399,426,427,165,379,295,1,31,337,557",
+        "m": "111112111110000"
+      },
       "António Moreira": {
         "p": "384,8,88,356,426,565,399,127,166,379,411,58,50,173,38",
         "m": "111111111120000",
         "chip": "freehit"
-      },
-      "Diogo Amarelo": {
-        "p": "496,332,418,534,142,399,426,427,165,379,295,1,31,337,557",
-        "m": "111112111110000"
       },
       "João Leitão": {
         "p": "496,393,418,8,368,544,525,426,427,165,411,352,173,112,107",
@@ -3688,13 +3688,13 @@
         "p": "1,31,8,391,453,367,368,366,411,346,165,497,427,423,534",
         "m": "111111111120000"
       },
-      "António Moreira": {
-        "p": "1,8,4,356,387,426,565,397,514,346,165,496,542,552,418",
-        "m": "111111111120000"
-      },
       "Diogo Amarelo": {
         "p": "1,332,31,142,399,426,154,427,337,165,379,496,295,418,534",
         "m": "111111211110000"
+      },
+      "António Moreira": {
+        "p": "1,8,4,356,387,426,565,397,514,346,165,496,542,552,418",
+        "m": "111111111120000"
       },
       "João Leitão": {
         "p": "567,173,112,8,368,544,453,426,40,165,411,352,393,418,107",
@@ -3729,15 +3729,15 @@
         "p": "1,31,8,391,453,367,427,40,368,411,346,497,165,423,534",
         "m": "111111111210000"
       },
-      "António Moreira": {
-        "p": "1,8,4,356,418,330,397,426,480,542,346,496,165,552,565",
-        "m": "111111121110000",
-        "s": "165>542"
-      },
       "Diogo Amarelo": {
         "p": "1,330,31,391,399,426,480,68,346,167,411,109,290,115,308",
         "m": "111111211110000",
         "chip": "wildcard"
+      },
+      "António Moreira": {
+        "p": "1,8,4,356,418,330,397,426,480,542,346,496,165,552,565",
+        "m": "111111121110000",
+        "s": "165>542"
       },
       "João Leitão": {
         "p": "567,173,112,31,8,453,426,40,368,544,411,352,393,165,107",
@@ -3773,14 +3773,14 @@
         "m": "111111111120000",
         "s": "368>391"
       },
+      "Diogo Amarelo": {
+        "p": "109,115,330,391,399,426,480,68,138,167,411,1,290,308,31",
+        "m": "111112111110000"
+      },
       "António Moreira": {
         "p": "1,8,229,356,330,449,426,427,453,346,165,496,399,138,124",
         "m": "111111211110000",
         "chip": "wildcard"
-      },
-      "Diogo Amarelo": {
-        "p": "109,115,330,391,399,426,480,68,138,167,411,1,290,308,31",
-        "m": "111112111110000"
       },
       "João Leitão": {
         "p": "567,173,112,31,8,453,426,40,544,411,165,352,393,368,107",
@@ -3817,16 +3817,16 @@
         "m": "111111113110000",
         "chip": "3xc"
       },
-      "António Moreira": {
-        "p": "1,8,449,330,94,124,427,453,138,411,165,496,399,229,177",
-        "m": "111111111310000",
-        "s": "399>94",
-        "chip": "3xc"
-      },
       "Diogo Amarelo": {
         "p": "109,330,115,31,68,290,426,53,138,166,411,1,399,391,308",
         "m": "111111111130000",
         "s": "399>290",
+        "chip": "3xc"
+      },
+      "António Moreira": {
+        "p": "1,8,449,330,94,124,427,453,138,411,165,496,399,229,177",
+        "m": "111111111310000",
+        "s": "399>94",
         "chip": "3xc"
       },
       "João Leitão": {
@@ -3863,14 +3863,14 @@
         "m": "111111111210000",
         "s": "165>68"
       },
+      "Diogo Amarelo": {
+        "p": "1,115,330,31,399,154,68,290,138,411,166,109,391,53,308",
+        "m": "111112111110000"
+      },
       "António Moreira": {
         "p": "1,8,449,330,13,124,427,94,453,411,138,496,165,229,177",
         "m": "111111111210000",
         "s": "165>138"
-      },
-      "Diogo Amarelo": {
-        "p": "1,115,330,31,399,154,68,290,138,411,166,109,391,53,308",
-        "m": "111112111110000"
       },
       "João Leitão": {
         "p": "567,391,112,31,8,173,453,40,155,544,411,352,426,165,107",
@@ -3907,13 +3907,13 @@
         "p": "1,31,87,391,453,427,40,94,68,411,346,497,8,165,115",
         "m": "111111111210000"
       },
-      "António Moreira": {
-        "p": "496,8,330,449,229,453,124,13,411,401,138,1,94,427,177",
-        "m": "111111111210000"
-      },
       "Diogo Amarelo": {
         "p": "1,391,112,31,60,53,154,68,399,411,166,109,290,138,115",
         "m": "111111111120000"
+      },
+      "António Moreira": {
+        "p": "496,8,330,449,229,453,124,13,411,401,138,1,94,427,177",
+        "m": "111111111210000"
       },
       "João Leitão": {
         "p": "567,391,31,566,112,155,453,426,40,79,411,352,544,173,107",
@@ -3946,13 +3946,13 @@
         "p": "1,31,115,391,8,390,453,427,40,68,411,497,346,94,165",
         "m": "111111111120000"
       },
-      "António Moreira": {
-        "p": "1,8,330,229,453,124,13,366,411,379,138,496,449,94,177",
-        "m": "111111112110000"
-      },
       "Diogo Amarelo": {
         "p": "1,115,31,112,53,154,68,399,411,166,138,109,391,60,290",
         "m": "111111111210000"
+      },
+      "António Moreira": {
+        "p": "1,8,330,229,453,124,13,366,411,379,138,496,449,94,177",
+        "m": "111111112110000"
       },
       "João Leitão": {
         "p": "109,4,31,566,124,156,15,40,379,79,411,352,112,544,173",
@@ -3987,13 +3987,13 @@
         "p": "1,31,115,391,8,390,40,68,127,94,411,497,165,427,346",
         "m": "111111111120000"
       },
-      "António Moreira": {
-        "p": "1,8,330,229,94,124,13,366,411,379,138,496,449,453,177",
-        "m": "111111112110000"
-      },
       "Diogo Amarelo": {
         "p": "1,115,31,60,391,154,68,399,53,411,166,109,112,138,290",
         "m": "111111111210000"
+      },
+      "António Moreira": {
+        "p": "1,8,330,229,94,124,13,366,411,379,138,496,449,453,177",
+        "m": "111111112110000"
       },
       "João Leitão": {
         "p": "567,391,31,566,112,155,453,426,40,79,411,352,544,173,107",
@@ -4029,14 +4029,14 @@
         "m": "111211111110000",
         "chip": "freehit"
       },
+      "Diogo Amarelo": {
+        "p": "109,115,60,334,112,336,68,53,426,411,166,1,138,31,290",
+        "m": "111111112110000"
+      },
       "António Moreira": {
         "p": "1,8,449,330,453,124,366,94,138,411,379,496,229,13,177",
         "m": "111111111210000",
         "s": "229>449,13>453"
-      },
-      "Diogo Amarelo": {
-        "p": "109,115,60,334,112,336,68,53,426,411,166,1,138,31,290",
-        "m": "111111112110000"
       },
       "João Leitão": {
         "p": "109,356,566,112,366,68,426,40,124,79,379,273,31,173,107",
@@ -4074,13 +4074,13 @@
         "m": "111111211110000",
         "s": "390>115,31>94"
       },
-      "António Moreira": {
-        "p": "1,8,449,4,453,124,426,366,166,379,295,496,94,177,330",
-        "m": "111111211110000"
-      },
       "Diogo Amarelo": {
         "p": "1,115,356,112,60,290,68,53,368,411,166,109,334,138,336",
         "m": "112111111110000"
+      },
+      "António Moreira": {
+        "p": "1,8,449,4,453,124,426,366,166,379,295,496,94,177,330",
+        "m": "111111211110000"
       },
       "João Leitão": {
         "p": "109,356,112,566,173,124,68,40,366,411,79,273,31,515,107",
@@ -4116,13 +4116,13 @@
         "p": "1,504,391,8,115,68,127,427,411,166,346,497,31,40,94",
         "m": "111121111110000"
       },
-      "António Moreira": {
-        "p": "1,60,449,4,330,453,124,426,366,166,379,496,94,177,295",
-        "m": "111111121110000"
-      },
       "Diogo Amarelo": {
         "p": "109,115,334,60,356,68,53,368,336,411,346,1,166,290,112",
         "m": "111111111120000"
+      },
+      "António Moreira": {
+        "p": "1,60,449,4,330,453,124,426,366,166,379,496,94,177,295",
+        "m": "111111121110000"
       },
       "João Leitão": {
         "p": "109,356,566,112,366,68,515,40,124,79,411,273,31,173,107",
@@ -4157,14 +4157,14 @@
         "m": "112111111110000",
         "s": "31>40,87>346"
       },
-      "António Moreira": {
-        "p": "1,449,4,115,453,124,426,366,94,166,379,496,295,330,177",
-        "m": "111111211110000"
-      },
       "Diogo Amarelo": {
         "p": "109,334,115,504,368,480,290,53,346,166,411,1,68,112,60",
         "m": "112111111110000",
         "s": "112>334"
+      },
+      "António Moreira": {
+        "p": "1,449,4,115,453,124,426,366,94,166,379,496,295,330,177",
+        "m": "111111211110000"
       },
       "João Leitão": {
         "p": "109,173,112,566,124,68,515,40,366,411,379,273,31,356,107",
@@ -4200,14 +4200,14 @@
         "p": "1,504,87,115,391,60,127,40,68,411,346,497,94,166,427",
         "m": "111111111210000"
       },
-      "António Moreira": {
-        "p": "1,449,4,115,330,453,124,366,166,379,165,496,94,426,177",
-        "m": "111111211110000"
-      },
       "Diogo Amarelo": {
         "p": "385,115,334,60,504,155,15,124,411,346,79,529,68,480,539",
         "m": "111111111210000",
         "chip": "freehit"
+      },
+      "António Moreira": {
+        "p": "1,449,4,115,330,453,124,366,166,379,165,496,94,426,177",
+        "m": "111111211110000"
       },
       "João Leitão": {
         "p": "109,356,566,112,366,68,515,40,124,379,411,273,31,173,107",
@@ -4243,7 +4243,7 @@
     "GW13": "1:2,4:2,8:0,15:2,31:0,40:2,53:2,57:7,60:8,68:1,79:2,87:2,94:2,107:0,109:10,112:0,115:5,124:3,127:3,138:2,154:2,166:2,170:2,173:8,175:8,177:0,233:1,249:5,273:0,286:2,290:2,295:6,330:0,334:1,336:2,346:2,350:2,356:2,362:4,366:10,368:2,379:2,385:1,389:9,390:0,391:8,411:8,412:1,426:1,427:4,449:3,453:15,469:2,472:4,480:8,496:3,497:0,504:5,515:0,526:0,566:9,650:1",
     "GW14": "1:3,4:10,8:2,15:2,31:3,40:3,53:1,57:1,60:1,68:2,79:2,87:2,94:1,107:0,109:9,112:2,115:6,124:3,127:3,138:1,166:1,173:1,175:1,177:0,233:1,273:0,286:7,290:3,295:0,302:0,330:2,332:1,334:4,336:1,346:13,356:1,362:1,366:2,368:2,379:2,385:2,389:2,391:1,411:6,412:4,426:16,427:2,449:2,453:2,465:2,469:6,480:3,496:3,497:0,504:9,515:2,566:1",
     "GW15": "1:2,4:2,8:5,31:0,40:10,53:11,57:1,60:8,68:2,79:2,87:0,94:0,106:2,107:0,109:2,112:0,115:2,124:10,127:11,138:8,166:20,173:1,175:-2,177:0,233:1,273:0,286:1,290:3,295:4,302:0,330:6,334:8,346:2,356:0,362:8,366:3,368:3,379:2,385:11,389:0,391:3,411:6,412:1,426:3,427:6,449:9,453:3,465:1,469:1,480:2,496:0,497:0,504:4,515:2,566:2,582:0",
-    "GW16": "1:0,4:0,8:0,15:0,31:0,40:0,57:1,60:1,68:1,79:1,87:2,94:1,106:5,107:0,109:0,112:0,113:0,115:0,124:0,127:0,138:0,155:1,165:0,166:0,173:1,175:1,177:0,233:0,273:0,286:1,290:1,330:1,334:1,346:1,356:0,362:0,366:0,368:0,379:0,385:1,389:0,391:1,411:1,412:0,426:0,427:0,449:7,453:18,469:0,480:0,496:0,497:0,504:0,515:0,529:0,539:0,557:0,566:3,582:0"
+    "GW16": "1:0,4:0,8:0,15:0,31:0,40:0,57:1,60:1,68:1,79:1,87:2,94:1,106:5,107:0,109:0,112:0,113:0,115:0,124:0,127:0,138:0,155:9,165:0,166:0,173:1,175:1,177:0,233:0,273:0,286:1,290:1,330:1,334:1,346:1,356:0,362:0,366:0,368:0,379:0,385:1,389:0,391:1,411:4,412:0,426:0,427:0,449:7,453:18,469:0,480:0,496:0,497:0,504:0,515:0,529:0,539:0,557:0,566:2,582:0"
   },
   "fix": {
     "GW1": "ARS:COV-H,COV:ARS-A,HUL:MUN-H,MUN:HUL-A,EVE:CRY-H,CRY:EVE-A,IPS:SUN-H,SUN:IPS-A,NFO:LEE-H,LEE:NFO-A,BRE:TOT-H,TOT:BRE-A,BHA:AVL-H,AVL:BHA-A,MCI:BOU-H,BOU:MCI-A,NEW:LIV-H,LIV:NEW-A,FUL:CHE-H,CHE:FUL-A",
@@ -4894,7 +4894,7 @@
     "145": "8,21,2.6,0,1",
     "148": "6,25,4.2,0,3",
     "154": "15,65,4.3,4,5",
-    "155": "15,49,3.3,3,0",
+    "155": "15,57,3.8,4,0",
     "156": "15,71,4.7,3,6",
     "165": "6,47,7.8,5,3",
     "166": "14,81,5.8,9,2",
@@ -4915,7 +4915,7 @@
     "277": "14,54,3.9,0,0",
     "282": "15,49,3.3,0,2",
     "286": "15,69,4.6,4,4",
-    "289": "12,24,2.0,0,1",
+    "289": "12,23,1.9,0,1",
     "290": "16,49,3.1,1,2",
     "295": "14,73,5.2,7,4",
     "302": "0,0,0.0,0,0",
@@ -4942,7 +4942,7 @@
     "385": "16,78,4.9,0,0",
     "387": "12,30,2.5,0,1",
     "389": "10,34,3.4,0,0",
-    "390": "14,35,2.5,0,0",
+    "390": "14,36,2.6,0,0",
     "391": "16,62,3.9,1,6",
     "392": "0,0,0.0,0,0",
     "393": "12,33,2.8,0,0",
@@ -4988,9 +4988,9 @@
     "552": "9,33,3.7,3,1",
     "557": "11,34,3.1,0,4",
     "565": "16,47,2.9,0,2",
-    "566": "16,67,4.2,0,0",
+    "566": "16,66,4.1,0,0",
     "567": "16,54,3.4,0,0",
-    "572": "16,85,5.3,0,0",
+    "572": "16,86,5.4,0,0",
     "582": "6,15,2.5,2,0",
     "593": "12,30,2.5,0,2",
     "597": "14,48,3.4,0,0",
@@ -5057,20 +5057,6 @@
         "GW12"
       ]
     },
-    "António Moreira": {
-      "Bench Boost": [
-        "GW1"
-      ],
-      "Free Hit": [
-        "GW3"
-      ],
-      "Wildcard": [
-        "GW6"
-      ],
-      "Triple Captain": [
-        "GW7"
-      ]
-    },
     "Diogo Amarelo": {
       "Bench Boost": [
         "GW2"
@@ -5083,6 +5069,20 @@
       ],
       "Free Hit": [
         "GW16"
+      ]
+    },
+    "António Moreira": {
+      "Bench Boost": [
+        "GW1"
+      ],
+      "Free Hit": [
+        "GW3"
+      ],
+      "Wildcard": [
+        "GW6"
+      ],
+      "Triple Captain": [
+        "GW7"
       ]
     },
     "João Leitão": {
@@ -5142,5 +5142,5 @@
     "gw": 17,
     "time": "2026-12-26T11:00:00Z"
   },
-  "updated_at": "2026-12-19T15:32:29+00:00"
+  "updated_at": "2026-12-19T15:47:23+00:00"
 }
