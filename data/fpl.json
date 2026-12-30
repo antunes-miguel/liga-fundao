@@ -12,16 +12,16 @@
       "team": "Konatasaray"
     },
     {
-      "entry": 2700318,
-      "name": "Bernardo Saraiva",
-      "fpl_name": "Bernardo Saraiva",
-      "team": "BESA FC 6230"
-    },
-    {
       "entry": 2869875,
       "name": "Diogo Amarelo",
       "fpl_name": "Diogo Amarelo",
       "team": "Yellow FC"
+    },
+    {
+      "entry": 2700318,
+      "name": "Bernardo Saraiva",
+      "fpl_name": "Bernardo Saraiva",
+      "team": "BESA FC 6230"
     },
     {
       "entry": 779777,
@@ -63,8 +63,8 @@
   "matchweeks": {
     "GW1": {
       "Miguel Antunes": 49,
-      "Bernardo Saraiva": 57,
       "Diogo Amarelo": 40,
+      "Bernardo Saraiva": 57,
       "Diogo Lopes": 51,
       "António Moreira": 51,
       "João Leitão": 36,
@@ -74,8 +74,8 @@
     },
     "GW2": {
       "Miguel Antunes": 125,
-      "Bernardo Saraiva": 70,
       "Diogo Amarelo": 108,
+      "Bernardo Saraiva": 70,
       "Diogo Lopes": 99,
       "António Moreira": 96,
       "João Leitão": 99,
@@ -85,8 +85,8 @@
     },
     "GW3": {
       "Miguel Antunes": 49,
-      "Bernardo Saraiva": 58,
       "Diogo Amarelo": 46,
+      "Bernardo Saraiva": 58,
       "Diogo Lopes": 62,
       "António Moreira": 56,
       "João Leitão": 50,
@@ -96,8 +96,8 @@
     },
     "GW4": {
       "Miguel Antunes": 79,
-      "Bernardo Saraiva": 87,
       "Diogo Amarelo": 53,
+      "Bernardo Saraiva": 87,
       "Diogo Lopes": 89,
       "António Moreira": 82,
       "João Leitão": 64,
@@ -107,8 +107,8 @@
     },
     "GW5": {
       "Miguel Antunes": 45,
-      "Bernardo Saraiva": 62,
       "Diogo Amarelo": 36,
+      "Bernardo Saraiva": 62,
       "Diogo Lopes": 39,
       "António Moreira": 48,
       "João Leitão": 49,
@@ -118,8 +118,8 @@
     },
     "GW6": {
       "Miguel Antunes": 70,
-      "Bernardo Saraiva": 78,
       "Diogo Amarelo": 53,
+      "Bernardo Saraiva": 78,
       "Diogo Lopes": 73,
       "António Moreira": 42,
       "João Leitão": 58,
@@ -129,8 +129,8 @@
     },
     "GW7": {
       "Miguel Antunes": 65,
-      "Bernardo Saraiva": 56,
       "Diogo Amarelo": 99,
+      "Bernardo Saraiva": 56,
       "Diogo Lopes": 92,
       "António Moreira": 89,
       "João Leitão": 55,
@@ -140,8 +140,8 @@
     },
     "GW8": {
       "Miguel Antunes": 53,
-      "Bernardo Saraiva": 67,
       "Diogo Amarelo": 60,
+      "Bernardo Saraiva": 67,
       "Diogo Lopes": 64,
       "António Moreira": 51,
       "João Leitão": 62,
@@ -151,8 +151,8 @@
     },
     "GW9": {
       "Miguel Antunes": 71,
-      "Bernardo Saraiva": 81,
       "Diogo Amarelo": 77,
+      "Bernardo Saraiva": 81,
       "Diogo Lopes": 49,
       "António Moreira": 41,
       "João Leitão": 66,
@@ -162,8 +162,8 @@
     },
     "GW10": {
       "Miguel Antunes": 71,
-      "Bernardo Saraiva": 79,
       "Diogo Amarelo": 66,
+      "Bernardo Saraiva": 79,
       "Diogo Lopes": 40,
       "António Moreira": 63,
       "João Leitão": 70,
@@ -173,8 +173,8 @@
     },
     "GW11": {
       "Miguel Antunes": 41,
-      "Bernardo Saraiva": 48,
       "Diogo Amarelo": 36,
+      "Bernardo Saraiva": 48,
       "Diogo Lopes": 28,
       "António Moreira": 34,
       "João Leitão": 42,
@@ -184,8 +184,8 @@
     },
     "GW12": {
       "Miguel Antunes": 55,
-      "Bernardo Saraiva": 64,
       "Diogo Amarelo": 64,
+      "Bernardo Saraiva": 64,
       "Diogo Lopes": 59,
       "António Moreira": 61,
       "João Leitão": 53,
@@ -195,8 +195,8 @@
     },
     "GW13": {
       "Miguel Antunes": 63,
-      "Bernardo Saraiva": 56,
       "Diogo Amarelo": 36,
+      "Bernardo Saraiva": 56,
       "Diogo Lopes": 39,
       "António Moreira": 47,
       "João Leitão": 63,
@@ -206,8 +206,8 @@
     },
     "GW14": {
       "Miguel Antunes": 56,
-      "Bernardo Saraiva": 32,
       "Diogo Amarelo": 59,
+      "Bernardo Saraiva": 32,
       "Diogo Lopes": 54,
       "António Moreira": 60,
       "João Leitão": 39,
@@ -217,8 +217,8 @@
     },
     "GW15": {
       "Miguel Antunes": 67,
-      "Bernardo Saraiva": 49,
       "Diogo Amarelo": 65,
+      "Bernardo Saraiva": 49,
       "Diogo Lopes": 68,
       "António Moreira": 59,
       "João Leitão": 46,
@@ -228,8 +228,8 @@
     },
     "GW16": {
       "Miguel Antunes": 93,
-      "Bernardo Saraiva": 88,
       "Diogo Amarelo": 90,
+      "Bernardo Saraiva": 88,
       "Diogo Lopes": 92,
       "António Moreira": 78,
       "João Leitão": 78,
@@ -239,8 +239,8 @@
     },
     "GW17": {
       "Miguel Antunes": 77,
-      "Bernardo Saraiva": 49,
       "Diogo Amarelo": 90,
+      "Bernardo Saraiva": 49,
       "Diogo Lopes": 59,
       "António Moreira": 60,
       "João Leitão": 62,
@@ -249,22 +249,22 @@
       "Tiago Monteiro": 77
     },
     "GW18": {
-      "Miguel Antunes": 36,
-      "Bernardo Saraiva": 27,
-      "Diogo Amarelo": 33,
-      "Diogo Lopes": 17,
-      "António Moreira": 27,
-      "João Leitão": 17,
+      "Miguel Antunes": 45,
+      "Diogo Amarelo": 49,
+      "Bernardo Saraiva": 28,
+      "Diogo Lopes": 19,
+      "António Moreira": 33,
+      "João Leitão": 13,
       "Rui Bimba": 26,
-      "João Pires": 13,
-      "Tiago Monteiro": 27
+      "João Pires": 15,
+      "Tiago Monteiro": 35
     }
   },
   "transfers": {
     "GW1": {
       "Miguel Antunes": 0,
-      "Bernardo Saraiva": 0,
       "Diogo Amarelo": 0,
+      "Bernardo Saraiva": 0,
       "Diogo Lopes": 0,
       "António Moreira": 0,
       "João Leitão": 0,
@@ -274,8 +274,8 @@
     },
     "GW2": {
       "Miguel Antunes": 0,
-      "Bernardo Saraiva": 0,
       "Diogo Amarelo": 4,
+      "Bernardo Saraiva": 0,
       "Diogo Lopes": 0,
       "António Moreira": 0,
       "João Leitão": 0,
@@ -285,8 +285,8 @@
     },
     "GW3": {
       "Miguel Antunes": 0,
-      "Bernardo Saraiva": 0,
       "Diogo Amarelo": 4,
+      "Bernardo Saraiva": 0,
       "Diogo Lopes": 0,
       "António Moreira": 0,
       "João Leitão": 0,
@@ -296,8 +296,8 @@
     },
     "GW4": {
       "Miguel Antunes": 0,
-      "Bernardo Saraiva": 4,
       "Diogo Amarelo": 0,
+      "Bernardo Saraiva": 4,
       "Diogo Lopes": 0,
       "António Moreira": 0,
       "João Leitão": 0,
@@ -307,8 +307,8 @@
     },
     "GW5": {
       "Miguel Antunes": 0,
-      "Bernardo Saraiva": 0,
       "Diogo Amarelo": 0,
+      "Bernardo Saraiva": 0,
       "Diogo Lopes": 0,
       "António Moreira": 0,
       "João Leitão": 0,
@@ -318,8 +318,8 @@
     },
     "GW6": {
       "Miguel Antunes": 0,
-      "Bernardo Saraiva": 0,
       "Diogo Amarelo": 0,
+      "Bernardo Saraiva": 0,
       "Diogo Lopes": 0,
       "António Moreira": 0,
       "João Leitão": 0,
@@ -329,8 +329,8 @@
     },
     "GW7": {
       "Miguel Antunes": 0,
-      "Bernardo Saraiva": 0,
       "Diogo Amarelo": 4,
+      "Bernardo Saraiva": 0,
       "Diogo Lopes": 0,
       "António Moreira": 8,
       "João Leitão": 0,
@@ -340,8 +340,8 @@
     },
     "GW8": {
       "Miguel Antunes": 0,
-      "Bernardo Saraiva": 0,
       "Diogo Amarelo": 0,
+      "Bernardo Saraiva": 0,
       "Diogo Lopes": 0,
       "António Moreira": 0,
       "João Leitão": 0,
@@ -351,8 +351,8 @@
     },
     "GW9": {
       "Miguel Antunes": 0,
-      "Bernardo Saraiva": 0,
       "Diogo Amarelo": 4,
+      "Bernardo Saraiva": 0,
       "Diogo Lopes": 0,
       "António Moreira": 0,
       "João Leitão": 0,
@@ -362,8 +362,8 @@
     },
     "GW10": {
       "Miguel Antunes": 0,
-      "Bernardo Saraiva": 4,
       "Diogo Amarelo": 0,
+      "Bernardo Saraiva": 4,
       "Diogo Lopes": 0,
       "António Moreira": 4,
       "João Leitão": 0,
@@ -373,8 +373,8 @@
     },
     "GW11": {
       "Miguel Antunes": 0,
-      "Bernardo Saraiva": 0,
       "Diogo Amarelo": 0,
+      "Bernardo Saraiva": 0,
       "Diogo Lopes": 0,
       "António Moreira": 0,
       "João Leitão": 0,
@@ -384,8 +384,8 @@
     },
     "GW12": {
       "Miguel Antunes": 0,
-      "Bernardo Saraiva": 4,
       "Diogo Amarelo": 0,
+      "Bernardo Saraiva": 4,
       "Diogo Lopes": 0,
       "António Moreira": 0,
       "João Leitão": 0,
@@ -395,8 +395,8 @@
     },
     "GW13": {
       "Miguel Antunes": 0,
-      "Bernardo Saraiva": 0,
       "Diogo Amarelo": 4,
+      "Bernardo Saraiva": 0,
       "Diogo Lopes": 0,
       "António Moreira": 4,
       "João Leitão": 0,
@@ -406,8 +406,8 @@
     },
     "GW14": {
       "Miguel Antunes": 0,
-      "Bernardo Saraiva": 0,
       "Diogo Amarelo": 0,
+      "Bernardo Saraiva": 0,
       "Diogo Lopes": 0,
       "António Moreira": 0,
       "João Leitão": 0,
@@ -417,8 +417,8 @@
     },
     "GW15": {
       "Miguel Antunes": 0,
-      "Bernardo Saraiva": 4,
       "Diogo Amarelo": 4,
+      "Bernardo Saraiva": 4,
       "Diogo Lopes": 0,
       "António Moreira": 0,
       "João Leitão": 0,
@@ -428,8 +428,8 @@
     },
     "GW16": {
       "Miguel Antunes": 0,
-      "Bernardo Saraiva": 0,
       "Diogo Amarelo": 0,
+      "Bernardo Saraiva": 0,
       "Diogo Lopes": 0,
       "António Moreira": 0,
       "João Leitão": 0,
@@ -439,8 +439,8 @@
     },
     "GW17": {
       "Miguel Antunes": 0,
-      "Bernardo Saraiva": 0,
       "Diogo Amarelo": 4,
+      "Bernardo Saraiva": 0,
       "Diogo Lopes": 0,
       "António Moreira": 0,
       "João Leitão": 0,
@@ -450,8 +450,8 @@
     },
     "GW18": {
       "Miguel Antunes": 0,
-      "Bernardo Saraiva": 0,
       "Diogo Amarelo": 0,
+      "Bernardo Saraiva": 0,
       "Diogo Lopes": 4,
       "António Moreira": 0,
       "João Leitão": 0,
@@ -463,8 +463,8 @@
   "bench": {
     "GW1": {
       "Miguel Antunes": 7,
-      "Bernardo Saraiva": 11,
       "Diogo Amarelo": 14,
+      "Bernardo Saraiva": 11,
       "Diogo Lopes": 13,
       "António Moreira": 0,
       "João Leitão": 19,
@@ -474,8 +474,8 @@
     },
     "GW2": {
       "Miguel Antunes": 25,
-      "Bernardo Saraiva": 7,
       "Diogo Amarelo": 0,
+      "Bernardo Saraiva": 7,
       "Diogo Lopes": 0,
       "António Moreira": 16,
       "João Leitão": 9,
@@ -485,8 +485,8 @@
     },
     "GW3": {
       "Miguel Antunes": 10,
-      "Bernardo Saraiva": 14,
       "Diogo Amarelo": 13,
+      "Bernardo Saraiva": 14,
       "Diogo Lopes": 6,
       "António Moreira": 4,
       "João Leitão": 12,
@@ -496,8 +496,8 @@
     },
     "GW4": {
       "Miguel Antunes": 6,
-      "Bernardo Saraiva": 11,
       "Diogo Amarelo": 12,
+      "Bernardo Saraiva": 11,
       "Diogo Lopes": 2,
       "António Moreira": 9,
       "João Leitão": 1,
@@ -507,8 +507,8 @@
     },
     "GW5": {
       "Miguel Antunes": 8,
-      "Bernardo Saraiva": 15,
       "Diogo Amarelo": 14,
+      "Bernardo Saraiva": 15,
       "Diogo Lopes": 3,
       "António Moreira": 19,
       "João Leitão": 0,
@@ -518,8 +518,8 @@
     },
     "GW6": {
       "Miguel Antunes": 8,
-      "Bernardo Saraiva": 7,
       "Diogo Amarelo": 9,
+      "Bernardo Saraiva": 7,
       "Diogo Lopes": 3,
       "António Moreira": 20,
       "João Leitão": 0,
@@ -529,8 +529,8 @@
     },
     "GW7": {
       "Miguel Antunes": 8,
-      "Bernardo Saraiva": 14,
       "Diogo Amarelo": 9,
+      "Bernardo Saraiva": 14,
       "Diogo Lopes": 1,
       "António Moreira": 3,
       "João Leitão": 5,
@@ -540,8 +540,8 @@
     },
     "GW8": {
       "Miguel Antunes": 5,
-      "Bernardo Saraiva": 3,
       "Diogo Amarelo": 4,
+      "Bernardo Saraiva": 3,
       "Diogo Lopes": 1,
       "António Moreira": 11,
       "João Leitão": 0,
@@ -551,8 +551,8 @@
     },
     "GW9": {
       "Miguel Antunes": 17,
-      "Bernardo Saraiva": 12,
       "Diogo Amarelo": 24,
+      "Bernardo Saraiva": 12,
       "Diogo Lopes": 15,
       "António Moreira": 9,
       "João Leitão": 4,
@@ -562,8 +562,8 @@
     },
     "GW10": {
       "Miguel Antunes": 25,
-      "Bernardo Saraiva": 18,
       "Diogo Amarelo": 12,
+      "Bernardo Saraiva": 18,
       "Diogo Lopes": 3,
       "António Moreira": 7,
       "João Leitão": 5,
@@ -573,8 +573,8 @@
     },
     "GW11": {
       "Miguel Antunes": 5,
-      "Bernardo Saraiva": 14,
       "Diogo Amarelo": 12,
+      "Bernardo Saraiva": 14,
       "Diogo Lopes": 10,
       "António Moreira": 15,
       "João Leitão": 3,
@@ -584,8 +584,8 @@
     },
     "GW12": {
       "Miguel Antunes": 22,
-      "Bernardo Saraiva": 12,
       "Diogo Amarelo": 16,
+      "Bernardo Saraiva": 12,
       "Diogo Lopes": 18,
       "António Moreira": 6,
       "João Leitão": 2,
@@ -595,8 +595,8 @@
     },
     "GW13": {
       "Miguel Antunes": 18,
-      "Bernardo Saraiva": 2,
       "Diogo Amarelo": 15,
+      "Bernardo Saraiva": 2,
       "Diogo Lopes": 2,
       "António Moreira": 5,
       "João Leitão": 0,
@@ -606,8 +606,8 @@
     },
     "GW14": {
       "Miguel Antunes": 8,
-      "Bernardo Saraiva": 17,
       "Diogo Amarelo": 9,
+      "Bernardo Saraiva": 17,
       "Diogo Lopes": 7,
       "António Moreira": 4,
       "João Leitão": 4,
@@ -617,8 +617,8 @@
     },
     "GW15": {
       "Miguel Antunes": 12,
-      "Bernardo Saraiva": 11,
       "Diogo Amarelo": 12,
+      "Bernardo Saraiva": 11,
       "Diogo Lopes": 2,
       "António Moreira": 10,
       "João Leitão": 0,
@@ -628,8 +628,8 @@
     },
     "GW16": {
       "Miguel Antunes": 23,
-      "Bernardo Saraiva": 10,
       "Diogo Amarelo": 7,
+      "Bernardo Saraiva": 10,
       "Diogo Lopes": 5,
       "António Moreira": 18,
       "João Leitão": 4,
@@ -639,8 +639,8 @@
     },
     "GW17": {
       "Miguel Antunes": 0,
-      "Bernardo Saraiva": 13,
       "Diogo Amarelo": 13,
+      "Bernardo Saraiva": 13,
       "Diogo Lopes": 8,
       "António Moreira": 12,
       "João Leitão": 1,
@@ -650,14 +650,14 @@
     },
     "GW18": {
       "Miguel Antunes": 10,
-      "Bernardo Saraiva": 5,
       "Diogo Amarelo": 6,
+      "Bernardo Saraiva": 5,
       "Diogo Lopes": 5,
       "António Moreira": 5,
       "João Leitão": 1,
       "Rui Bimba": 0,
-      "João Pires": 9,
-      "Tiago Monteiro": 14
+      "João Pires": 8,
+      "Tiago Monteiro": 17
     }
   },
   "captains": {
@@ -669,15 +669,15 @@
         "best": "João Pedro",
         "best_pts": 11
       },
-      "Bernardo Saraiva": {
-        "c": "Isak",
+      "Diogo Amarelo": {
+        "c": "B.Fernandes",
         "pts": 2,
         "mult": 2,
         "best": "João Pedro",
         "best_pts": 11
       },
-      "Diogo Amarelo": {
-        "c": "B.Fernandes",
+      "Bernardo Saraiva": {
+        "c": "Isak",
         "pts": 2,
         "mult": 2,
         "best": "João Pedro",
@@ -734,19 +734,19 @@
         "best": "B.Fernandes",
         "best_pts": 23
       },
-      "Bernardo Saraiva": {
-        "c": "Haaland",
-        "pts": 13,
-        "mult": 2,
-        "best": "Haaland",
-        "best_pts": 13
-      },
       "Diogo Amarelo": {
         "c": "B.Fernandes",
         "pts": 23,
         "mult": 2,
         "best": "B.Fernandes",
         "best_pts": 23
+      },
+      "Bernardo Saraiva": {
+        "c": "Haaland",
+        "pts": 13,
+        "mult": 2,
+        "best": "Haaland",
+        "best_pts": 13
       },
       "Diogo Lopes": {
         "c": "Haaland",
@@ -799,19 +799,19 @@
         "best": "Haaland",
         "best_pts": 9
       },
-      "Bernardo Saraiva": {
-        "c": "Haaland",
-        "pts": 9,
-        "mult": 2,
-        "best": "Gakpo",
-        "best_pts": 11
-      },
       "Diogo Amarelo": {
         "c": "Cherki",
         "pts": 3,
         "mult": 2,
         "best": "Isak",
         "best_pts": 13
+      },
+      "Bernardo Saraiva": {
+        "c": "Haaland",
+        "pts": 9,
+        "mult": 2,
+        "best": "Gakpo",
+        "best_pts": 11
       },
       "Diogo Lopes": {
         "c": "Haaland",
@@ -864,19 +864,19 @@
         "best": "João Pedro",
         "best_pts": 12
       },
-      "Bernardo Saraiva": {
-        "c": "João Pedro",
-        "pts": 12,
-        "mult": 2,
-        "best": "João Pedro",
-        "best_pts": 12
-      },
       "Diogo Amarelo": {
         "c": "Palmer",
         "pts": 5,
         "mult": 2,
         "best": "Raya",
         "best_pts": 14
+      },
+      "Bernardo Saraiva": {
+        "c": "João Pedro",
+        "pts": 12,
+        "mult": 2,
+        "best": "João Pedro",
+        "best_pts": 12
       },
       "Diogo Lopes": {
         "c": "João Pedro",
@@ -929,19 +929,19 @@
         "best": "Hall",
         "best_pts": 13
       },
-      "Bernardo Saraiva": {
-        "c": "Haaland",
-        "pts": 6,
-        "mult": 2,
-        "best": "Groß",
-        "best_pts": 14
-      },
       "Diogo Amarelo": {
         "c": "Gibbs-White",
         "pts": 2,
         "mult": 2,
         "best": "Cherki",
         "best_pts": 8
+      },
+      "Bernardo Saraiva": {
+        "c": "Haaland",
+        "pts": 6,
+        "mult": 2,
+        "best": "Groß",
+        "best_pts": 14
       },
       "Diogo Lopes": {
         "c": "Haaland",
@@ -994,16 +994,16 @@
         "best": "João Pedro",
         "best_pts": 12
       },
-      "Bernardo Saraiva": {
-        "c": "Haaland",
-        "pts": 6,
+      "Diogo Amarelo": {
+        "c": "B.Fernandes",
+        "pts": 1,
         "mult": 2,
         "best": "De Cuyper",
         "best_pts": 15
       },
-      "Diogo Amarelo": {
-        "c": "B.Fernandes",
-        "pts": 1,
+      "Bernardo Saraiva": {
+        "c": "Haaland",
+        "pts": 6,
         "mult": 2,
         "best": "De Cuyper",
         "best_pts": 15
@@ -1059,17 +1059,17 @@
         "best": "Haaland",
         "best_pts": 13
       },
-      "Bernardo Saraiva": {
-        "c": "João Pedro",
-        "pts": 2,
-        "mult": 2,
-        "best": "Haaland",
-        "best_pts": 13
-      },
       "Diogo Amarelo": {
         "c": "Haaland",
         "pts": 13,
         "mult": 3,
+        "best": "Haaland",
+        "best_pts": 13
+      },
+      "Bernardo Saraiva": {
+        "c": "João Pedro",
+        "pts": 2,
+        "mult": 2,
         "best": "Haaland",
         "best_pts": 13
       },
@@ -1124,16 +1124,16 @@
         "best": "Konsa",
         "best_pts": 14
       },
-      "Bernardo Saraiva": {
-        "c": "Tavernier",
-        "pts": 10,
+      "Diogo Amarelo": {
+        "c": "Palmer",
+        "pts": -1,
         "mult": 2,
         "best": "Konsa",
         "best_pts": 14
       },
-      "Diogo Amarelo": {
-        "c": "Palmer",
-        "pts": -1,
+      "Bernardo Saraiva": {
+        "c": "Tavernier",
+        "pts": 10,
         "mult": 2,
         "best": "Konsa",
         "best_pts": 14
@@ -1189,16 +1189,16 @@
         "best": "Konsa",
         "best_pts": 10
       },
-      "Bernardo Saraiva": {
-        "c": "Tavernier",
-        "pts": 3,
+      "Diogo Amarelo": {
+        "c": "N.Jackson",
+        "pts": 9,
         "mult": 2,
         "best": "Van Hecke",
         "best_pts": 15
       },
-      "Diogo Amarelo": {
-        "c": "N.Jackson",
-        "pts": 9,
+      "Bernardo Saraiva": {
+        "c": "Tavernier",
+        "pts": 3,
         "mult": 2,
         "best": "Van Hecke",
         "best_pts": 15
@@ -1254,19 +1254,19 @@
         "best": "Barry",
         "best_pts": 16
       },
-      "Bernardo Saraiva": {
-        "c": "Isak",
-        "pts": 8,
-        "mult": 2,
-        "best": "Wirtz",
-        "best_pts": 13
-      },
       "Diogo Amarelo": {
         "c": "N.Jackson",
         "pts": 11,
         "mult": 2,
         "best": "N.Jackson",
         "best_pts": 11
+      },
+      "Bernardo Saraiva": {
+        "c": "Isak",
+        "pts": 8,
+        "mult": 2,
+        "best": "Wirtz",
+        "best_pts": 13
       },
       "Diogo Lopes": {
         "c": "Haaland",
@@ -1319,18 +1319,18 @@
         "best": "Silva",
         "best_pts": 8
       },
-      "Bernardo Saraiva": {
-        "c": "N.Jackson",
-        "pts": 2,
-        "mult": 2,
-        "best": "Wirtz",
-        "best_pts": 14
-      },
       "Diogo Amarelo": {
         "c": "Haaland",
         "pts": 2,
         "mult": 2,
         "best": "Hill",
+        "best_pts": 14
+      },
+      "Bernardo Saraiva": {
+        "c": "N.Jackson",
+        "pts": 2,
+        "mult": 2,
+        "best": "Wirtz",
         "best_pts": 14
       },
       "Diogo Lopes": {
@@ -1384,17 +1384,17 @@
         "best": "Muharemović",
         "best_pts": 8
       },
-      "Bernardo Saraiva": {
-        "c": "Wirtz",
-        "pts": 7,
-        "mult": 3,
-        "best": "Tavernier",
-        "best_pts": 10
-      },
       "Diogo Amarelo": {
         "c": "B.Fernandes",
         "pts": 4,
         "mult": 2,
+        "best": "Tavernier",
+        "best_pts": 10
+      },
+      "Bernardo Saraiva": {
+        "c": "Wirtz",
+        "pts": 7,
+        "mult": 3,
         "best": "Tavernier",
         "best_pts": 10
       },
@@ -1449,19 +1449,19 @@
         "best": "Barnes",
         "best_pts": 15
       },
-      "Bernardo Saraiva": {
-        "c": "Isak",
-        "pts": 2,
-        "mult": 2,
-        "best": "Verbruggen",
-        "best_pts": 10
-      },
       "Diogo Amarelo": {
         "c": "Virgil",
         "pts": 2,
         "mult": 2,
         "best": "Hill",
         "best_pts": 8
+      },
+      "Bernardo Saraiva": {
+        "c": "Isak",
+        "pts": 2,
+        "mult": 2,
+        "best": "Verbruggen",
+        "best_pts": 10
       },
       "Diogo Lopes": {
         "c": "Rogers",
@@ -1514,19 +1514,19 @@
         "best": "Calvert-Lewin",
         "best_pts": 13
       },
-      "Bernardo Saraiva": {
-        "c": "Tavernier",
-        "pts": 2,
-        "mult": 2,
-        "best": "De Cuyper",
-        "best_pts": 6
-      },
       "Diogo Amarelo": {
         "c": "Calvert-Lewin",
         "pts": 13,
         "mult": 2,
         "best": "Calvert-Lewin",
         "best_pts": 13
+      },
+      "Bernardo Saraiva": {
+        "c": "Tavernier",
+        "pts": 2,
+        "mult": 2,
+        "best": "De Cuyper",
+        "best_pts": 6
       },
       "Diogo Lopes": {
         "c": "De Cuyper",
@@ -1579,19 +1579,19 @@
         "best": "N.Jackson",
         "best_pts": 20
       },
-      "Bernardo Saraiva": {
-        "c": "B.Fernandes",
-        "pts": 3,
-        "mult": 2,
-        "best": "Groß",
-        "best_pts": 10
-      },
       "Diogo Amarelo": {
         "c": "De Cuyper",
         "pts": 2,
         "mult": 2,
         "best": "N.Jackson",
         "best_pts": 20
+      },
+      "Bernardo Saraiva": {
+        "c": "B.Fernandes",
+        "pts": 3,
+        "mult": 2,
+        "best": "Groß",
+        "best_pts": 10
       },
       "Diogo Lopes": {
         "c": "De Cuyper",
@@ -1644,16 +1644,16 @@
         "best": "De Cuyper",
         "best_pts": 14
       },
-      "Bernardo Saraiva": {
-        "c": "Haaland",
-        "pts": 13,
+      "Diogo Amarelo": {
+        "c": "Calvert-Lewin",
+        "pts": 11,
         "mult": 2,
         "best": "De Cuyper",
         "best_pts": 14
       },
-      "Diogo Amarelo": {
-        "c": "Calvert-Lewin",
-        "pts": 11,
+      "Bernardo Saraiva": {
+        "c": "Haaland",
+        "pts": 13,
         "mult": 2,
         "best": "De Cuyper",
         "best_pts": 14
@@ -1709,19 +1709,19 @@
         "best": "Haaland",
         "best_pts": 12
       },
-      "Bernardo Saraiva": {
-        "c": "Isak",
-        "pts": 2,
-        "mult": 2,
-        "best": "Haaland",
-        "best_pts": 12
-      },
       "Diogo Amarelo": {
         "c": "João Pedro",
         "pts": 17,
         "mult": 2,
         "best": "João Pedro",
         "best_pts": 17
+      },
+      "Bernardo Saraiva": {
+        "c": "Isak",
+        "pts": 2,
+        "mult": 2,
+        "best": "Haaland",
+        "best_pts": 12
       },
       "Diogo Lopes": {
         "c": "Thiago",
@@ -1771,8 +1771,15 @@
         "c": "Haaland",
         "pts": 2,
         "mult": 2,
-        "best": "Trafford",
-        "best_pts": 6
+        "best": "Barnes",
+        "best_pts": 14
+      },
+      "Diogo Amarelo": {
+        "c": "Barnes",
+        "pts": 14,
+        "mult": 2,
+        "best": "Barnes",
+        "best_pts": 14
       },
       "Bernardo Saraiva": {
         "c": "Haaland",
@@ -1781,30 +1788,23 @@
         "best": "Trafford",
         "best_pts": 6
       },
-      "Diogo Amarelo": {
-        "c": "Barnes",
-        "pts": 6,
-        "mult": 2,
-        "best": "Muharemović",
-        "best_pts": 6
-      },
       "Diogo Lopes": {
         "c": "João Pedro",
         "pts": 0,
         "mult": 2,
         "best": "Mbeumo",
-        "best_pts": 4
+        "best_pts": 5
       },
       "António Moreira": {
         "c": "Groß",
         "pts": 5,
         "mult": 2,
-        "best": "Bogle",
-        "best_pts": 6
+        "best": "Barnes",
+        "best_pts": 14
       },
       "João Leitão": {
         "c": "B.Fernandes",
-        "pts": 1,
+        "pts": -1,
         "mult": 2,
         "best": "Groß",
         "best_pts": 5
@@ -1818,17 +1818,17 @@
       },
       "João Pires": {
         "c": "Thiago",
-        "pts": 4,
+        "pts": 5,
         "mult": 2,
         "best": "Thiago",
-        "best_pts": 4
+        "best_pts": 5
       },
       "Tiago Monteiro": {
         "c": "Haaland",
         "pts": 2,
         "mult": 2,
         "best": "Barnes",
-        "best_pts": 6
+        "best_pts": 14
       }
     }
   },
@@ -1847,19 +1847,6 @@
         411,
         346
       ],
-      "Bernardo Saraiva": [
-        1,
-        8,
-        200,
-        356,
-        368,
-        480,
-        427,
-        557,
-        525,
-        165,
-        379
-      ],
       "Diogo Amarelo": [
         1,
         142,
@@ -1872,6 +1859,19 @@
         165,
         379,
         346
+      ],
+      "Bernardo Saraiva": [
+        1,
+        8,
+        200,
+        356,
+        368,
+        480,
+        427,
+        557,
+        525,
+        165,
+        379
       ],
       "Diogo Lopes": [
         1,
@@ -1966,19 +1966,6 @@
         411,
         346
       ],
-      "Bernardo Saraiva": [
-        496,
-        391,
-        8,
-        115,
-        367,
-        154,
-        335,
-        557,
-        401,
-        165,
-        411
-      ],
       "Diogo Amarelo": [
         1,
         142,
@@ -1991,6 +1978,19 @@
         165,
         379,
         295
+      ],
+      "Bernardo Saraiva": [
+        496,
+        391,
+        8,
+        115,
+        367,
+        154,
+        335,
+        557,
+        401,
+        165,
+        411
       ],
       "Diogo Lopes": [
         1,
@@ -2085,19 +2085,6 @@
         411,
         346
       ],
-      "Bernardo Saraiva": [
-        496,
-        115,
-        391,
-        87,
-        403,
-        335,
-        367,
-        154,
-        165,
-        401,
-        411
-      ],
       "Diogo Amarelo": [
         496,
         332,
@@ -2110,6 +2097,19 @@
         165,
         379,
         295
+      ],
+      "Bernardo Saraiva": [
+        496,
+        115,
+        391,
+        87,
+        403,
+        335,
+        367,
+        154,
+        165,
+        401,
+        411
       ],
       "Diogo Lopes": [
         1,
@@ -2204,19 +2204,6 @@
         411,
         165
       ],
-      "Bernardo Saraiva": [
-        496,
-        115,
-        391,
-        8,
-        403,
-        335,
-        40,
-        15,
-        411,
-        165,
-        379
-      ],
       "Diogo Amarelo": [
         1,
         332,
@@ -2227,6 +2214,19 @@
         154,
         427,
         337,
+        165,
+        379
+      ],
+      "Bernardo Saraiva": [
+        496,
+        115,
+        391,
+        8,
+        403,
+        335,
+        40,
+        15,
+        411,
         165,
         379
       ],
@@ -2323,19 +2323,6 @@
         15,
         411
       ],
-      "Bernardo Saraiva": [
-        385,
-        31,
-        391,
-        8,
-        367,
-        335,
-        40,
-        15,
-        124,
-        411,
-        379
-      ],
       "Diogo Amarelo": [
         1,
         330,
@@ -2348,6 +2335,19 @@
         346,
         167,
         411
+      ],
+      "Bernardo Saraiva": [
+        385,
+        31,
+        391,
+        8,
+        367,
+        335,
+        40,
+        15,
+        124,
+        411,
+        379
       ],
       "Diogo Lopes": [
         1,
@@ -2442,19 +2442,6 @@
         165,
         249
       ],
-      "Bernardo Saraiva": [
-        385,
-        115,
-        391,
-        8,
-        87,
-        335,
-        40,
-        15,
-        124,
-        165,
-        411
-      ],
       "Diogo Amarelo": [
         109,
         115,
@@ -2466,6 +2453,19 @@
         68,
         138,
         167,
+        411
+      ],
+      "Bernardo Saraiva": [
+        385,
+        115,
+        391,
+        8,
+        87,
+        335,
+        40,
+        15,
+        124,
+        165,
         411
       ],
       "Diogo Lopes": [
@@ -2561,19 +2561,6 @@
         165,
         249
       ],
-      "Bernardo Saraiva": [
-        109,
-        391,
-        8,
-        115,
-        31,
-        124,
-        40,
-        335,
-        15,
-        165,
-        411
-      ],
       "Diogo Amarelo": [
         109,
         330,
@@ -2585,6 +2572,19 @@
         53,
         138,
         166,
+        411
+      ],
+      "Bernardo Saraiva": [
+        109,
+        391,
+        8,
+        115,
+        31,
+        124,
+        40,
+        335,
+        15,
+        165,
         411
       ],
       "Diogo Lopes": [
@@ -2680,19 +2680,6 @@
         154,
         411
       ],
-      "Bernardo Saraiva": [
-        385,
-        31,
-        87,
-        115,
-        8,
-        124,
-        40,
-        335,
-        68,
-        379,
-        411
-      ],
       "Diogo Amarelo": [
         1,
         115,
@@ -2705,6 +2692,19 @@
         138,
         411,
         166
+      ],
+      "Bernardo Saraiva": [
+        385,
+        31,
+        87,
+        115,
+        8,
+        124,
+        40,
+        335,
+        68,
+        379,
+        411
       ],
       "Diogo Lopes": [
         1,
@@ -2799,19 +2799,6 @@
         166,
         249
       ],
-      "Bernardo Saraiva": [
-        496,
-        112,
-        87,
-        277,
-        449,
-        53,
-        40,
-        68,
-        106,
-        79,
-        166
-      ],
       "Diogo Amarelo": [
         1,
         391,
@@ -2823,6 +2810,19 @@
         68,
         399,
         411,
+        166
+      ],
+      "Bernardo Saraiva": [
+        496,
+        112,
+        87,
+        277,
+        449,
+        53,
+        40,
+        68,
+        106,
+        79,
         166
       ],
       "Diogo Lopes": [
@@ -2918,19 +2918,6 @@
         166,
         249
       ],
-      "Bernardo Saraiva": [
-        109,
-        31,
-        8,
-        112,
-        399,
-        40,
-        68,
-        366,
-        124,
-        379,
-        411
-      ],
       "Diogo Amarelo": [
         1,
         115,
@@ -2943,6 +2930,19 @@
         411,
         166,
         138
+      ],
+      "Bernardo Saraiva": [
+        109,
+        31,
+        8,
+        112,
+        399,
+        40,
+        68,
+        366,
+        124,
+        379,
+        411
       ],
       "Diogo Lopes": [
         1,
@@ -3037,19 +3037,6 @@
         166,
         249
       ],
-      "Bernardo Saraiva": [
-        109,
-        8,
-        112,
-        115,
-        68,
-        366,
-        124,
-        40,
-        399,
-        411,
-        166
-      ],
       "Diogo Amarelo": [
         1,
         115,
@@ -3060,6 +3047,19 @@
         68,
         399,
         53,
+        411,
+        166
+      ],
+      "Bernardo Saraiva": [
+        109,
+        8,
+        112,
+        115,
+        68,
+        366,
+        124,
+        40,
+        399,
         411,
         166
       ],
@@ -3156,19 +3156,6 @@
         166,
         346
       ],
-      "Bernardo Saraiva": [
-        385,
-        330,
-        112,
-        115,
-        362,
-        366,
-        124,
-        68,
-        40,
-        379,
-        166
-      ],
       "Diogo Amarelo": [
         109,
         115,
@@ -3180,6 +3167,19 @@
         53,
         426,
         411,
+        166
+      ],
+      "Bernardo Saraiva": [
+        385,
+        330,
+        112,
+        115,
+        362,
+        366,
+        124,
+        68,
+        40,
+        379,
         166
       ],
       "Diogo Lopes": [
@@ -3275,19 +3275,6 @@
         170,
         411
       ],
-      "Bernardo Saraiva": [
-        109,
-        31,
-        112,
-        362,
-        480,
-        366,
-        124,
-        40,
-        411,
-        379,
-        166
-      ],
       "Diogo Amarelo": [
         1,
         115,
@@ -3299,6 +3286,19 @@
         53,
         368,
         411,
+        166
+      ],
+      "Bernardo Saraiva": [
+        109,
+        31,
+        112,
+        362,
+        480,
+        366,
+        124,
+        40,
+        411,
+        379,
         166
       ],
       "Diogo Lopes": [
@@ -3394,19 +3394,6 @@
         346,
         411
       ],
-      "Bernardo Saraiva": [
-        385,
-        330,
-        362,
-        115,
-        366,
-        124,
-        68,
-        480,
-        379,
-        411,
-        166
-      ],
       "Diogo Amarelo": [
         109,
         115,
@@ -3419,6 +3406,19 @@
         336,
         411,
         346
+      ],
+      "Bernardo Saraiva": [
+        385,
+        330,
+        362,
+        115,
+        366,
+        124,
+        68,
+        480,
+        379,
+        411,
+        166
       ],
       "Diogo Lopes": [
         1,
@@ -3513,19 +3513,6 @@
         346,
         411
       ],
-      "Bernardo Saraiva": [
-        109,
-        112,
-        362,
-        115,
-        366,
-        124,
-        426,
-        480,
-        582,
-        411,
-        106
-      ],
       "Diogo Amarelo": [
         109,
         115,
@@ -3538,6 +3525,19 @@
         411,
         346,
         166
+      ],
+      "Bernardo Saraiva": [
+        109,
+        112,
+        362,
+        115,
+        366,
+        124,
+        426,
+        480,
+        582,
+        411,
+        106
       ],
       "Diogo Lopes": [
         1,
@@ -3632,19 +3632,6 @@
         411,
         346
       ],
-      "Bernardo Saraiva": [
-        109,
-        362,
-        330,
-        115,
-        366,
-        124,
-        557,
-        480,
-        68,
-        411,
-        106
-      ],
       "Diogo Amarelo": [
         385,
         115,
@@ -3657,6 +3644,19 @@
         411,
         346,
         79
+      ],
+      "Bernardo Saraiva": [
+        109,
+        362,
+        330,
+        115,
+        366,
+        124,
+        557,
+        480,
+        68,
+        411,
+        106
       ],
       "Diogo Lopes": [
         1,
@@ -3751,19 +3751,6 @@
         106,
         411
       ],
-      "Bernardo Saraiva": [
-        109,
-        362,
-        31,
-        115,
-        366,
-        124,
-        557,
-        480,
-        379,
-        411,
-        106
-      ],
       "Diogo Amarelo": [
         1,
         115,
@@ -3776,6 +3763,19 @@
         411,
         346,
         165
+      ],
+      "Bernardo Saraiva": [
+        109,
+        362,
+        31,
+        115,
+        366,
+        124,
+        557,
+        480,
+        379,
+        411,
+        106
       ],
       "Diogo Lopes": [
         1,
@@ -3870,19 +3870,6 @@
         411,
         346
       ],
-      "Bernardo Saraiva": [
-        385,
-        31,
-        330,
-        115,
-        366,
-        124,
-        68,
-        40,
-        379,
-        411,
-        106
-      ],
       "Diogo Amarelo": [
         1,
         115,
@@ -3895,6 +3882,19 @@
         411,
         346,
         165
+      ],
+      "Bernardo Saraiva": [
+        385,
+        31,
+        330,
+        115,
+        366,
+        124,
+        68,
+        40,
+        379,
+        411,
+        106
       ],
       "Diogo Lopes": [
         1,
@@ -3982,14 +3982,14 @@
         "p": "412,532,87,8,94,368,426,427,165,411,346,110,124,173,175",
         "m": "111111211110000"
       },
+      "Diogo Amarelo": {
+        "p": "1,142,4,418,366,426,427,557,165,379,346,496,337,332,32",
+        "m": "111112111110000"
+      },
       "Bernardo Saraiva": {
         "p": "1,8,200,356,368,480,427,557,525,165,379,496,55,504,498",
         "m": "111111111120000",
         "s": "55>525"
-      },
-      "Diogo Amarelo": {
-        "p": "1,142,4,418,366,426,427,557,165,379,346,496,337,332,32",
-        "m": "111112111110000"
       },
       "Diogo Lopes": {
         "p": "1,423,534,8,397,427,542,557,411,165,552,496,366,391,508",
@@ -4025,16 +4025,16 @@
         "p": "412,532,87,8,94,368,426,427,165,411,346,110,124,173,175",
         "m": "111111211110000"
       },
+      "Diogo Amarelo": {
+        "p": "1,142,4,418,366,426,427,557,165,379,295,496,337,332,534",
+        "m": "111112111111111",
+        "chip": "bboost"
+      },
       "Bernardo Saraiva": {
         "p": "496,391,8,115,367,154,335,557,401,165,411,385,403,87,31",
         "m": "111111111120000",
         "s": "403>401",
         "chip": "wildcard"
-      },
-      "Diogo Amarelo": {
-        "p": "1,142,4,418,366,426,427,557,165,379,295,496,337,332,534",
-        "m": "111112111111111",
-        "chip": "bboost"
       },
       "Diogo Lopes": {
         "p": "1,423,534,8,397,427,542,557,411,165,552,496,366,391,173",
@@ -4071,13 +4071,13 @@
         "m": "111111111310000",
         "chip": "3xc"
       },
-      "Bernardo Saraiva": {
-        "p": "496,115,391,87,403,335,367,154,165,401,411,385,8,557,31",
-        "m": "111111111120000"
-      },
       "Diogo Amarelo": {
         "p": "496,332,418,534,142,399,426,427,165,379,295,1,31,337,557",
         "m": "111112111110000"
+      },
+      "Bernardo Saraiva": {
+        "p": "496,115,391,87,403,335,367,154,165,401,411,385,8,557,31",
+        "m": "111111111120000"
       },
       "Diogo Lopes": {
         "p": "1,423,8,391,398,427,367,368,366,411,346,497,165,31,534",
@@ -4114,13 +4114,13 @@
         "m": "111121111110000",
         "chip": "wildcard"
       },
-      "Bernardo Saraiva": {
-        "p": "496,115,391,8,403,335,40,15,411,165,379,385,87,31,367",
-        "m": "111111111210000"
-      },
       "Diogo Amarelo": {
         "p": "1,332,31,142,399,426,154,427,337,165,379,496,295,418,534",
         "m": "111111211110000"
+      },
+      "Bernardo Saraiva": {
+        "p": "496,115,391,8,403,335,40,15,411,165,379,385,87,31,367",
+        "m": "111111111210000"
       },
       "Diogo Lopes": {
         "p": "1,31,8,391,453,367,368,366,411,346,165,497,427,423,534",
@@ -4155,14 +4155,14 @@
         "p": "496,449,334,8,31,154,368,480,40,15,411,302,504,321,165",
         "m": "111111111120000"
       },
-      "Bernardo Saraiva": {
-        "p": "385,31,391,8,367,335,40,15,124,411,379,496,115,87,165",
-        "m": "111111111210000"
-      },
       "Diogo Amarelo": {
         "p": "1,330,31,391,399,426,480,68,346,167,411,109,290,115,308",
         "m": "111111211110000",
         "chip": "wildcard"
+      },
+      "Bernardo Saraiva": {
+        "p": "385,31,391,8,367,335,40,15,124,411,379,496,115,87,165",
+        "m": "111111111210000"
       },
       "Diogo Lopes": {
         "p": "1,31,8,391,453,367,427,40,368,411,346,497,165,423,534",
@@ -4198,13 +4198,13 @@
         "p": "496,449,173,8,154,124,40,15,411,165,249,302,480,31,334",
         "m": "111111112110000"
       },
-      "Bernardo Saraiva": {
-        "p": "385,115,391,8,87,335,40,15,124,165,411,496,367,379,31",
-        "m": "111111111120000"
-      },
       "Diogo Amarelo": {
         "p": "109,115,330,391,399,426,480,68,138,167,411,1,290,308,31",
         "m": "111112111110000"
+      },
+      "Bernardo Saraiva": {
+        "p": "385,115,391,8,87,335,40,15,124,165,411,496,367,379,31",
+        "m": "111111111120000"
       },
       "Diogo Lopes": {
         "p": "1,423,31,8,391,453,40,427,94,411,165,497,368,346,534",
@@ -4241,16 +4241,16 @@
         "p": "496,115,31,8,154,124,40,15,411,165,249,302,334,173,480",
         "m": "111111112110000"
       },
-      "Bernardo Saraiva": {
-        "p": "109,391,8,115,31,124,40,335,15,165,411,385,399,87,379",
-        "m": "111111111210000",
-        "s": "399>31"
-      },
       "Diogo Amarelo": {
         "p": "109,330,115,31,68,290,426,53,138,166,411,1,399,391,308",
         "m": "111111111130000",
         "s": "399>290",
         "chip": "3xc"
+      },
+      "Bernardo Saraiva": {
+        "p": "109,391,8,115,31,124,40,335,15,165,411,385,399,87,379",
+        "m": "111111111210000",
+        "s": "399>31"
       },
       "Diogo Lopes": {
         "p": "1,31,8,115,391,453,427,40,411,165,346,497,368,423,94",
@@ -4287,14 +4287,14 @@
         "m": "111111111120000",
         "s": "165>115"
       },
+      "Diogo Amarelo": {
+        "p": "1,115,330,31,399,154,68,290,138,411,166,109,391,53,308",
+        "m": "111112111110000"
+      },
       "Bernardo Saraiva": {
         "p": "385,31,87,115,8,124,40,335,68,379,411,109,165,399,391",
         "m": "111111112110000",
         "s": "165>8"
-      },
-      "Diogo Amarelo": {
-        "p": "1,115,330,31,399,154,68,290,138,411,166,109,391,53,308",
-        "m": "111112111110000"
       },
       "Diogo Lopes": {
         "p": "1,31,8,391,453,40,427,94,68,411,346,497,165,423,115",
@@ -4331,15 +4331,15 @@
         "p": "496,334,31,566,154,40,124,15,411,166,249,302,480,8,115",
         "m": "111111112110000"
       },
+      "Diogo Amarelo": {
+        "p": "1,391,112,31,60,53,154,68,399,411,166,109,290,138,115",
+        "m": "111111111120000"
+      },
       "Bernardo Saraiva": {
         "p": "496,112,87,277,449,53,40,68,106,79,166,572,515,286,60",
         "m": "111111121110000",
         "s": "515>449",
         "chip": "freehit"
-      },
-      "Diogo Amarelo": {
-        "p": "1,391,112,31,60,53,154,68,399,411,166,109,290,138,115",
-        "m": "111111111120000"
       },
       "Diogo Lopes": {
         "p": "1,31,87,391,453,427,40,94,68,411,346,497,8,165,115",
@@ -4372,12 +4372,12 @@
         "p": "496,8,31,566,115,154,40,15,411,166,249,302,124,334,480",
         "m": "111111112110000"
       },
-      "Bernardo Saraiva": {
-        "p": "109,31,8,112,399,40,68,366,124,379,411,385,115,87,165",
-        "m": "111111111210000"
-      },
       "Diogo Amarelo": {
         "p": "1,115,31,112,53,154,68,399,411,166,138,109,391,60,290",
+        "m": "111111111210000"
+      },
+      "Bernardo Saraiva": {
+        "p": "109,31,8,112,399,40,68,366,124,379,411,385,115,87,165",
         "m": "111111111210000"
       },
       "Diogo Lopes": {
@@ -4413,13 +4413,13 @@
         "p": "496,8,566,115,154,40,124,15,411,166,249,302,31,334,480",
         "m": "111111112110000"
       },
-      "Bernardo Saraiva": {
-        "p": "109,8,112,115,68,366,124,40,399,411,166,385,379,31,87",
-        "m": "111111111120000"
-      },
       "Diogo Amarelo": {
         "p": "1,115,31,60,391,154,68,399,53,411,166,109,112,138,290",
         "m": "111111111210000"
+      },
+      "Bernardo Saraiva": {
+        "p": "109,8,112,115,68,366,124,40,399,411,166,385,379,31,87",
+        "m": "111111111120000"
       },
       "Diogo Lopes": {
         "p": "1,31,115,391,8,390,40,68,127,94,411,497,165,427,346",
@@ -4453,14 +4453,14 @@
         "p": "496,334,566,115,112,366,40,124,15,166,346,302,411,8,480",
         "m": "111111111120000"
       },
+      "Diogo Amarelo": {
+        "p": "109,115,60,334,112,336,68,53,426,411,166,1,138,31,290",
+        "m": "111111112110000"
+      },
       "Bernardo Saraiva": {
         "p": "385,330,112,115,362,366,124,68,40,379,166,109,411,399,31",
         "m": "111113111110000",
         "chip": "3xc"
-      },
-      "Diogo Amarelo": {
-        "p": "109,115,60,334,112,336,68,53,426,411,166,1,138,31,290",
-        "m": "111111112110000"
       },
       "Diogo Lopes": {
         "p": "385,115,112,334,40,336,127,53,366,166,379,496,79,60,504",
@@ -4498,14 +4498,14 @@
         "m": "111111111120000",
         "chip": "freehit"
       },
+      "Diogo Amarelo": {
+        "p": "1,115,356,112,60,290,68,53,368,411,166,109,334,138,336",
+        "m": "112111111110000"
+      },
       "Bernardo Saraiva": {
         "p": "109,115,112,362,124,480,40,366,166,379,411,385,31,68,330",
         "m": "111111111210000",
         "s": "31>115"
-      },
-      "Diogo Amarelo": {
-        "p": "1,115,356,112,60,290,68,53,368,411,166,109,334,138,336",
-        "m": "112111111110000"
       },
       "Diogo Lopes": {
         "p": "1,115,8,391,94,127,40,427,68,411,166,497,390,31,346",
@@ -4542,13 +4542,13 @@
         "p": "496,334,566,115,8,366,124,453,166,346,411,302,480,40,112",
         "m": "111111111210000"
       },
-      "Bernardo Saraiva": {
-        "p": "385,330,362,115,366,124,68,480,379,411,166,109,40,112,31",
-        "m": "111111211110000"
-      },
       "Diogo Amarelo": {
         "p": "109,115,334,60,356,68,53,368,336,411,346,1,166,290,112",
         "m": "111111111120000"
+      },
+      "Bernardo Saraiva": {
+        "p": "385,330,362,115,366,124,68,480,379,411,166,109,40,112,31",
+        "m": "111111211110000"
       },
       "Diogo Lopes": {
         "p": "1,504,391,8,115,68,127,427,411,166,346,497,31,40,94",
@@ -4581,15 +4581,15 @@
         "m": "111111112110000",
         "s": "112>334"
       },
-      "Bernardo Saraiva": {
-        "p": "109,330,362,115,124,480,426,366,68,106,411,385,582,112,31",
-        "m": "111111211110000",
-        "s": "112>330,582>68"
-      },
       "Diogo Amarelo": {
         "p": "109,334,115,504,368,480,290,53,346,166,411,1,68,112,60",
         "m": "112111111110000",
         "s": "112>334"
+      },
+      "Bernardo Saraiva": {
+        "p": "109,330,362,115,124,480,426,366,68,106,411,385,582,112,31",
+        "m": "111111211110000",
+        "s": "112>330,582>68"
       },
       "Diogo Lopes": {
         "p": "1,504,115,391,40,127,427,94,346,411,166,497,31,87,68",
@@ -4626,14 +4626,14 @@
         "p": "385,334,115,566,124,40,480,366,166,411,346,496,453,8,112",
         "m": "111111111210000"
       },
-      "Bernardo Saraiva": {
-        "p": "109,362,330,115,366,124,557,480,68,411,106,385,112,31,582",
-        "m": "111111111210000"
-      },
       "Diogo Amarelo": {
         "p": "385,115,334,60,504,155,15,124,411,346,79,529,68,480,539",
         "m": "111111111210000",
         "chip": "freehit"
+      },
+      "Bernardo Saraiva": {
+        "p": "109,362,330,115,366,124,557,480,68,411,106,385,112,31,582",
+        "m": "111111111210000"
       },
       "Diogo Lopes": {
         "p": "1,504,87,115,391,60,127,40,68,411,346,497,94,166,427",
@@ -4668,14 +4668,14 @@
         "m": "111111111121111",
         "chip": "bboost"
       },
+      "Diogo Amarelo": {
+        "p": "1,115,504,112,53,95,480,68,411,346,165,109,290,334,60",
+        "m": "111111111120000"
+      },
       "Bernardo Saraiva": {
         "p": "109,330,362,115,124,480,557,366,106,379,411,385,68,31,112",
         "m": "111111111210000",
         "s": "31>330"
-      },
-      "Diogo Amarelo": {
-        "p": "1,115,504,112,53,95,480,68,411,346,165,109,290,334,60",
-        "m": "111111111120000"
       },
       "Diogo Lopes": {
         "p": "1,504,87,115,391,127,40,94,427,411,106,497,346,68,60",
@@ -4711,13 +4711,13 @@
         "p": "385,566,115,334,40,480,366,453,106,411,346,496,124,112,362",
         "m": "111111111210000"
       },
-      "Bernardo Saraiva": {
-        "p": "385,31,330,115,366,124,68,40,379,411,106,109,557,112,362",
-        "m": "111111111210000"
-      },
       "Diogo Amarelo": {
         "p": "1,115,504,334,53,95,453,68,411,346,165,109,112,290,60",
         "m": "111111211110000"
+      },
+      "Bernardo Saraiva": {
+        "p": "385,31,330,115,366,124,68,40,379,411,106,109,557,112,362",
+        "m": "111111111210000"
       },
       "Diogo Lopes": {
         "p": "1,87,115,391,127,40,68,427,411,106,165,497,504,60,286",
@@ -4764,7 +4764,7 @@
     "GW15": "1:2,4:2,8:5,31:0,40:10,53:11,57:1,60:8,68:2,79:2,87:0,94:0,106:2,107:0,109:2,112:0,115:2,124:10,127:11,138:8,166:20,173:1,175:-2,177:0,233:1,273:0,286:1,290:3,295:4,302:0,330:6,334:8,346:2,356:0,362:8,366:3,368:3,379:2,385:11,389:0,391:3,411:6,412:1,426:3,427:6,449:9,453:3,465:1,469:1,480:2,496:0,497:0,504:4,515:2,566:2,582:0",
     "GW16": "1:2,4:3,8:0,15:2,31:1,40:2,57:2,60:5,68:3,79:2,87:2,94:1,106:5,107:0,109:8,112:3,113:6,115:14,124:8,127:16,138:2,155:6,165:1,166:2,173:4,175:2,177:0,233:1,273:0,286:2,290:2,330:7,334:6,346:11,356:0,362:3,366:6,368:2,379:2,385:6,389:1,391:5,411:13,412:2,426:15,427:2,449:7,453:18,469:1,480:2,496:2,497:0,504:6,515:9,529:1,539:1,557:6,566:10,582:0",
     "GW17": "1:2,4:2,8:0,31:0,40:5,53:8,57:3,60:4,63:0,68:2,79:1,87:7,94:1,95:1,106:2,107:0,109:7,112:9,113:6,115:10,124:3,127:2,138:11,155:2,165:17,166:9,173:1,175:3,177:0,226:2,233:1,273:0,286:2,290:1,330:3,334:1,346:2,362:2,366:1,368:10,379:2,385:2,391:5,411:12,412:7,426:6,427:3,449:1,453:2,469:0,480:2,496:10,497:0,504:8,515:10,534:5,557:3,566:2,634:2",
-    "GW18": "1:1,4:1,31:0,40:0,53:0,57:1,60:0,68:0,79:1,87:1,94:1,95:0,106:4,107:0,109:2,112:2,113:3,115:2,124:5,127:3,138:8,155:0,165:0,166:0,173:1,175:1,177:0,233:6,273:0,286:1,290:2,330:6,334:6,346:6,362:0,366:0,368:0,379:0,385:6,391:0,411:2,412:1,426:1,427:4,449:1,453:6,469:1,480:1,496:3,497:0,504:4,515:0,557:1,566:1,572:0"
+    "GW18": "1:1,4:1,31:0,40:0,53:0,57:1,60:0,68:0,79:1,87:1,94:1,95:0,106:5,107:0,109:2,112:2,113:3,115:2,124:5,127:3,138:8,155:0,165:0,166:0,173:1,175:4,177:0,233:6,273:0,286:1,290:2,330:6,334:6,346:6,362:0,366:0,368:0,379:0,385:6,391:0,411:2,412:1,426:-1,427:5,449:1,453:14,469:0,480:1,496:3,497:0,504:4,515:0,557:1,566:1,572:0"
   },
   "fix": {
     "GW1": "ARS:COV-H,COV:ARS-A,HUL:MUN-H,MUN:HUL-A,EVE:CRY-H,CRY:EVE-A,IPS:SUN-H,SUN:IPS-A,NFO:LEE-H,LEE:NFO-A,BRE:TOT-H,TOT:BRE-A,BHA:AVL-H,AVL:BHA-A,MCI:BOU-H,BOU:MCI-A,NEW:LIV-H,LIV:NEW-A,FUL:CHE-H,CHE:FUL-A",
@@ -5396,7 +5396,7 @@
     "8": "15,65,4.3,1,3",
     "12": "7,37,5.3,3,0",
     "13": "17,70,4.1,0,6",
-    "15": "18,84,4.7,5,2",
+    "15": "18,86,4.8,5,2",
     "25": "13,17,1.3,0,1",
     "28": "13,36,2.8,0,0",
     "31": "13,63,4.8,1,0",
@@ -5419,7 +5419,7 @@
     "88": "18,66,3.7,1,1",
     "94": "18,59,3.3,4,2",
     "95": "17,69,4.1,3,5",
-    "106": "15,52,3.5,3,5",
+    "106": "15,53,3.5,3,5",
     "107": "0,0,0.0,0,0",
     "109": "18,99,5.5,0,0",
     "110": "18,44,2.4,0,1",
@@ -5439,15 +5439,15 @@
     "156": "17,75,4.4,3,6",
     "165": "8,65,8.1,8,3",
     "166": "16,92,5.8,10,2",
-    "167": "16,57,3.6,5,2",
+    "167": "16,56,3.5,5,2",
     "170": "6,28,4.7,4,0",
     "173": "16,52,3.2,0,0",
-    "175": "17,35,2.1,0,1",
+    "175": "17,38,2.2,0,2",
     "177": "1,1,1.0,0,0",
     "194": "18,52,2.9,2,4",
     "200": "9,27,3.0,0,1",
     "212": "5,5,1.0,0,0",
-    "214": "18,60,3.3,1,4",
+    "214": "18,59,3.3,1,4",
     "226": "18,56,3.1,0,0",
     "229": "15,66,4.4,1,1",
     "233": "17,57,3.4,0,1",
@@ -5499,14 +5499,14 @@
     "418": "17,31,1.8,0,2",
     "419": "11,10,0.9,0,0",
     "423": "12,29,2.4,1,1",
-    "426": "17,93,5.5,7,5",
-    "427": "18,69,3.8,5,3",
+    "426": "17,91,5.4,7,5",
+    "427": "18,70,3.9,5,3",
     "449": "18,80,4.4,1,2",
-    "453": "18,106,5.9,9,4",
+    "453": "18,114,6.3,10,4",
     "464": "15,25,1.7,1,1",
     "465": "12,30,2.5,1,2",
-    "469": "18,47,2.6,1,1",
-    "472": "17,55,3.2,0,1",
+    "469": "18,46,2.6,1,1",
+    "472": "17,54,3.2,0,1",
     "480": "17,72,4.2,3,4",
     "496": "18,74,4.1,0,0",
     "497": "0,0,0.0,0,0",
@@ -5520,7 +5520,7 @@
     "525": "16,43,2.7,0,1",
     "526": "17,40,2.4,2,1",
     "527": "1,2,2.0,0,0",
-    "529": "18,65,3.6,0,0",
+    "529": "18,72,4.0,0,0",
     "532": "6,15,2.5,0,0",
     "534": "17,68,4.0,1,4",
     "539": "13,60,4.6,1,2",
@@ -5578,17 +5578,6 @@
         "GW17"
       ]
     },
-    "Bernardo Saraiva": {
-      "Wildcard": [
-        "GW2"
-      ],
-      "Free Hit": [
-        "GW9"
-      ],
-      "Triple Captain": [
-        "GW12"
-      ]
-    },
     "Diogo Amarelo": {
       "Bench Boost": [
         "GW2"
@@ -5601,6 +5590,17 @@
       ],
       "Free Hit": [
         "GW16"
+      ]
+    },
+    "Bernardo Saraiva": {
+      "Wildcard": [
+        "GW2"
+      ],
+      "Free Hit": [
+        "GW9"
+      ],
+      "Triple Captain": [
+        "GW12"
       ]
     },
     "Diogo Lopes": {
@@ -5694,5 +5694,5 @@
     "gw": 19,
     "time": "2027-01-01T18:30:00Z"
   },
-  "updated_at": "2026-12-30T19:47:22+00:00"
+  "updated_at": "2026-12-30T20:02:27+00:00"
 }
