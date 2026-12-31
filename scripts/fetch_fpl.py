@@ -131,6 +131,27 @@ def live_total(picks, subs, live_pts):
     return pts, bench
 
 
+# How a player's points were made: FPL's "explain" identifiers -> short codes (the page has the labels).
+HOW_CODES = {
+    "minutes": "m", "goals_scored": "g", "assists": "a", "clean_sheets": "c", "goals_conceded": "x",
+    "saves": "s", "penalties_saved": "ps", "penalties_missed": "pm", "defensive_contribution": "d",
+    "own_goals": "o", "yellow_cards": "y", "red_cards": "r", "bonus": "b",
+}
+
+
+def points_detail(element):
+    """How a player made his points in a gameweek, compact: "m90/2 g1/4 b3/3" (code, amount, points).
+    Two matches in the gameweek are added up. Empty when he didn't play. An identifier FPL adds later
+    is kept as "?", so the lines still add up to his points."""
+    total = {}
+    for match in element.get("explain", []):
+        for st in match["stats"]:
+            row = total.setdefault(HOW_CODES.get(st["identifier"], "?"), [0, 0])
+            row[0] += st["value"]
+            row[1] += st["points"]
+    return " ".join(f"{code}{v}/{p}" for code, (v, p) in total.items() if v or p)
+
+
 def fixture_progress(gw):
     """How far a gameweek is: {"gw", "total", "played", "live"} (played = finished, even if only provisionally)."""
     fixtures = get(f"fixtures/?event={gw}")
@@ -179,21 +200,24 @@ def main():
     # Finished GWs never change, so reuse the captain and XI data we already have. The exception:
     # what was stored while a GW was still provisional is recomputed once, when the GW becomes final.
     old_captains, old_xi, old_provisional = {}, {}, set()
-    old_squads, old_pts, old_fix, old_last = {}, {}, {}, 0
+    old_squads, old_pts, old_how, old_fix, old_last = {}, {}, {}, {}, 0
     if OUT_FILE.exists():
         old = json.loads(OUT_FILE.read_text(encoding="utf-8"))
         old_captains, old_xi = old.get("captains", {}), old.get("xi", {})
         # Squads are reused only for gameweeks that were already final in the old file; one that has
         # just become final (or was under way) is fetched again, because the substitutions are known now.
         old_squads, old_pts, old_last = old.get("squads", {}), old.get("pts", {}), old.get("last_gw", 0)
-        old_fix = old.get("fix", {})
+        old_fix, old_how = old.get("fix", {}), old.get("how", {})
         old_provisional = {f"GW{p['gw']}" for p in old.get("provisional", [])}
     live_cache = {}
 
-    def live_points(gw):
+    def live_elements(gw):
         if gw not in live_cache:
-            live_cache[gw] = {e["id"]: e["stats"]["total_points"] for e in get(f"event/{gw}/live/")["elements"]}
+            live_cache[gw] = {e["id"]: e for e in get(f"event/{gw}/live/")["elements"]}
         return live_cache[gw]
+
+    def live_points(gw):
+        return {i: e["stats"]["total_points"] for i, e in live_elements(gw).items()}
 
     # How far each gameweek under way is. Its scores are only written once a match has started
     # (before that everybody has 0 and the page would show an empty gameweek).
@@ -304,17 +328,20 @@ def main():
             provisional.append(progress[gw])
 
     # Points of every player in a squad, per gameweek ("id:points,..."), for final gameweeks and those
-    # with a match played. Final ones are reused as they were; the others come from FPL's live points.
-    pts = {}
+    # with a match played, and how he made them ("id:m90/2 g1/4,...", only players who did something).
+    # Final ones are reused as they were; the others come from FPL's live points.
+    pts, how = {}, {}
     for key in squads:
         gw = int(key[2:])
-        if gw in done and gw <= old_last and key in old_pts and all(
+        if gw in done and gw <= old_last and key in old_pts and key in old_how and all(
                 key in old_squads and name in old_squads[key] for name in squads[key]):
-            pts[key] = old_pts[key]
+            pts[key], how[key] = old_pts[key], old_how[key]
         elif gw in done or gw in scored:
             lp = live_points(gw)
             ids = sorted({int(i) for rec in squads[key].values() for i in rec["p"].split(",")})
             pts[key] = ",".join(f"{i}:{lp.get(i, 0)}" for i in ids)
+            detail = {i: points_detail(live_elements(gw)[i]) for i in ids if i in live_elements(gw)}
+            how[key] = ",".join(f"{i}:{t}" for i, t in detail.items() if t)
 
     # Fixtures per gameweek ("CLUB:OPPONENT-H|A,..."; a club with two matches appears twice, none = blank),
     # for the gameweeks that have a squad. Final gameweeks are reused.
@@ -347,6 +374,7 @@ def main():
         "xi": order(xi),
         "squads": order(squads),
         "pts": order(pts),
+        "how": order(how),
         "fix": order(fix),
         "xi_names": {str(i): player_names.get(i, str(i)) for i in sorted(
             {i for gw in xi.values() for ids in gw.values() for i in ids} | squad_ids)},
