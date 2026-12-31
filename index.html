@@ -203,6 +203,8 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 }
 .md-bar{display:flex;align-items:center;justify-content:space-between;gap:8px}
 .stepper{display:flex;align-items:center;gap:4px;background:rgba(0,0,0,.22);border-radius:999px;padding:4px}
+/* no double-tap zoom when the arrows are tapped fast (pinch zoom still works) */
+.stepper,.stepper *{touch-action:manipulation}
 .stepper button{width:32px;height:32px;border-radius:999px;display:grid;place-items:center}
 .stepper button:hover:not(:disabled){background:rgba(255,255,255,.12)}
 .stepper button:disabled{opacity:.3;cursor:default}
@@ -618,7 +620,12 @@ button.pl[aria-expanded="true"] .dot{box-shadow:inset 0 0 0 2px #fff,0 0 0 3px v
 .pp-tab td{padding:1px 0 2px;font-size:15px;font-weight:700;color:var(--text)}
 .stepper.on-panel{background:color-mix(in srgb,var(--text) 7%,var(--surface))}
 .stepper.on-panel button:hover:not(:disabled){background:color-mix(in srgb,var(--text) 10%,transparent)}
-.stepper.on-panel output{min-width:64px;color:var(--text)}
+/* gameweek dropdown between the arrows; 16px because iOS zooms the page when a smaller field gets focus */
+.step-sel{position:relative;display:flex;align-items:center;border-radius:999px;color:var(--text)}
+.step-sel select{appearance:none;-webkit-appearance:none;border:0;margin:0;height:32px;min-width:80px;padding:0 24px 0 12px;border-radius:999px;background:transparent;color:inherit;font:600 16px var(--body);text-align:center;text-align-last:center;cursor:pointer}
+.step-sel select:hover{background:color-mix(in srgb,var(--text) 6%,transparent)}
+.step-sel option{background:var(--surface);color:var(--text)}
+.step-sel svg{position:absolute;right:8px;width:12px;height:12px;opacity:.6;pointer-events:none}
 .team-bar{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:2px 0 12px}
 .team-sum{font-size:13px;color:var(--text-2);margin:0 0 12px}
 .team-sum b{color:var(--text)}
@@ -797,7 +804,7 @@ button.pl[aria-expanded="true"] .dot{box-shadow:inset 0 0 0 2px #fff,0 0 0 3px v
         <div class="team-bar">
           <div class="stepper on-panel" role="group" aria-label="Escolher jornada da equipa">
             <button id="tm-prev" aria-label="Jornada anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg></button>
-            <output id="tm-gw" aria-live="polite"></output>
+            <span class="step-sel"><select id="tm-gw" aria-label="Jornada"></select><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span>
             <button id="tm-next" aria-label="Jornada seguinte"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></button>
           </div>
           <span id="tm-chip"></span>
@@ -1696,7 +1703,9 @@ function renderTeam(id){
   panel.hidden = false;
   if (!TEAM_GWS.includes(TEAM_GW)) TEAM_GW = TEAM_GWS[TEAM_GWS.length - 1];
   const g = TEAM_GW, k = TEAM_GWS.indexOf(g), t = teamFor(id, g), open = g > LASTFINAL;
-  $('#tm-gw').textContent = `J${g}${open ? '*' : ''}`;
+  const sel = $('#tm-gw');
+  sel.innerHTML = [...TEAM_GWS].reverse().map(w => `<option value="${w}"${w === g ? ' selected' : ''}>J${w}${w > LASTFINAL ? '*' : ''}</option>`).join('');
+  sel.onchange = () => { TEAM_GW = +sel.value; renderTeam(id); };
   $('#tm-prev').disabled = k === 0; $('#tm-next').disabled = k === TEAM_GWS.length - 1;
   $('#tm-prev').onclick = () => { TEAM_GW = TEAM_GWS[k - 1]; renderTeam(id); };
   $('#tm-next').onclick = () => { TEAM_GW = TEAM_GWS[k + 1]; renderTeam(id); };
