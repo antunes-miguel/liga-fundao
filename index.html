@@ -621,10 +621,9 @@ button.pl[aria-expanded="true"] .dot{box-shadow:inset 0 0 0 2px #fff,0 0 0 3px v
 .stepper.on-panel{background:color-mix(in srgb,var(--text) 7%,var(--surface))}
 .stepper.on-panel button:hover:not(:disabled){background:color-mix(in srgb,var(--text) 10%,transparent)}
 /* gameweek dropdown between the arrows; 16px because iOS zooms the page when a smaller field gets focus */
-.step-sel{position:relative;display:flex;align-items:center;border-radius:999px;color:inherit}
-.stepper.on-panel .step-sel{color:var(--text)}
+.step-sel{position:relative;display:flex;align-items:center;border-radius:999px;color:var(--text)}
 .step-sel select{appearance:none;-webkit-appearance:none;border:0;margin:0;height:32px;min-width:80px;padding:0 24px 0 12px;border-radius:999px;background:transparent;color:inherit;font:600 16px var(--body);text-align:center;text-align-last:center;cursor:pointer}
-.step-sel select:hover{background:color-mix(in srgb,currentColor 8%,transparent)}
+.step-sel select:hover{background:color-mix(in srgb,var(--text) 6%,transparent)}
 .step-sel option{background:var(--surface);color:var(--text)}
 .step-sel svg{position:absolute;right:8px;width:12px;height:12px;opacity:.6;pointer-events:none}
 .team-bar{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:2px 0 12px}
@@ -715,9 +714,8 @@ button.pl[aria-expanded="true"] .dot{box-shadow:inset 0 0 0 2px #fff,0 0 0 3px v
     <div class="jornada">
       <article class="matchday" aria-live="polite">
         <div class="md-bar">
-          <div class="stepper" role="group" aria-label="Escolher jornada" aria-live="off">
+          <div class="stepper" role="group" aria-label="Escolher jornada">
             <button id="prev" aria-label="Jornada anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg></button>
-            <span class="step-sel"><select id="md-gw" aria-label="Jornada"></select><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span>
             <button id="next" aria-label="Jornada seguinte"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></button>
           </div>
           <button class="icon-btn" id="share" aria-label="Partilhar as contas da jornada como imagem">
@@ -1136,16 +1134,11 @@ const paidSoFar = (id, upTo = NGW) => +(owedThrough(id, upTo) - owes(id, upTo)).
 /* ═════════ Jornada ═════════ */
 const names = l => l.length > 1 ? l.slice(0, -1).join(', ') + ' e\u00A0' + l[l.length - 1] : l[0];
 let gw = 1;
-/* the gameweek dropdown between the arrows: latest first, "*" while a gameweek isn't final */
-function fillGwSelect(sel, weeks, current, open){
-  sel.innerHTML = [...weeks].reverse().map(w => `<option value="${w}"${w === current ? ' selected' : ''}>J${w}${open(w) ? '*' : ''}</option>`).join('');
-}
 function renderJornada(){
   const rows = week(gw), top = rows[0], worst = rows[rows.length-1];
   const winners = rows.filter(r => r.net === top.net);   /* a tie at the top: all of them win */
   const pot = rows.reduce((s,r) => s + r.debt, 0);
   $('#md-num').textContent = gw; $('#md-state').hidden = !PROV.has(gw);
-  fillGwSelect($('#md-gw'), Array.from({length: NGW}, (_, i) => i + 1), gw, w => PROV.has(w));
   $('#prev').disabled = gw === 1; $('#next').disabled = gw === NGW;
   $('#md-name').textContent = winners.length > 1 ? names(winners.map(r => P[r.id].short)) : P[top.id].name;
   $('#md-faces').innerHTML = winners.map(r => `<img class="md-face" src="${AVATARS[r.id]}" alt="">`).join('') + `<span class="stk stk-win">${sticker('win')}</span>`;
@@ -1177,7 +1170,6 @@ function renderJornada(){
     </li>`;
   }).join('');
 }
-$('#md-gw').onchange = e => { gw = +e.target.value; renderJornada(); renderLiga(); };
 $('#prev').onclick = () => { if (gw > 1) { gw--; renderJornada(); renderLiga(); } };
 $('#next').onclick = () => { if (gw < NGW) { gw++; renderJornada(); renderLiga(); } };
 /* ═════════ Partilhar como imagem (1080 × 1350, formato do WhatsApp/Instagram) ═════════ */
@@ -1712,7 +1704,7 @@ function renderTeam(id){
   if (!TEAM_GWS.includes(TEAM_GW)) TEAM_GW = TEAM_GWS[TEAM_GWS.length - 1];
   const g = TEAM_GW, k = TEAM_GWS.indexOf(g), t = teamFor(id, g), open = g > LASTFINAL;
   const sel = $('#tm-gw');
-  fillGwSelect(sel, TEAM_GWS, g, w => w > LASTFINAL);
+  sel.innerHTML = [...TEAM_GWS].reverse().map(w => `<option value="${w}"${w === g ? ' selected' : ''}>J${w}${w > LASTFINAL ? '*' : ''}</option>`).join('');
   sel.onchange = () => { TEAM_GW = +sel.value; renderTeam(id); };
   $('#tm-prev').disabled = k === 0; $('#tm-next').disabled = k === TEAM_GWS.length - 1;
   $('#tm-prev').onclick = () => { TEAM_GW = TEAM_GWS[k - 1]; renderTeam(id); };
