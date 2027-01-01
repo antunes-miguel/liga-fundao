@@ -3974,6 +3974,125 @@
         166,
         379
       ]
+    },
+    "GW19": {
+      "Miguel Antunes": [
+        385,
+        362,
+        115,
+        334,
+        124,
+        480,
+        366,
+        453,
+        106,
+        411,
+        346
+      ],
+      "Bernardo Saraiva": [
+        385,
+        362,
+        330,
+        115,
+        366,
+        124,
+        557,
+        40,
+        379,
+        411,
+        106
+      ],
+      "Diogo Lopes": [
+        1,
+        87,
+        115,
+        391,
+        362,
+        127,
+        40,
+        68,
+        411,
+        106,
+        165
+      ],
+      "Diogo Amarelo": [
+        1,
+        115,
+        504,
+        334,
+        53,
+        95,
+        453,
+        366,
+        411,
+        346,
+        165
+      ],
+      "António Moreira": [
+        1,
+        4,
+        115,
+        330,
+        453,
+        124,
+        366,
+        426,
+        166,
+        379,
+        165
+      ],
+      "João Leitão": [
+        109,
+        362,
+        566,
+        31,
+        366,
+        127,
+        515,
+        426,
+        124,
+        379,
+        411
+      ],
+      "Rui Bimba": [
+        1,
+        31,
+        87,
+        115,
+        124,
+        40,
+        68,
+        368,
+        26,
+        138,
+        411
+      ],
+      "João Pires": [
+        57,
+        391,
+        330,
+        87,
+        94,
+        155,
+        368,
+        40,
+        379,
+        411,
+        106
+      ],
+      "Tiago Monteiro": [
+        385,
+        504,
+        334,
+        330,
+        40,
+        368,
+        124,
+        453,
+        411,
+        166,
+        379
+      ]
     }
   },
   "squads": {
@@ -4746,6 +4865,46 @@
         "p": "496,504,112,113,40,368,124,453,411,166,379,385,330,286,175",
         "m": "111111112110000"
       }
+    },
+    "GW19": {
+      "Miguel Antunes": {
+        "p": "385,362,115,334,124,480,366,453,106,411,346,496,40,566,112",
+        "m": "111111211110000"
+      },
+      "Bernardo Saraiva": {
+        "p": "385,362,330,115,366,124,557,40,379,411,106,109,68,112,31",
+        "m": "111111111211111",
+        "chip": "bboost"
+      },
+      "Diogo Lopes": {
+        "p": "1,87,115,391,362,127,40,68,411,106,165,497,504,286,427",
+        "m": "111111111210000"
+      },
+      "Diogo Amarelo": {
+        "p": "1,115,504,334,53,95,453,366,411,346,165,109,112,290,60",
+        "m": "111111121110000"
+      },
+      "António Moreira": {
+        "p": "1,4,115,330,453,124,366,426,166,379,165,496,94,449,177",
+        "m": "111112111110000"
+      },
+      "João Leitão": {
+        "p": "109,362,566,31,366,127,515,426,124,379,411,273,112,173,107",
+        "m": "111131111110000",
+        "chip": "3xc"
+      },
+      "Rui Bimba": {
+        "p": "1,31,87,115,124,40,68,368,26,138,411,572,566,290,449",
+        "m": "111111111120000"
+      },
+      "João Pires": {
+        "p": "57,391,330,87,94,155,368,40,379,411,106,412,469,233,286",
+        "m": "111111112110000"
+      },
+      "Tiago Monteiro": {
+        "p": "385,504,334,330,40,368,124,453,411,166,379,496,113,286,175",
+        "m": "111111112110000"
+      }
     }
   },
   "pts": {
@@ -4806,7 +4965,8 @@
     "GW15": "FUL:BRE-H,BRE:FUL-A,IPS:NEW-H,NEW:IPS-A,LIV:LEE-H,LEE:LIV-A,MCI:CHE-H,CHE:MCI-A,ARS:BOU-H,BOU:ARS-A,BHA:EVE-H,EVE:BHA-A,SUN:NFO-H,NFO:SUN-A,COV:AVL-H,AVL:COV-A,CRY:MUN-H,MUN:CRY-A,HUL:TOT-H,TOT:HUL-A",
     "GW16": "BRE:NEW-H,NEW:BRE-A,BOU:COV-H,COV:BOU-A,LEE:FUL-H,FUL:LEE-A,MCI:HUL-H,HUL:MCI-A,LIV:TOT-H,TOT:LIV-A,BHA:IPS-H,IPS:BHA-A,NFO:EVE-H,EVE:NFO-A,SUN:CRY-H,CRY:SUN-A,ARS:MUN-H,MUN:ARS-A,CHE:AVL-H,AVL:CHE-A",
     "GW17": "AVL:LEE-H,LEE:AVL-A,EVE:SUN-H,SUN:EVE-A,FUL:BHA-H,BHA:FUL-A,IPS:BRE-H,BRE:IPS-A,TOT:BOU-H,BOU:TOT-A,HUL:LIV-H,LIV:HUL-A,NEW:MCI-H,MCI:NEW-A,COV:CHE-H,CHE:COV-A,MUN:NFO-H,NFO:MUN-A,CRY:ARS-H,ARS:CRY-A",
-    "GW18": "HUL:LEE-H,LEE:HUL-A,TOT:BHA-H,BHA:TOT-A,EVE:MCI-H,MCI:EVE-A,COV:BRE-H,BRE:COV-A,CRY:BOU-H,BOU:CRY-A,FUL:ARS-H,ARS:FUL-A,MUN:SUN-H,SUN:MUN-A,NEW:NFO-H,NFO:NEW-A,AVL:LIV-H,LIV:AVL-A,IPS:CHE-H,CHE:IPS-A"
+    "GW18": "HUL:LEE-H,LEE:HUL-A,TOT:BHA-H,BHA:TOT-A,EVE:MCI-H,MCI:EVE-A,COV:BRE-H,BRE:COV-A,CRY:BOU-H,BOU:CRY-A,FUL:ARS-H,ARS:FUL-A,MUN:SUN-H,SUN:MUN-A,NEW:NFO-H,NFO:NEW-A,AVL:LIV-H,LIV:AVL-A,IPS:CHE-H,CHE:IPS-A",
+    "GW19": "LEE:EVE-H,EVE:LEE-A,BHA:MUN-H,MUN:BHA-A,ARS:IPS-H,IPS:ARS-A,BRE:CRY-H,CRY:BRE-A,LIV:COV-H,COV:LIV-A,NFO:FUL-H,FUL:NFO-A,SUN:HUL-H,HUL:SUN-A,BOU:AVL-H,AVL:BOU-A,CHE:NEW-H,NEW:CHE-A,MCI:TOT-H,TOT:MCI-A"
   },
   "xi_names": {
     "1": "Raya",
@@ -4816,6 +4976,7 @@
     "13": "Rice",
     "15": "Ødegaard",
     "25": "Gyökeres",
+    "26": "Havertz",
     "28": "Martinez",
     "31": "Konsa",
     "32": "Cash",
@@ -4967,6 +5128,7 @@
     "13": 3,
     "15": 3,
     "25": 4,
+    "26": 4,
     "28": 1,
     "31": 2,
     "32": 2,
@@ -5118,6 +5280,7 @@
     "13": "ARS",
     "15": "ARS",
     "25": "ARS",
+    "26": "ARS",
     "28": "CHE",
     "31": "ARS",
     "32": "AVL",
@@ -5269,6 +5432,7 @@
     "13": 204480,
     "15": 184029,
     "25": 224117,
+    "26": 219847,
     "28": 98980,
     "31": 199798,
     "32": 199796,
@@ -5420,6 +5584,7 @@
     "13": "17,71,4.2,0,6",
     "15": "18,87,4.8,5,2",
     "25": "14,18,1.3,0,1",
+    "26": "18,79,4.4,7,2",
     "28": "14,42,3.0,0,0",
     "31": "14,64,4.6,1,0",
     "32": "15,35,2.3,0,1",
@@ -5706,8 +5871,8 @@
   },
   "provisional": [],
   "next_deadline": {
-    "gw": 19,
-    "time": "2027-01-01T18:30:00Z"
+    "gw": 20,
+    "time": "2027-01-05T18:00:00Z"
   },
-  "updated_at": "2026-12-31T13:02:22+00:00"
+  "updated_at": "2027-01-01T19:17:25+00:00"
 }
