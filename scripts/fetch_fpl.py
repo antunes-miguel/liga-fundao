@@ -152,12 +152,14 @@ def points_detail(element):
     return " ".join(f"{code}{v}/{p}" for code, (v, p) in total.items() if v or p)
 
 
-def fixture_progress(gw):
-    """How far a gameweek is: {"gw", "total", "played", "live"} (played = finished, even if only provisionally)."""
+def fixture_progress(gw, club_short):
+    """How far a gameweek is: {"gw", "total", "played", "live", "todo"} (played = finished, even if only
+    provisionally; todo = the clubs with a match that hasn't started, "ARS,LIV")."""
     fixtures = get(f"fixtures/?event={gw}")
     played = sum(1 for f in fixtures if f.get("finished") or f.get("finished_provisional"))
     live = sum(1 for f in fixtures if f.get("started") and not (f.get("finished") or f.get("finished_provisional")))
-    return {"gw": gw, "total": len(fixtures), "played": played, "live": live}
+    todo = sorted({club_short[t] for f in fixtures if not f.get("started") for t in (f["team_h"], f["team_a"]) if t in club_short})
+    return {"gw": gw, "total": len(fixtures), "played": played, "live": live, "todo": ",".join(todo)}
 
 
 def league_entries():
@@ -224,7 +226,7 @@ def main():
     progress = {}
     for gw in sorted(under_way):
         try:
-            progress[gw] = fixture_progress(gw)
+            progress[gw] = fixture_progress(gw, club_short)
         except RuntimeError as exc:
             print(f"No fixture progress for GW{gw}: {exc}")
     scored = {gw for gw, pr in progress.items() if pr["played"] + pr["live"] >= 1}
