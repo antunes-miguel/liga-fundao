@@ -485,6 +485,22 @@ table{border-collapse:separate;border-spacing:0}
 .tok.used{background:var(--wine);color:#fff}
 .tok.free{border:1.5px dashed var(--line);color:transparent}
 :root .tok.free{border-color:color-mix(in srgb,var(--text) 22%,transparent)}
+.tok.lost{background:color-mix(in srgb,var(--text) 8%,transparent);color:var(--text-3)}
+.chip-h{margin:24px 0 2px;font:700 15px var(--body)}
+.chip-h:first-child{margin-top:0}
+.chip-n{margin:0 0 8px;font-size:13px;color:var(--text-2)}
+.gain{width:100%;border-collapse:collapse}
+.gain th{padding:0 2px 6px;font-size:12px;font-weight:600;color:var(--text-3);text-align:right}
+.gain td{padding:8px 2px;border-top:1px solid var(--line);font-size:14px;color:var(--text-2);text-align:right;white-space:nowrap}
+.gain th:first-child,.gain td:first-child{text-align:left}
+.gain td:first-child{font-weight:600;color:var(--text)}
+.gain .t,.plays .t{font:700 17px var(--display);color:var(--text)}
+.gain .t.pos{color:var(--win)}
+.gain .t.neg{color:var(--loss)}
+.plays{list-style:none;margin:6px 0 0;padding:0}
+.plays li{display:flex;align-items:center;gap:10px;padding:8px 2px;border-top:1px solid var(--line);font-size:14px}
+.plays div{flex:1;min-width:0}
+.plays small{display:block;font-size:12.5px;color:var(--text-2)}
 .chips .count{color:var(--text-3);font-weight:600;text-align:right}
 .lg{display:none}
 @media (min-width:640px){.lg{display:inline}.sm{display:none}}
@@ -908,6 +924,8 @@ let AVATARS = {};            /* id → imagem */
 let NET = {};                /* id → pontos líquidos por jornada (pontos − transferências) */
 let HITS = {};               /* jornada → id → custo de transferências */
 let CHIPS = {};              /* id → {WC:[jornadas], …} */
+let CHIPGAIN = null;         /* id → {jornada: {c: código, v: pontos ganhos, n: jornadas contadas}}; só jornadas finais */
+let CHIPWIN = {}, CHIPCAP = {};   /* código → [[primeira, última jornada], …]; id → jornada → nome do capitão */
 let BENCH = null;            /* id → {total, worst:[pts, jornada]}; sem jornadas com Bench Boost */
 let CAPS = null;             /* id → {eff, lost, right} */
 let XI = {}, XIN = {}, XIGW = null;   /* id → ids dos 11 titulares; id FPL → nome; jornada dos onzes */
@@ -920,6 +938,18 @@ let SQ = {}, PTS = {}, HOW = {}, POSN = {}, CLUBOF = {}, FIX = {}, STATS = {}, C
 const shared = (a, b) => XI[a].filter(p => XI[b].includes(p));
 const nm = ids => ids.map(i => XIN[i] || XIN[String(i)] || '?');
 const chipCount = id => Object.values(CHIPS[id] || {}).reduce((t, g) => t + g.length, 0);
+/* the uses of a chip, one slot per half of the season: {g} used, {lost} not used in time, {} still to use */
+function chipSlots(id, c){
+  const gs = (CHIPS[id] || {})[c] || [], win = CHIPWIN[c];
+  if (!win?.length) return [0, 1].map(k => gs[k] ? {g: gs[k]} : {});
+  return win.map(([a, b]) => { const g = gs.find(g => g >= a && g <= b); return g ? {g} : b <= NGW ? {lost: b} : {}; });
+}
+/* points a chip gave a player, both uses added up; null while there's no final result */
+const chipGain = (id, c) => { const r = Object.values(CHIPGAIN[id] || {}).filter(x => x.c === c); return r.length ? r.reduce((t, x) => t + x.v, 0) : null; };
+const GAIN_CHIPS = ['BB', 'TC', 'FH'];   /* the Wildcard is only an estimate, so it stays out of the total */
+const chipTotal = id => GAIN_CHIPS.reduce((t, c) => t + (chipGain(id, c) || 0), 0);
+const chipOrder = () => PLAYERS.map(p => p.id).sort((a, b) => chipTotal(b) - chipTotal(a) || byName(a, b));
+const signed = n => n === null ? '–' : n > 0 ? `+${n}` : n < 0 ? `−${-n}` : '0';
 const capsOrder = () => Object.keys(CAPS).sort((a, b) => CAPS[b].eff - CAPS[a].eff || CAPS[a].lost - CAPS[b].lost || byName(a, b));
 const benchOrder = () => Object.keys(BENCH).sort((a, b) => BENCH[b].total - BENCH[a].total || byName(a, b));
 const placeholder = (name) => 'data:image/svg+xml,' + encodeURIComponent(
@@ -958,6 +988,17 @@ function buildData(d){
       if (CHIP_CODE[full]) o[CHIP_CODE[full]] = [].concat(gws).map(num).sort((a, b) => a - b);
     }
     CHIPS[p.id] = o;
+  });
+
+  CHIPGAIN = d.chip_gain ? {} : null; CHIPWIN = {}; CHIPCAP = {};
+  Object.entries(d.chip_windows || {}).forEach(([full, w]) => { if (CHIP_CODE[full]) CHIPWIN[CHIP_CODE[full]] = w; });
+  if (CHIPGAIN) PLAYERS.forEach(p => {
+    CHIPGAIN[p.id] = {}; CHIPCAP[p.id] = {};
+    for (const [key, r] of Object.entries(d.chip_gain[p.name] || {})) {
+      if (!CHIP_CODE[r.chip]) continue;
+      CHIPGAIN[p.id][num(key)] = { c: CHIP_CODE[r.chip], v: r.gain, n: r.n };
+      CHIPCAP[p.id][num(key)] = d.captains?.[key]?.[p.name]?.c || '';
+    }
   });
 
   BENCH = null;
@@ -1428,7 +1469,16 @@ const formaImage = () => frameImage('FORMA', `Até à J${NGW}`, (ctx, box) => dr
   cell: (ctx, b, id, c, i, j) => { const g = j + 1, t = weekT(id, g), won = week(g)[0].net === NET[id][g-1];
     const fill = t <= .5 ? mix(NEUTRAL, '#1F5E43', (.5 - t) / .5) : mix(NEUTRAL, '#9A3445', (t - .5) / .5);
     tile(ctx, b, fill, String(NET[id][g-1]), '#fff', won ? {w: 4, c: '#fff'} : null); } }));
-const chipsImage = () => frameImage('CHIPS', `Até à J${NGW}`, (ctx, box) => drawGrid(ctx, box, {
+const chipsImage = () => CHIPGAIN ? frameImage('CHIPS', `Pontos ganhos até à J${LASTFINAL}`, (ctx, box) => drawGrid(ctx, box, {
+  rows: chipOrder(), cols: [...GAIN_CHIPS, 'Total', 'WC (est.)'], nameW: 250,
+  cell: (ctx, b, id, col) => {
+    const c = col.split(' ')[0];
+    const v = c === 'Total' ? chipTotal(id) : chipGain(id, c), big = c === 'Total', gs = chipSlots(id, c).filter(x => x.g).map(x => 'J' + x.g).join(' ');
+    ctx.textAlign = 'center'; ctx.font = big ? `700 40px ${DISPLAY}` : `700 30px ${BODY}`;
+    ctx.fillStyle = v === null ? IMG.mute : big || c === 'WC' ? (v < 0 ? IMG.pink : IMG.green) : '#fff';
+    ctx.fillText(signed(v), b.cx, b.cy + (big ? 14 : 4));
+    if (!big) { ctx.fillStyle = IMG.mute; ctx.font = `600 20px ${BODY}`; ctx.fillText(gs, b.cx, b.cy + 30); } } }))
+: frameImage('CHIPS', `Até à J${NGW}`, (ctx, box) => drawGrid(ctx, box, {
   rows: order(NGW), cols: [...Object.keys(CHIP_NAMES), 'Total'], nameW: 250,
   cell: (ctx, b, id, c) => {
     if (c === 'Total') { ctx.textAlign = 'center'; ctx.fillStyle = IMG.mute; ctx.font = `700 28px ${BODY}`; ctx.fillText(`${chipCount(id)}/8`, b.cx, b.cy + 10); return; }
@@ -1581,7 +1631,7 @@ function renderPerfil(id){
   const best = weeks.reduce((a,b) => b.net > a.net ? b : a);
   const k = CAPS[id], b = BENCH[id];
   const chips = Object.keys(CHIP_NAMES).map(ch => { const gs = (CHIPS[id]||{})[ch] || [];
-    return gs.length ? `<span class="tok used" title="${CHIP_NAMES[ch]}">${ch} ${gs.map(g => 'J' + g).join(' ')}</span>` : `<span class="tok free" title="${CHIP_NAMES[ch]} por usar">${ch}</span>`; }).join('');
+    return gs.length ? `<span class="tok used" title="${CHIP_NAMES[ch]}">${ch} ${gs.map(g => 'J' + g).join(' ')}</span>` : `<span class="tok free" title="${CHIP_NAMES[ch]} ${chipSlots(id, ch).some(x => !x.lost && !x.g) ? 'por usar' : 'perdido'}">${ch}</span>`; }).join('');
   const lead = now[0];
   const rows = [
     ['Jornadas ganhas', won.length ? `${won.length}<small>${won.join(', ')}</small>` : 'Nenhuma'],
@@ -1783,7 +1833,7 @@ const CAPTIONS = {
   evolucao: 'O lugar de cada um na classificação depois de cada jornada. Toca nos nomes para escolher quantos quiseres.',
   capitaes: 'Pontos dos capitães a dividir pelos do melhor jogador de cada onze, na época toda.',
   banco: 'Pontos que ficaram no banco e não contaram. Jornadas com Bench Boost não entram.',
-  chips: 'Quando cada um usou os chips (cada um pode usar dois de cada). Tracejado é por usar.',
+  chips: 'Cada um tem dois de cada chip: um para cada metade da época.',
   onzes: 'Quantos titulares cada par tem em comum. Toca num quadrado para ver quais.'
 };
 
@@ -1840,13 +1890,30 @@ const VIEWS = {
     </li>`; }).join('')}</ol>`;
   },
   chips(){
-    const ids = order(NGW);
-    return `<div class="scroll"><table class="chips"><thead><tr><th>Jogador</th>${Object.keys(CHIP_NAMES).map(c => `<th><span class="lg">${CHIP_NAMES[c]}</span><span class="sm" title="${CHIP_NAMES[c]}">${c}</span></th>`).join('')}<th style="text-align:right">Total</th></tr></thead><tbody>` +
-    ids.map(id => `<tr><td><span class="who-cell">${avSm(id)}${P[id].short}</span></td>${Object.keys(CHIP_NAMES).map(c => {
-      const gs = (CHIPS[id]||{})[c] || [];
-      return `<td>${[0,1].map(k => gs[k] ? `<span class="tok used">J${gs[k]}</span>` : `<span class="tok free" aria-label="por usar">·</span>`).join(' ')}</td>`;
-    }).join('')}<td class="count num">${chipCount(id)}/8</td></tr>`).join('') +
-    `</tbody></table></div>`;
+    const codes = Object.keys(CHIP_NAMES), who = id => `<span class="who-cell">${avSm(id)}${P[id].short}</span>`;
+    const head = c => `<span class="lg">${CHIP_NAMES[c]}</span><span class="sm" title="${CHIP_NAMES[c]}">${c}</span>`;
+    const slot = x => x.g ? `<span class="tok used">J${x.g}</span>` : x.lost ? `<span class="tok lost" role="img" aria-label="perdido, só dava até à J${x.lost}">×</span>` : `<span class="tok free" role="img" aria-label="por usar">·</span>`;
+    const lost = PLAYERS.some(p => codes.some(c => chipSlots(p.id, c).some(x => x.lost)));
+    const grid = `<div class="scroll"><table class="chips"><thead><tr><th>Jogador</th>${codes.map(c => `<th>${head(c)}</th>`).join('')}<th style="text-align:right">Total</th></tr></thead><tbody>` +
+      order(NGW).map(id => `<tr><td>${who(id)}</td>${codes.map(c => `<td>${chipSlots(id, c).map(slot).join(' ')}</td>`).join('')}<td class="count num">${chipCount(id)}/8</td></tr>`).join('') +
+      `</tbody></table></div>`;
+    const gridNote = `Tracejado é por usar${lost ? ', × é perdido (não foi usado a tempo)' : ''}.`;
+    const plays = CHIPGAIN ? PLAYERS.flatMap(p => Object.entries(CHIPGAIN[p.id]).filter(([, r]) => r.c !== 'WC').map(([g, r]) => ({id: p.id, g: +g, ...r}))) : [];
+    if (!plays.length) return `${grid}<p class="chip-n">${gridNote}</p>`;
+    const cls = v => v < 0 ? ' neg' : v > 0 ? ' pos' : '';
+    const ids = chipOrder(), avg = c => { const r = plays.filter(x => x.c === c); return r.length ? (r.reduce((t, x) => t + x.v, 0) / r.length).toFixed(1).replace('.', ',').replace('-', '−') : null; };
+    const gains = `<table class="gain"><thead><tr><th scope="col">Jogador</th>${GAIN_CHIPS.map(c => `<th scope="col">${head(c)}</th>`).join('')}<th scope="col">Total</th></tr></thead><tbody>` +
+      ids.map(id => `<tr><td>${who(id)}</td>${GAIN_CHIPS.map(c => `<td class="num">${signed(chipGain(id, c))}</td>`).join('')}<td class="num t${cls(chipTotal(id))}">${signed(chipTotal(id))}</td></tr>`).join('') +
+      `<tr class="avg"><td>Média</td>${GAIN_CHIPS.map(c => `<td class="num">${avg(c) ?? '–'}</td>`).join('')}<td></td></tr></tbody></table>`;
+    const sorted = [...plays].sort((a, b) => b.v - a.v || a.g - b.g || byName(a.id, b.id)), k = Math.min(3, Math.floor(sorted.length / 2));
+    const play = x => { const won = NET[x.id][x.g - 1] === week(x.g)[0].net;
+      return `<li>${avSm(x.id)}<div><b>${P[x.id].short}</b><small>${CHIP_NAMES[x.c]} na J${x.g}${x.c === 'TC' && CHIPCAP[x.id][x.g] ? `, ${escH(CHIPCAP[x.id][x.g])}` : ''}${won ? ' · ganhou a jornada' : ''}</small></div><span class="num t">${signed(x.v)}</span></li>`; };
+    const wc = PLAYERS.flatMap(p => Object.entries(CHIPGAIN[p.id]).filter(([, r]) => r.c === 'WC').map(([g, r]) => ({id: p.id, g: +g, ...r}))).sort((a, b) => b.v - a.v || byName(a.id, b.id));
+    return `<h3 class="chip-h">Pontos ganhos</h3><p class="chip-n">O que cada chip deu a mais do que não a usar. Só jornadas fechadas.</p>${gains}` +
+      (k ? `<h3 class="chip-h">Melhores jogadas</h3><ul class="plays">${sorted.slice(0, k).map(play).join('')}</ul><h3 class="chip-h">Piores jogadas</h3><ul class="plays">${sorted.slice(-k).reverse().map(play).join('')}</ul>` : '') +
+      (wc.length ? `<h3 class="chip-h">Wildcard</h3><p class="chip-n">As primeiras 4 jornadas com a equipa nova, comparadas com manter a antiga. É uma estimativa e não entra no total.</p><table class="gain"><tbody>` +
+        wc.map(x => `<tr><td>${who(x.id)}</td><td class="num">J${x.g}${x.n < 4 ? ` · ${x.n} de 4` : ''}</td><td class="num t${cls(x.v)}">${signed(x.v)}</td></tr>`).join('') + `</tbody></table>` : '') +
+      `<h3 class="chip-h">Quando foram usados</h3><p class="chip-n">${gridNote}</p>${grid}`;
   },
   onzes(){
     const ids = order(NGW), n = ids.length;

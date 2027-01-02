@@ -152,6 +152,38 @@ def points_detail(element):
     return " ".join(f"{code}{v}/{p}" for code, (v, p) in total.items() if v or p)
 
 
+WILDCARD_WEEKS = 4  # gameweeks a Wildcard is judged over
+
+
+def kept_squad_points(resp, live, pos):
+    """What a squad (a picks response of an earlier gameweek) would have scored in the gameweek of `live`
+    had it been kept: same starters, captain and bench order, with FPL's automatic substitutions
+    (checked: applied to its own gameweek it gives the real points of every squad of the league)."""
+    order = [p["element"] for p in sorted(resp["picks"], key=lambda p: p["position"])]
+    for s in resp.get("automatic_subs") or []:  # a final gameweek's picks come after the subs: undo them
+        a, b = order.index(s["element_out"]), order.index(s["element_in"])
+        if b < a:
+            order[a], order[b] = order[b], order[a]
+    pts = lambda i: live[i]["stats"]["total_points"] if i in live else 0
+    played = lambda i: i in live and live[i]["stats"]["minutes"] > 0
+    team = order[:11]
+    for sub in order[11:]:
+        if not played(sub):
+            continue
+        for out in team:
+            if played(out):
+                continue
+            new = [sub if i == out else i for i in team]
+            n = [sum(pos.get(i) == k for i in new) for k in (1, 2, 3, 4)]
+            if n[0] == 1 and n[1] >= 3 and n[2] >= 2 and n[3] >= 1:
+                team = new
+                break
+    captain = next((p["element"] for p in resp["picks"] if p["is_captain"]), None)
+    vice = next((p["element"] for p in resp["picks"] if p["is_vice_captain"]), None)
+    armband = captain if played(captain) else vice if played(vice) else None
+    return sum(pts(i) for i in team) + (pts(armband) if armband in team else 0)
+
+
 def fixture_progress(gw, club_short):
     """How far a gameweek is: {"gw", "total", "played", "live", "todo"} (played = finished, even if only
     provisionally; todo = the clubs with a match that hasn't started, "ARS,LIV")."""
@@ -201,7 +233,7 @@ def main():
 
     # Finished GWs never change, so reuse the captain and XI data we already have. The exception:
     # what was stored while a GW was still provisional is recomputed once, when the GW becomes final.
-    old_captains, old_xi, old_provisional = {}, {}, set()
+    old_captains, old_xi, old_provisional, old_chip_gain = {}, {}, set(), {}
     old_squads, old_pts, old_how, old_fix, old_last = {}, {}, {}, {}, 0
     if OUT_FILE.exists():
         old = json.loads(OUT_FILE.read_text(encoding="utf-8"))
@@ -210,6 +242,7 @@ def main():
         # just become final (or was under way) is fetched again, because the substitutions are known now.
         old_squads, old_pts, old_last = old.get("squads", {}), old.get("pts", {}), old.get("last_gw", 0)
         old_fix, old_how = old.get("fix", {}), old.get("how", {})
+        old_chip_gain = old.get("chip_gain", {})
         old_provisional = {f"GW{p['gw']}" for p in old.get("provisional", [])}
     live_cache = {}
 
@@ -363,6 +396,61 @@ def main():
         except RuntimeError as exc:
             print(f"No fixtures for {key}: {exc}")
 
+    # What each chip earned compared with not playing it, for final gameweeks:
+    #   Bench Boost = the bench's points; Triple Captain = the captain's points once more;
+    #   Free Hit = the week's net points - what the previous squad would have scored;
+    #   Wildcard = the same summed over its first WILDCARD_WEEKS gameweeks ("n" = how many are in), without
+    #   Free Hit weeks and without the gain of another chip played in them. An estimate: later transfers count too.
+    # A result never changes once complete, so it is reused.
+    chip_gain = {}
+    for p in players:
+        name, entry_id = p["name"], p["entry"]
+        played_in = {int(k[2:]): chip for chip, keys in chips_used[name].items() for k in keys}
+        final = sorted(g for g in done if f"GW{g}" in squads and name in squads[f"GW{g}"])
+        net = lambda g: matchweeks[f"GW{g}"][name] - transfers[f"GW{g}"][name]
+
+        def bonus(g):
+            """Points a Bench Boost or Triple Captain added in a gameweek."""
+            if played_in.get(g) == "Bench Boost":
+                return sum(live_points(g).get(int(i), 0) for i in squads[f"GW{g}"][name]["p"].split(",")[11:])
+            if played_in.get(g) == "Triple Captain":
+                c = captains[f"GW{g}"][name]
+                return c["pts"] * max(c["mult"] - 2, 0)
+            return 0
+
+        for g, chip in sorted(played_in.items()):
+            key = f"GW{g}"
+            if g not in final:
+                continue
+            weeks = [g]
+            if chip == "Wildcard":
+                weeks = [w for w in final if w >= g and played_in.get(w) != "Free Hit"][:WILDCARD_WEEKS]
+            old_gain = old_chip_gain.get(name, {}).get(key)
+            if old_gain and old_gain["chip"] == chip and old_gain["n"] == len(weeks):
+                chip_gain.setdefault(name, {})[key] = old_gain
+                continue
+            try:
+                if chip in ("Free Hit", "Wildcard"):
+                    before = g - 1
+                    while played_in.get(before) == "Free Hit":  # that squad lasted one week only
+                        before -= 1
+                    if before not in final:
+                        continue
+                    resp = get(f"entry/{entry_id}/event/{before}/picks/")
+                    gain = sum(net(w) - bonus(w) - kept_squad_points(resp, live_elements(w), player_pos) for w in weeks)
+                else:
+                    gain = bonus(g)
+            except RuntimeError as exc:
+                print(f"No {chip} result for {name} in {key}: {exc}")
+                continue
+            chip_gain.setdefault(name, {})[key] = {"chip": chip, "gain": gain, "n": len(weeks)}
+
+    # When each chip can be played: [[first, last gameweek], ...] per chip, one pair per use
+    chip_windows = {}
+    for c in sorted(boot.get("chips") or [], key=lambda c: c["start_event"]):
+        if c["name"] in CHIP_NAMES:
+            chip_windows.setdefault(CHIP_NAMES[c["name"]], []).append([c["start_event"], c["stop_event"]])
+
     order = lambda d: dict(sorted(d.items(), key=lambda kv: int(kv[0][2:])))
     squad_ids = {int(i) for gw in squads.values() for rec in gw.values() for i in rec["p"].split(",")}
     out = {
@@ -386,6 +474,8 @@ def main():
         "xi_stats": {str(i): player_stats[i] for i in sorted(squad_ids) if i in player_stats},
         "club_names": club_names,
         "chips_used": chips_used,
+        "chip_gain": chip_gain,
+        "chip_windows": chip_windows,
         "provisional": provisional,
         "next_deadline": next_deadline(events, now),
     }
