@@ -1631,7 +1631,10 @@ function teamFor(id, g){
     pts: pts ? (pts[pid] ?? 0) : null, came: came.has(pid) && m[k] > 0, out: m[k] === 0 && [...came].length > 0 && (r.s || '').split(',').some(x => +x.split('>')[0] === pid)}));
   const start = bb ? items.filter(x => x.pos <= 11) : items.filter(x => x.m > 0);
   const bench = bb ? items.filter(x => x.pos > 11) : items.filter(x => x.m === 0);
-  const val = x => x.pts === null ? null : x.pts * Math.max(x.m, 1);
+  /* his match hasn't started and he has done nothing yet: a dash, not a 0 */
+  const todo = (PROV.get(g)?.todo || '').split(',');
+  items.forEach(x => { x.wait = todo.includes(CLUBOF[x.id]) && !HOW[g]?.[x.id]; });
+  const val = x => x.pts === null || x.wait ? null : x.pts * Math.max(x.m, 1);
   const total = pts ? items.reduce((t, x) => t + x.pts * x.m, 0) : null;
   const benchPts = pts ? bench.reduce((t, x) => t + x.pts, 0) : null;
   const form = [2, 3, 4].map(t => start.filter(x => x.t === t).length).join('-');
@@ -1641,7 +1644,7 @@ function teamFor(id, g){
 const oppText = x => x.opp === null ? '' : x.opp.length ? x.opp.map(([o, ha]) => ha === 'H' ? `${o} (C)` : `${o} (F)`).join(' · ') : '–';
 const playerHTML = (x, t, bench) => {
   const v = t.val(x), cap = x.m > 1, info = !!STATS[x.id];
-  const label = `${x.name}${x.opp && x.opp.length ? ', ' + x.opp.map(([o, ha]) => (ha === 'H' ? 'em casa com ' : 'fora com ') + o).join(' e ') : ''}${cap ? ', capitão' : ''}${x.came ? ', entrou por substituição' : ''}${v === null ? '' : ', ' + v + ' pontos'}`;
+  const label = `${x.name}${x.opp && x.opp.length ? ', ' + x.opp.map(([o, ha]) => (ha === 'H' ? 'em casa com ' : 'fora com ') + o).join(' e ') : ''}${cap ? ', capitão' : ''}${x.came ? ', entrou por substituição' : ''}${x.wait ? ', ainda não jogou' : v === null ? '' : ', ' + v + ' pontos'}`;
   const open = info ? `<button type="button" class="pl${bench && x.out ? ' out' : ''}" data-pid="${x.id}" aria-haspopup="dialog" aria-expanded="false" aria-label="${escH(label)}. Ver estatísticas"`
                     : `<div class="pl${bench && x.out ? ' out' : ''}" role="img" aria-label="${escH(label)}"`;
   return `${open}>${dotHTML(x)}`
@@ -1662,11 +1665,11 @@ function howHTML(x){
   if (x.pts === null || !HOW[TEAM_GW]) return '';
   const open = TEAM_GW > LASTFINAL, pts = n => n < 0 ? `−${-n}` : n ? `+${n}` : '0';
   const rows = (HOW[TEAM_GW][x.id] || '').split(' ').filter(Boolean).map(r => r.match(/^(\D+)(-?\d+)\/(-?\d+)$/)).filter(Boolean);
-  return `<div class="pp-gw"><span>Jornada ${TEAM_GW}${open ? '*' : ''}</span><b class="num">${TEAM_CUR.t.val(x)} pts</b></div>`
+  return `<div class="pp-gw"><span>Jornada ${TEAM_GW}${open ? '*' : ''}</span><b class="num">${x.wait ? '–' : TEAM_CUR.t.val(x) + ' pts'}</b></div>`
     + (rows.length ? `<table class="pp-how"><tbody>`
       + rows.map(([, c, n, p]) => `<tr><th scope="row">${HOW_LABEL[c] || HOW_LABEL['?']}</th><td class="num">${n}</td><td class="num p${p < 0 ? ' neg' : ''}">${pts(+p)}</td></tr>`).join('')
       + (x.m > 1 ? `<tr class="cap"><th scope="row">Capitão</th><td class="num" colspan="2">${x.pts} × ${x.m}</td></tr>` : '')
-      + `</tbody></table>` : `<p class="pp-none">${open ? 'Ainda sem minutos' : 'Não jogou'}</p>`);
+      + `</tbody></table>` : `<p class="pp-none">${x.wait ? 'Ainda não jogou' : open ? 'Sem minutos até agora' : 'Não jogou'}</p>`);
 }
 function showPop(btn){
   const x = TEAM_CUR && [...TEAM_CUR.t.start, ...TEAM_CUR.t.bench].find(p => String(p.id) === btn.dataset.pid), st = x && STATS[x.id];
